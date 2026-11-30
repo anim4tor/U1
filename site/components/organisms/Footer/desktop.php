@@ -7,11 +7,23 @@ $featuredServices = [
 	'services/realizace-pro-architekty' => 'Pro architekty',
 ];
 
+$footerServices = ($site->footerServices()->isNotEmpty())
+	? $site->footerServices()->toPages()
+	: null;
+
 $hasCta = !empty($GLOBALS['hasCtaSection']);
 if (!$hasCta && method_exists($page, 'resolvedCta')) {
 	$cta = $page->resolvedCta('contact') ?? $page->resolvedCta('career');
 	$hasCta = ($cta && $cta->isNotEmpty());
 }
+
+$slogan = $site->footerSlogan()->isNotEmpty() ? $site->footerSlogan() : 'Dobrý design.<br>Dobrý byznys.';
+$brnoTitle = $site->footerAddressBrnoTitle()->or('Brno, sídlo');
+$brnoText = $site->footerAddressBrnoText()->isNotEmpty() ? nl2br($site->footerAddressBrnoText()->value()) : "Nejedlého 373/1<br>638 00 Brno-Lesná";
+$prahaTitle = $site->footerAddressPrahaTitle()->or('Praha');
+$prahaText = $site->footerAddressPrahaText()->isNotEmpty() ? nl2br($site->footerAddressPrahaText()->value()) : "Na Valentince 3336/4<br>150 00 Praha 5";
+$email1 = $site->footerEmail1()->or($site->contactEmail()->or('info@u1.cz'));
+$email2 = $site->footerEmail2()->or('sales@u1.cz');
 ?>
 <footer id="footer" class="footer border__top radius<?= $hasCta ? ' radius-t__0' : '' ?>" theme="dark" data-footer data-scroll>
 	<div class="inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3">
@@ -24,7 +36,7 @@ if (!$hasCta && method_exists($page, 'resolvedCta')) {
 					<?= svg('public/assets/images/fig_logo_type.svg') ?>
 				</a>
 				<h3 class="">
-					Dobrý design.<br>Dobrý byznys.
+					<?= $slogan ?>
 				</h3>
 			</div>
 
@@ -46,18 +58,28 @@ if (!$hasCta && method_exists($page, 'resolvedCta')) {
 			<div class="footer__col">
 				<h3 class="footer__title label upper ">Služby</h3>
 				<ul class="footer__list ">
-					<?php foreach ($featuredServices as $slug => $label): ?>
-						<?php 
-						$targetPage = page($slug);
-						$url = $targetPage ? $targetPage->url() : url('services');
-						$isActive = $targetPage ? ($targetPage->isActive() || $page->id() === $targetPage->id()) : false;
-						?>
-						<li>
-							<a href="<?= $url ?>" class="footer__link <?= $isActive ? 'active' : '' ?>">
-								<?= $label ?>
-							</a>
-						</li>
-					<?php endforeach ?>
+					<?php if ($footerServices && $footerServices->isNotEmpty()): ?>
+						<?php foreach ($footerServices as $sol): ?>
+							<li>
+								<a href="<?= $sol->url() ?>" class="footer__link <?= $sol->isActive() || $page->id() === $sol->id() ? 'active' : '' ?>">
+									<?= $sol->title() ?>
+								</a>
+							</li>
+						<?php endforeach ?>
+					<?php else: ?>
+						<?php foreach ($featuredServices as $slug => $label): ?>
+							<?php 
+							$targetPage = page($slug);
+							$url = $targetPage ? $targetPage->url() : url('services');
+							$isActive = $targetPage ? ($targetPage->isActive() || $page->id() === $targetPage->id()) : false;
+							?>
+							<li>
+								<a href="<?= $url ?>" class="footer__link <?= $isActive ? 'active' : '' ?>">
+									<?= $label ?>
+								</a>
+							</li>
+						<?php endforeach ?>
+					<?php endif ?>
 				</ul>
 			</div>
 
@@ -66,12 +88,12 @@ if (!$hasCta && method_exists($page, 'resolvedCta')) {
 				<h3 class="footer__title label upper ">Kde nás najdete</h3>
 				<div class="">
 					<address class="footer__address">
-						<span class="strong op__10">Brno, sídlo</span>
-						<span class="op__7">Nejedlého 373/1<br>638 00 Brno-Lesná</span>
+						<span class="strong op__10"><?= esc($brnoTitle) ?></span>
+						<span class="op__7"><?= $brnoText ?></span>
 					</address>
 					<address class="footer__address">
-						<span class="strong op__10">Praha</span>
-						<span class="op__7">Na Valentince 3336/4<br>150 00 Praha 5</span>
+						<span class="strong op__10"><?= esc($prahaTitle) ?></span>
+						<span class="op__7"><?= $prahaText ?></span>
 					</address>
 				</div>
 			</div>
@@ -80,8 +102,12 @@ if (!$hasCta && method_exists($page, 'resolvedCta')) {
 			<div class="footer__col">
 				<h3 class="footer__title label upper ">Kontakt</h3>
 				<ul class="footer__list ">
-					<li><a href="mailto:info@u1.cz" class="footer__link">info@u1.cz</a></li>
-					<li><a href="mailto:sales@u1.cz" class="footer__link">sales@u1.cz</a></li>
+					<?php if ($email1): ?>
+						<li><a href="mailto:<?= esc($email1) ?>" class="footer__link"><?= esc($email1) ?></a></li>
+					<?php endif ?>
+					<?php if ($email2): ?>
+						<li><a href="mailto:<?= esc($email2) ?>" class="footer__link"><?= esc($email2) ?></a></li>
+					<?php endif ?>
 					<?php if ($site->social()->isNotEmpty()): ?>
 						<?php foreach ($site->social()->toStructure() as $s): ?>
 							<li>

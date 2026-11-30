@@ -1,53 +1,85 @@
-title: Lectures
+title: Realizace
+icon: image
 
 tabs:
+
+  # 1. PORTFOLIO REALIZACÍ
+  # ----------------------------------------
   portfolio:
+    label: Seznam realizací
+    icon: image
     columns:
       - width: 2/3
         sections:
           listed:
             extends: sections/projects
-            headline: Featured lectures
+            headline: Zveřejněné realizace
             status: listed
 
       - width: 1/3
         sections:
           drafts:
             extends: sections/projects
-            headline: Drafts
+            headline: Rozpracované (Drafty)
             layout: list
             status: draft
           unlisted:
             extends: sections/projects
-            headline: Archive
+            headline: Archivované realizace
             layout: list
             status: unlisted
 
+  # 2. ÚVOD & REFERENCE
+  # ----------------------------------------
   content:
+    label: Úvod & Reference
+    icon: document
     columns:
-      - width: 3/4
+      - width: 1/2
         fields:
+          heroHeadline:
+            type: headline
+            label: Úvodní Hero sekce
           hero:
             extends: fields/hero
+            label: Hero blok (nadpis, text, tlačítko)
 
+      - width: 1/2
+        fields:
+          referenceHeadline:
+            type: headline
+            label: Sekce Reference
           reference:
-            label: Reference
             extends: fields/section
-            
-      - width: 1/4
-        sticky: true
+            label: Reference (label, nadpis sekce)
+          featuredTestimonials:
+            label: Vybrané realizace s referencí
+            type: pages
+            query: page.children.listed
+            layout: list
+            image:
+              cover: true
+
+  # 3. ROZVRŽENÍ
+  # ----------------------------------------
+  layout:
+    label: Řazení sekcí
+    icon: sort
+    columns:
+      - width: 1/1
         fields:
           order:
-            type: structure 
+            type: structure
+            label: Pořadí sekcí na stránce Realizace
             fields:
               label:
-                label: Choose Section Layout
+                label: Vyberte sekci
                 type: select
                 options: query
                 query:
                   fetch: page.getCurrentAndGlobalSnippets
                   text: "{{ item.text }}"
-                  value: "{{ item.value }}"                
+                  value: "{{ item.value }}"
 
   cta: tabs/cta
   meta: tabs/meta/page

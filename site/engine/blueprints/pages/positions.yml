@@ -1,5 +1,5 @@
 title: Volné pozice
-icon: 📋
+icon: briefcase
 
 tabs:
   jobs:
@@ -24,35 +24,39 @@ tabs:
         sections:
           drafts:
             type: pages
-            headline: Drafts
+            headline: Rozpracované (Drafty)
             status: draft
             layout: list
             template: job
-            empty: No drafts
+            empty: Žádné rozpracované pozice
           unlisted:
             type: pages
-            headline: Archiv
+            headline: Archivované pozice
             status: unlisted
             layout: list
             template: job
-            empty: No archived positions
+            empty: Žádné archivované pozice
 
   content:
-    label: Obsah
+    label: Úvod & Rozvržení
     columns:
-      - width: 3/4
+      - width: 2/3
         fields:
+          heroHeadline:
+            type: headline
+            label: Úvodní Hero blok
           hero:
             extends: fields/hero
+            label: Hero blok
 
-      - width: 1/4
-        sticky: true
+      - width: 1/3
         fields:
           order:
             type: structure
+            label: Pořadí sekcí
             fields:
               label:
-                label: Choose Section Layout
+                label: Vyberte sekci
                 type: select
                 options: query
                 query:

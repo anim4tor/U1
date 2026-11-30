@@ -13,29 +13,25 @@ tabs:
   # SITEMAP
   # -------------------
   pages:
-    label: Pages
+    label: Stránky
     icon: sitemap
     columns:
       - width: 2/3
         sections:
           pages:
             type: pages
-            label: Stránky
+            label: Hlavní stránky
             layout: cards
             size: small
             query: site.children.not(site.children.unlisted)
             image:
               query: page.cover.toFile
-              query: false
-              image: false
               color: black
               ratio: 5/3
-              back: "{{ page.gradientFrom }}"
               back: "linear-gradient(45deg, {{ page.gradientFrom }} 0%, {{ page.gradientTo }} 100%)"
 
       - width: 1/3
         sections:
-          
           drafts:
             type: pages
             label: Ostatní
@@ -48,14 +44,17 @@ tabs:
             help: Nedokončené stránky
             query: site.children.drafts
 
-  # MENU
+  # HEADER & MENU
   # -------------------
-  menu:
-    label: Menu
-    icon: menu
+  header:
+    label: Hlavička & Menu
+    icon: navigation
     columns:
-      - width: 1/1
+      - width: 2/3
         fields:
+          navHeadline:
+            type: headline
+            label: Navigační menu
           menuHeader:
             label: Horní lišta hlavičky
             help: "Odkazy zobrazené přímo v navigační liště hlavičky (výchozí: Projekty, Služby, Feed)"
@@ -77,6 +76,98 @@ tabs:
             query: site.children.listed
             layout: list
 
+      - width: 1/3
+        fields:
+          logoHeadline:
+            type: headline
+            label: Logo a tlačítka
+          logo:
+            label: Logo v hlavičce
+            type: files
+            max: 1
+            uploads:
+              template: logo
+            help: "Volitelné vlastní logo (SVG nebo PNG). Pokud není nahráno, použije se výchozí U1 logo."
+
+          headerCtaLabel:
+            label: Text hlavního tlačítka (CTA)
+            type: text
+            default: Poptat projekt
+            placeholder: Poptat projekt
+
+          headerMeetingLabel:
+            label: Text druhého tlačítka v menu
+            type: text
+            default: Domluvit schůzku
+            placeholder: Domluvit schůzku
+
+  # FOOTER
+  # -------------------
+  footer:
+    label: Patička
+    icon: window
+    columns:
+      - width: 1/2
+        fields:
+          footerGeneralHeadline:
+            type: headline
+            label: Obecné informace
+          footerSlogan:
+            label: Slogan v patičce
+            type: writer
+            inline: true
+            default: "Dobrý design.<br>Dobrý byznys."
+            help: "Hlavní slogan vedle loga v patičce"
+
+          footerServices:
+            label: Vybrané služby v patičce
+            type: pages
+            query: site.index.filterBy('intendedTemplate', 'solution').filterBy('isListed', true)
+            help: "Vyberte služby, které se zobrazí ve sloupci Služby. Pokud nevyplníte, zobrazí se výchozí doporučené služby."
+
+          footerEmail1:
+            label: Hlavní e-mail v patičce
+            type: email
+            default: info@u1.cz
+            width: 1/2
+
+          footerEmail2:
+            label: Obchodní e-mail v patičce
+            type: email
+            default: sales@u1.cz
+            width: 1/2
+
+      - width: 1/2
+        fields:
+          footerAddressesHeadline:
+            type: headline
+            label: Zobrazené adresy poboček
+          footerAddressBrnoTitle:
+            label: Titulek 1. pobočky
+            type: text
+            default: "Brno, sídlo"
+            width: 1/1
+
+          footerAddressBrnoText:
+            label: Adresa 1. pobočky
+            type: textarea
+            buttons: false
+            default: "Nejedlého 373/1\n638 00 Brno-Lesná"
+            width: 1/1
+
+          footerAddressPrahaTitle:
+            label: Titulek 2. pobočky
+            type: text
+            default: "Praha"
+            width: 1/1
+
+          footerAddressPrahaText:
+            label: Adresa 2. pobočky
+            type: textarea
+            buttons: false
+            default: "Na Valentince 3336/4\n150 00 Praha 5"
+            width: 1/1
+
   # CTA
   # -------------------
   cta:
@@ -92,9 +183,8 @@ tabs:
           ctaCareer:
             extends: fields/section
             label: Career Cta
-          
 
-  # CONTACT
+  # CONTACT & STUDIO
   # -------------------
   contact:
     label: Studio
@@ -104,11 +194,11 @@ tabs:
         fields:
           contactCompany:
             type: text
-            label: Název
+            label: Název společnosti
             width: 1/2
           contactEmail:
             type: text
-            label: E-mail
+            label: Hlavní e-mail
             width: 1/2
           contactPhone:
             type: text
@@ -117,20 +207,20 @@ tabs:
           contactPhoneNote:
             type: writer
             inline: true
-            label: Poznámka
+            label: Poznámka k telefonu
             width: 1/2
           contactAddress:
             type: text
-            label: Adresa
+            label: Fakturační adresa
             width: 1/3
           contactMapUrl:
             type: link
-            label: Mapa
+            label: Odkaz na mapu
             width: 1/3
           contactAddressNote:
             type: writer
             inline: true
-            label: Poznámka
+            label: Poznámka k adrese
             width: 1/3
           contactIc:
             label: IČO
@@ -155,9 +245,13 @@ tabs:
             type: structure
             fields:
               platform:
+                label: Platforma (např. Instagram, LinkedIn)
                 type: text
+                width: 1/2
               link:
+                label: Odkaz na profil
                 type: url
+                width: 1/2
             width: 1/1
 
           socialIntegrationsHeadline:
@@ -176,7 +270,5 @@ tabs:
             help: "Zobrazovat jen příspěvky s tímto hashtagem (výchozí: web). Nechte prázdné pro všechny."
             placeholder: web
             width: 1/3
-
-  
 
   meta: tabs/meta/site

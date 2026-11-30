@@ -19,7 +19,7 @@ if (!$teams || $teams->isEmpty()) {
 				
 				<div class="grid__stack place__start-start" data-pane-container data-scroll data-reveal-image>
 					<div class="team-intro op__7" data-team-intro>
-						<p>S vámi projdeme zadání a rozsah spolupráce na interiéru.</p>
+						<p><?= esc($page->teamsIntro()->or('S vámi projdeme zadání a rozsah spolupráce na interiéru.')) ?></p>
 					</div>
 					<?php foreach ($teams as $idx => $team) : ?>
 						<?php 

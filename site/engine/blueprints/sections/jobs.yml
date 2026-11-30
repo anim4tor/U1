@@ -1,11 +1,11 @@
 type: pages
+headline: Otevřené pozice
 parent: site.find("career")
 size: small
 layout: cards
 template: job
-empty: Add job
+empty: Žádné pozice
 image:
-  query: page.photo.toFile
+  query: page.cover.toFile
   cover: true
   ratio: 4/5
-#

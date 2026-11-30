@@ -1,60 +1,159 @@
-title: Pozice
-icon: 📝
+title: Pracovní pozice
+icon: briefcase
+
+status:
+  draft: Rozpracováno (Draft)
+  unlisted: Neveřejné (Unlisted)
+  listed: Otevřená pozice (Aktivní)
 
 tabs:
-  content:
-    label: Obsah
+
+  # 1. PARAMETRY & ÚVOD
+  # ----------------------------------------
+  info:
+    label: Parametry & Úvod
+    icon: info
     columns:
-      main:
-        width: 2/3
+      - width: 2/3
         fields:
+          heroHeadline:
+            type: headline
+            label: Úvodní Hero blok
           hero:
             extends: fields/hero
+            label: Hero blok
 
+          textsHeadline:
+            type: headline
+            label: Textové představení
           excerpt:
-            label: Perex
+            label: Stručný perex pozice
             type: writer
 
           details:
-            label: Detaily
+            label: Detailní úvodní popis pozice
             type: writer
 
+      - width: 1/3
+        fields:
+          paramsHeadline:
+            type: headline
+            label: Parametry pozice
+          cover:
+            extends: fields/image
+            label: Fotografie pozice (Cover)
+
+          location:
+            label: Místo výkonu práce
+            type: text
+            width: 1/3
+            default: "Brno"
+            placeholder: "např. Brno"
+
+          duration:
+            label: Typ úvazku
+            type: text
+            width: 1/3
+            default: "Plný úvazek (HPP)"
+            placeholder: "např. HPP"
+
+          start:
+            label: Možný nástup
+            type: text
+            width: 1/3
+            default: "Ihned / dohodou"
+            placeholder: "např. ihned"
+
+          team:
+            label: Tým / Oddělení
+            type: text
+            width: 1/1
+            placeholder: "např. Projektové řízení"
+
+          contactsHeadline:
+            type: headline
+            label: Kontaktní osoba pro tuto pozici
+          contactEmail:
+            label: Kontaktní e-mail
+            type: email
+            width: 1/2
+            default: "hr@u1.cz"
+
+          contactPhone:
+            label: Kontaktní telefon
+            type: tel
+            width: 1/2
+            default: "+420 601 088 517"
+
+  # 2. POPIS PRÁCE & POŽADAVKY
+  # ----------------------------------------
+  description:
+    label: Náplň práce & Požadavky
+    icon: list
+    columns:
+      - width: 1/3
+        fields:
+          descriptionHeadline:
+            type: headline
+            label: Náplň práce (Body)
           description:
-            label: Popis práce
+            label: Položky náplně práce
             type: structure
             fields:
               text:
-                label: Položka
+                label: Bod náplně práce
                 type: text
 
+      - width: 1/3
+        fields:
+          requirementsHeadline:
+            type: headline
+            label: Požadavky na kandidáta
           requirements:
-            label: Požadavky
+            label: Požadavky (Body)
             type: structure
             fields:
               text:
-                label: Položka
+                label: Bod požadavku
                 type: text
 
+      - width: 1/3
+        fields:
+          offersHeadline:
+            type: headline
+            label: Co nabízíme
           offers:
-            label: Nabízíme
+            label: Nabídka výhod (Body)
             type: structure
             fields:
               text:
-                label: Položka
+                label: Nabízená výhoda
                 type: text
 
           benefits:
-            label: Benefity
+            label: Doplňkové benefity (Body)
             type: structure
             fields:
               text:
-                label: Položka
+                label: Položka benefitu
                 type: text
 
+  # 3. VÝHODY & VÝBĚR
+  # ----------------------------------------
+  process:
+    label: Výhody & Průběh výběru
+    icon: heart
+    columns:
+      - width: 1/2
+        fields:
+          whyusSectionHeadline:
+            type: headline
+            label: Sekce Proč pracovat u nás
           whyusHeader:
             extends: fields/section
+            label: Nadpis sekce Proč pracovat u nás
           whyus:
-            label: Proč pracovat u nás
+            label: Karty výhod s ikonami
             type: structure
             fields:
               text:
@@ -75,16 +174,20 @@ tabs:
                   users-2: Kalendář (Firemní akce)
                   users-3: Hodiny (Možnost si napracovat hodiny)
               image:
-                label: Vlastní obrázek / ikona (volitelné)
+                label: Vlastní obrázek / ikona (volitelná)
                 type: files
                 max: 1
-                uploads:
-                  parent: page
 
+      - width: 1/2
+        fields:
+          processSectionHeadline:
+            type: headline
+            label: Průběh výběru / náboru
           processHeader:
             extends: fields/section
+            label: Nadpis sekce Průběh výběru
           process:
-            label: Průběh spolupráce / náboru
+            label: Kroky náboru
             type: structure
             fields:
               step:
@@ -96,57 +199,14 @@ tabs:
                 type: text
                 width: 2/3
               text:
-                label: Popis
+                label: Popis kroku
                 type: textarea
               image:
                 label: Obrázek
                 type: files
                 max: 1
-                uploads:
-                  parent: page
 
-      sidebar:
-        width: 1/3
-        fields:
-          cover:
-            extends: fields/image
-            label: Foto pozice
-
-          start:
-            label: Nástup
-            type: text
-            width: 1/3
-            placeholder: "např. ihned"
-
-          location:
-            label: Místo
-            type: text
-            width: 1/3
-            placeholder: "např. Brno"
-
-          duration:
-            label: Úvazek
-            type: text
-            width: 1/3
-            placeholder: "např. HPP"
-
-          team:
-            label: Tým / Oddělení
-            type: text
-            width: 1/1
-            placeholder: "např. Projektové řízení"
-
-          contactEmail:
-            label: Kontaktní e-mail
-            type: email
-            width: 1/2
-            placeholder: "hr@u1.cz"
-
-          contactPhone:
-            label: Kontaktní telefon
-            type: tel
-            width: 1/2
-            placeholder: "+420 601 088 517"
-
+  # 4. CTA & SEO
+  # ----------------------------------------
   cta: tabs/cta-subpage
   meta: tabs/meta/page

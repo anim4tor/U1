@@ -1,49 +1,33 @@
-title: About 
+title: O nás
+icon: users
 
 tabs:
 
-  people:
+  # 1. PŘÍBĚH & HODNOTY
+  # ----------------------------------------
+  story:
+    label: Příběh & Hodnoty
+    icon: book
     columns:
-            
       - width: 2/3
-        sections:
-          listed:
-            extends: sections/employees
-            headline: Employees
-            status: listed
-
-      - width: 1/3
-        sections:
-          drafts:
-            extends: sections/employees
-            headline: To be hired
-            layout: list
-            status: draft
-          unlisted:
-            extends: sections/employees
-            headline: Inactive
-            layout: list
-            status: unlisted
-
-  content:
-    columns:
-      - width: 3/4
         fields:
+          heroHeadline:
+            type: headline
+            label: Úvodní Hero
           hero:
             extends: fields/hero
-          featuredTestimonials:
-            width: 1/1
-            label: Featured Testimonials
-            type: pages
-            layout: list
-            query: site.find('projects')
-            image:
-              cover: true
+            label: Hero blok
 
+          aboutHeadline:
+            type: headline
+            label: O studiu (Intro)
           about:
             extends: fields/header
-            label: About
+            label: O nás (perex a tlačítko)
 
+          storyHeadline:
+            type: headline
+            label: Příběh studia
           storyHeading:
             label: Nadpis sekce Příběh
             type: text
@@ -68,66 +52,117 @@ tabs:
                 type: text
                 width: 2/3
 
+      - width: 1/3
+        fields:
+          valuesHeadline:
+            type: headline
+            label: Na čem stavíme (Hodnoty)
           valuesHeading:
-            label: Nadpis hodnot (Na čem stavíme)
+            label: Nadpis hodnot
             type: text
             default: Na čem stavíme
           values:
             type: structure
-            label: Values
+            label: Pilíře a hodnoty
             fields:
               step:
+                label: Číslo kroku (např. 1, 2, 3)
                 type: number
+                width: 1/4
               value:
+                label: Název hodnoty
                 type: text
-              figure:
-                type: files
-                template: image
-                info: "{{ file.dimensions }}"
-                uploads:
-                  template: image
-                image:
-                  ratio: 5/4
-                  cover: true
+                width: 3/4
               detail:
-                type: writer
+                label: Popis
+                type: textarea
+              figure:
+                label: Obrázek (volitelný)
+                type: files
+                max: 1
 
+  # 2. TÝMY & LIDÉ
+  # ----------------------------------------
+  people:
+    label: Tým & Lidé
+    icon: users
+    columns:
+      - width: 2/3
+        fields:
+          teamsSectionHeadline:
+            type: headline
+            label: Struktura týmů
           teamsHeader:
             extends: fields/section
+            label: Nadpis sekce Týmy
+          teamsIntro:
+            label: Úvodní perex nad týmy
+            type: text
+            default: S vámi projdeme zadání a rozsah spolupráce na interiéru.
           teams:
+            label: Seznam týmů
             type: structure
             fields:
               name:
+                label: Název týmu
                 type: text
-              details: 
-                type: writer
-              figure:
-                type: files
-                template: image
-                info: "{{ file.dimensions }}"
-                uploads:
-                  template: image
-                image:
-                  ratio: 5/4
-                  cover: true
+                width: 1/2
               leader:
+                label: Vedoucí týmu
                 type: pages
-                query: site.find('about')
+                query: page.children.listed
+                width: 1/2
+              details:
+                label: Popis činnosti týmu
+                type: textarea
+              figure:
+                label: Fotografie týmu
+                type: files
+                max: 1
 
+          peopleSectionHeadline:
+            type: headline
+            label: Seznam zaměstnanců
           peopleHeader:
             extends: fields/section
-          # people:
-          #   label: People
-          #   type: pages
-          #   query: site.find('about')
-          #   # width: 1/2
+            label: Nadpis sekce Lidé
 
+        sections:
+          listed:
+            extends: sections/employees
+            headline: Aktivní členové týmu
+            status: listed
+
+      - width: 1/3
+        sections:
+          drafts:
+            extends: sections/employees
+            headline: K nástupu (Drafty)
+            layout: list
+            status: draft
+          unlisted:
+            extends: sections/employees
+            headline: Neaktivní / Archiv
+            layout: list
+            status: unlisted
+
+  # 3. OCENĚNÍ & REFERENCE
+  # ----------------------------------------
+  awards:
+    label: Ocenění & Reference
+    icon: award
+    columns:
+      - width: 2/3
+        fields:
+          awardsHeadline:
+            type: headline
+            label: Ocenění a nominace
           awardsHeading:
             label: Nadpis ocenění
             type: text
             default: Ocenění a nominace
           awards:
-            label: Ocenění a nominace
+            label: Seznam ocenění
             type: structure
             fields:
               year:
@@ -143,19 +178,45 @@ tabs:
                 type: text
                 width: 1/4
 
+      - width: 1/3
+        fields:
+          testimonialsHeadline:
+            type: headline
+            label: Doporučené reference
+          featuredTestimonials:
+            width: 1/1
+            label: Vybrané realizace s citacemi
+            type: pages
+            layout: list
+            query: site.find('projects').children.listed
+            image:
+              cover: true
+
+          careerHeadline:
+            type: headline
+            label: Kariérní výzva
           career:
             extends: fields/section
-            label: Careers
+            label: Kariéra banner (nadpis a tlačítko)
 
-      - width: 1/4
-        sticky: true
+  # 4. KLIENTI
+  # ----------------------------------------
+  clients: tabs/clients
+
+  # 5. ROZVRŽENÍ
+  # ----------------------------------------
+  layout:
+    label: Řazení sekcí
+    icon: sort
+    columns:
+      - width: 1/1
         fields:
           order:
-            type: structure 
-            wysiwyg: true
+            type: structure
+            label: Pořadí sekcí na stránce O nás
             fields:
               label:
-                label: Choose Section Layout
+                label: Vyberte sekci
                 type: select
                 options: query
                 query:
@@ -163,6 +224,5 @@ tabs:
                   text: "{{ item.text }}"
                   value: "{{ item.value }}"
 
-  clients: tabs/clients
   cta: tabs/cta
   meta: tabs/meta/page

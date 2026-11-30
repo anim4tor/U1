@@ -1,17 +1,53 @@
-title: Solution
+title: Detail služby
+icon: layer
 
 status:
-  draft: true
-  unlisted: true
-  listed: true
+  draft: Rozpracováno (Draft)
+  unlisted: Neveřejné (Unlisted)
+  listed: Zveřejněno (Publikováno)
 
 tabs:
-  content:
+
+  # 1. ZÁKLADNÍ INFORMACE & HERO
+  # ----------------------------------------
+  info:
+    label: Základní info & Hero
+    icon: info
     columns:
       - width: 2/3
         fields:
+          heroHeadline:
+            type: headline
+            label: Úvodní Hero blok
           hero:
             extends: fields/hero
+            label: Hero blok (nadpis, text, tlačítko)
+
+          textHeadline:
+            type: headline
+            label: Texty služby
+          excerpt:
+            label: Krátký perex (zobrazený v záhlaví)
+            type: writer
+          intro:
+            label: Úvodní text (rozšířený perex)
+            type: writer
+          details:
+            label: Hlavní detailní popis služby
+            type: writer
+
+      - width: 1/3
+        fields:
+          coverHeadline:
+            type: headline
+            label: Hlavní foto & Parametry
+          cover:
+            label: Hlavní fotografie (Cover)
+            type: files
+            max: 1
+            image:
+              cover: true
+              ratio: 5/4
 
           category:
             label: Kategorie služby
@@ -20,90 +56,6 @@ tabs:
               - Celý projekt
               - Stavba a technika
               - Nábytek a vybavení
-
-          excerpt:
-            label: Krátký perex (v hrdle)
-            type: writer
-          intro:
-            label: Úvodní text
-            type: writer
-          details:
-            label: Hlavní text služby
-            type: writer
-
-          includesHeadline:
-            label: Nadpis Co zahrnuje
-            type: text
-            placeholder: "Co zahrnuje"
-          includes:
-            label: Položky Co zahrnuje
-            type: structure
-            fields:
-              title:
-                label: Název položky
-                type: text
-              text:
-                label: Detailnější popis (volitelný)
-                type: textarea
-
-          faqHeadline:
-            label: Nadpis FAQ
-            type: text
-            placeholder: "Časté otázky"
-          faq:
-            label: Časté otázky k této službě
-            type: structure
-            fields:
-              question:
-                label: Otázka
-                type: text
-              answer:
-                label: Odpověď
-                type: textarea
-
-          gallery:
-            width: 1/1
-            type: files
-            template: cover
-            info: "{{ file.dimensions }}"
-            uploads:
-              template: cover
-            image:
-              ratio: 5/4
-              cover: true
-            layout: cards
-            size: large
-            empty: No images yet
-
-          relatedProjects:
-            width: 1/1
-            label: Ukázkové realizace k této službě
-            type: pages
-            layout: cards
-            size: small
-            query: site.find('projects')
-            image:
-              cover: true
-
-      - width: 1/3
-        fields:
-          cover:
-            width: 1/1
-            type: files
-            template: cover
-            info: "{{ file.dimensions }}"
-            uploads:
-              template: cover
-            image:
-              ratio: 5/4
-              cover: true
-            max: 1
-            layout: cards
-            size: full
-
-          sidebarHeadline:
-            type: headline
-            label: Parametry služby
 
           workModel:
             label: Model spolupráce
@@ -115,5 +67,89 @@ tabs:
             type: text
             placeholder: "např. Celá Česká republika a Slovensko"
 
+  # 2. CO SLUŽBA ZAHRNUJE
+  # ----------------------------------------
+  includes:
+    label: Co zahrnuje
+    icon: check
+    columns:
+      - width: 1/1
+        fields:
+          includesHeadline:
+            label: Nadpis sekce Co zahrnuje
+            type: text
+            default: Co zahrnuje
+          includes:
+            label: Položky Co zahrnuje
+            type: structure
+            fields:
+              title:
+                label: Název položky / činnosti
+                type: text
+                width: 1/2
+              text:
+                label: Detailnější popis (volitelný)
+                type: textarea
+                width: 1/2
+
+  # 3. REALIZACE & GALERIE
+  # ----------------------------------------
+  projects:
+    label: Realizace & Galerie
+    icon: image
+    columns:
+      - width: 1/2
+        fields:
+          relatedProjectsHeadline:
+            type: headline
+            label: Ukázkové realizace
+          relatedProjects:
+            label: Vyberte související realizace
+            type: pages
+            layout: cards
+            size: small
+            query: site.find('projects').children.listed
+            image:
+              cover: true
+
+      - width: 1/2
+        fields:
+          galleryHeadline:
+            type: headline
+            label: Fotogalerie detailu
+          gallery:
+            label: Galerie fotografií k této službě
+            type: files
+            layout: cards
+            size: small
+            image:
+              cover: true
+              ratio: 5/4
+
+  # 4. FAQ
+  # ----------------------------------------
+  faq:
+    label: Časté otázky (FAQ)
+    icon: question
+    columns:
+      - width: 1/1
+        fields:
+          faqHeadline:
+            label: Nadpis FAQ
+            type: text
+            default: Časté otázky
+          faq:
+            label: Časté otázky k této službě
+            type: structure
+            fields:
+              question:
+                label: Otázka
+                type: text
+              answer:
+                label: Odpověď
+                type: textarea
+
+  # 5. CTA & SEO
+  # ----------------------------------------
   cta: tabs/cta-subpage
   meta: tabs/meta/page

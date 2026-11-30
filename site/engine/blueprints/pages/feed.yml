@@ -1,56 +1,61 @@
 title: Feed
+icon: newspaper
 
 tabs:
+
+  # 1. ČLÁNKY (BLOG)
+  # ----------------------------------------
   blog:
+    label: Články
+    icon: text
     columns:
       - width: 2/3
         sections:
           listed:
             extends: sections/news
-            headline: News
+            headline: Publikované články
             status: listed
 
       - width: 1/3
         sections:
           drafts:
             extends: sections/news
-            headline: Drafts
+            headline: Rozpracované články (Drafty)
             layout: list
             status: draft
           unlisted:
             extends: sections/news
-            headline: Archive
+            headline: Archiv článků
             layout: list
             status: unlisted
 
-  media:
-    columns:
-      - width: 2/3
-        sections:
-          listed:
-            extends: sections/news
-            headline: News
-            status: listed
-
-      - width: 1/3
-        sections:
-          drafts:
-            extends: sections/news
-            headline: Drafts
-            layout: list
-            status: draft
-          unlisted:
-            extends: sections/news
-            headline: Archive
-            layout: list
-            status: unlisted
-  
+  # 2. ÚVOD & HERO
+  # ----------------------------------------
   content:
+    label: Úvod & Hero
+    icon: document
     columns:
       - width: 1/1
         fields:
+          heroHeadline:
+            type: headline
+            label: Úvodní Hero stránky Feed
           hero:
             extends: fields/hero
+            label: Hero blok (nadpis, text, tlačítko)
+
+  # 3. SOCIÁLNÍ SÍTĚ
+  # ----------------------------------------
+  socials:
+    label: Sociální sítě
+    icon: share
+    columns:
+      - width: 1/1
+        fields:
+          socialsInfo:
+            type: info
+            theme: positive
+            text: "Příspěvky z Instagramu a LinkedIn se na této stránce načítají automaticky prostřednictvím API a lokální cache. Přístupový token pro Instagram se spravuje centrálně v Nastavení webu -> Studio."
 
   cta: tabs/cta
   meta: tabs/meta/page

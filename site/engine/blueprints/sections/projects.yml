@@ -1,13 +1,12 @@
 type: pages
-headline: Projects
+headline: Realizace
 parent: site.find("projects")
 size: large
-info: "{{ page.images.count }} image(s)"
+info: "{{ page.images.count }} fotografií"
 layout: cards
 template: project
-empty: Add project
+empty: Žádné realizace
 image:
   query: page.cover.toFile
   cover: true
   ratio: 5/3
-#

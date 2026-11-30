@@ -1,41 +1,31 @@
-title: Lecture
+title: Detail realizace
+icon: image
 
 status:
-  draft: true
-  unlisted: true
-  listed: true
+  draft: Rozpracováno (Draft)
+  unlisted: Neveřejné (Unlisted)
+  listed: Zveřejněno (Publikováno)
 
 tabs:
-  content:
-    columns:
-      - width: 1/1
 
-        fields:
-          hero:
-            extends: fields/hero
-          cover:
-            extends: fields/cover
-          intro:
-            type: writer
-          details:
-            extends: fields/section
-            label: Details
-          before:
-            extends: fields/cover
-            width: 1/2
-          after:
-            extends: fields/cover
-            width: 1/2
-          quote:
-            extends: fields/section
-            label: Quote
+  # 1. ZÁKLADNÍ INFORMACE & PARAMETRY
+  # ----------------------------------------
   info:
+    label: Parametry & Informace
+    icon: info
     columns:
       - width: 2/3
         fields:
           mainHeadline:
             type: headline
-            label: Základní informace
+            label: Úvod a specifikace projektu
+          intro:
+            label: Úvodní představení realizace (Perex)
+            type: writer
+
+          specsHeadline:
+            type: headline
+            label: Základní parametry
           client:
             width: 1/2
             label: Klient
@@ -51,11 +41,11 @@ tabs:
           size:
             width: 1/2
             type: text
-            label: Velikost
+            label: Velikost prostoru (např. 1 200 m²)
 
           teamHeadline:
             type: headline
-            label: Realizace a autoři
+            label: Realizační tým a autoři
           architect:
             width: 1/1
             label: Architektonický návrh / koncept
@@ -64,10 +54,10 @@ tabs:
           team:
             width: 1/1
             type: multiselect
-            label: Tým U1
+            label: Tým U1 (Zapojení lidé)
             options:
               type: query
-              query: site.index.filterBy("intendedTemplate", "in", ["employee"])
+              query: site.index.filterBy("intendedTemplate", "in", ["employee"]).filterBy("isListed", true)
               text: "{{ page.title }}"
               value: "{{ page.title }}"
           photo:
@@ -77,10 +67,10 @@ tabs:
 
           customHeadline:
             type: headline
-            label: Doplňující specifikace
+            label: Doplňující položky parametrů
           customInfo:
-            label: Variabilní položky
-            help: "Zadejte další informace o projektu (např. Koncept, Spolupráce / Collab, Vybavení / Furnishing apod.)"
+            label: Variabilní parametry
+            help: "Zadejte další informace o projektu (např. Koncept, Spolupráce, Vybavení apod.)"
             type: structure
             columns:
               label:
@@ -89,34 +79,42 @@ tabs:
                 width: 2/3
             fields:
               label:
-                label: Položka
+                label: Název parametru
                 type: text
                 width: 1/3
-                placeholder: "např. Spolupráce, Koncept, Vybavení..."
+                placeholder: "např. Spolupráce, Koncept, Nábytek..."
               value:
                 label: Hodnota
                 type: text
                 width: 2/3
-                placeholder: "např. Název studia, partnera, popis..."
+                placeholder: "např. Název partnera, popis..."
 
       - width: 1/3
         fields:
+          coverHeadline:
+            type: headline
+            label: Hlavní fotografie (Cover)
+          cover:
+            extends: fields/cover
+            label: Hlavní fotka realizace
+
           taxonomyHeadline:
             type: headline
-            label: Kategorie a filtry
+            label: Kategorie, filtry a služby
+          solutions:
+            type: multiselect
+            label: Služby v projektu
+            help: "Vyberte služby, které se v realizaci uplatnily"
+            options:
+              type: query
+              query: site.index.filterBy("intendedTemplate", "in", ["solution"]).filterBy("isListed", true)
+              text: "{{ page.title }}"
+          industry:
+            type: tags
+            label: Obor podnikání klienta
           space:
             type: tags
             label: Typ prostoru
-          industry:
-            type: tags
-            label: Obor podnikání
-          solutions:
-            type: multiselect
-            label: Služby
-            options:
-              type: query
-              query: site.index.filterBy("intendedTemplate", "in", ["solution"])
-              text: "{{ page.title }}"
           production:
             type: tags
             label: Výroba
@@ -124,12 +122,58 @@ tabs:
             type: tags
             label: Hashtagy
 
-  gallery:
+  # 2. OBSAH & EDITORIAL
+  # ----------------------------------------
+  content:
+    label: Obsah & Bloky
+    icon: document
     columns:
       - width: 2/3
         fields:
+          heroHeadline:
+            type: headline
+            label: Hero blok realizace
+          hero:
+            extends: fields/hero
+            label: Vlastní Hero obsah
+
+          detailsHeadline:
+            type: headline
+            label: Detailní texty
+          details:
+            extends: fields/section
+            label: Textové bloky / Detaily projektu
+
+          quoteHeadline:
+            type: headline
+            label: Citace v textu
+          quote:
+            extends: fields/section
+            label: Citace / Zvýrazněný text
+
+      - width: 1/3
+        fields:
+          beforeAfterHeadline:
+            type: headline
+            label: Porovnání Před a Po (Slider)
+          before:
+            extends: fields/cover
+            label: Fotografie PŘED
+          after:
+            extends: fields/cover
+            label: Fotografie PO
+
+  # 3. FOTOGALERIE
+  # ----------------------------------------
+  gallery:
+    label: Fotogalerie
+    icon: camera
+    columns:
+      - width: 1/1
+        fields:
           gallery:
             width: 1/1
+            label: Fotogalerie realizace
             type: files
             template: cover
             info: "{{ file.dimensions }}"
@@ -140,53 +184,43 @@ tabs:
               cover: true
             layout: cards
             size: large
-            empty: No images yet
-      - width: 1/3
-        fields:
-          
+            empty: Žádné nahrané fotografie
 
+  # 4. REFERENCE KLIENTA
+  # ----------------------------------------
   testimonial:
+    label: Reference klienta
+    icon: quote
     columns:
       - width: 2/3
         fields:
+          testimonialQuoteHeadline:
+            type: headline
+            label: Citace klienta
           testimonialQuote:
             type: writer
-            label: Quote
+            label: Text reference klienta
 
       - width: 1/3
         fields:
-          
+          testimonialAuthorHeadline:
+            type: headline
+            label: Autor reference
           testimonialAuthor:
             type: text
-            label: Author
+            label: Jméno zástupce klienta
           testimonialPosition:
             type: text
-            label: Position
+            label: Pozice / Společnost
           testimonialImage:
             type: files
-            label: Image/Logo
+            label: Logo společnosti nebo portrét
             template: logo
-            info: "{{ file.dimensions }}"
-            uploads:
-              template: logo
-            image:
-              ratio: 4/5
-              cover: true
             max: 1
             layout: cards
             size: small
-  
-  extras:
-    columns:
-      - width: 2/3
-        fields:
-          extras:
-            extends: fields/section
 
-      - width: 1/3
-        fields:
-          password:
-            type: text
-
+  # 5. CTA & SEO
+  # ----------------------------------------
   cta: tabs/cta-subpage
   meta: tabs/meta/page

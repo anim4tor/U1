@@ -1,9 +1,14 @@
-title: Error
+title: Chybová stránka (404)
+icon: alert
 
 tabs:
   content:
-    fields:
-      error:
-        extends: fields/section
+    label: Obsah
+    columns:
+      - width: 1/1
+        fields:
+          error:
+            extends: fields/section
+            label: Chybové hlášení (nadpis, text, tlačítko)
         
   meta: tabs/meta/page

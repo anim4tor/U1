@@ -4,7 +4,11 @@
 			<div class="header__seg header__logo flex justify__start align__center" data-reveal>
 				<a class="header__logo-link flex align__center" href="<?= page('home')->url() ?>" aria-label="U1 Space Design">
 					<div class="header__logo-wrap flex align__center">
-						<?= svg('public/assets/images/fig_logo_type.svg') ?>
+						<?php if ($logo = $site->logo()->toFile()): ?>
+							<?= $logo->extension() === 'svg' ? svg($logo) : $logo ?>
+						<?php else: ?>
+							<?= svg('public/assets/images/fig_logo_type.svg') ?>
+						<?php endif ?>
 					</div>
 				</a>	
 			</div>
@@ -41,7 +45,7 @@
 
 			<div class="header__seg header__cta flex align__center inner-x__05 inner-r__02">
 				<?= snippet('atoms/Button', [
-					'label' => 'Poptat projekt',
+					'label' => $site->headerCtaLabel()->or('Poptat projekt'),
 					'theme' => 'acc',
 					'css'   => 'inner-x__1 font__size__small bold',
 					'node'  => 'data-contact-toggle="inquiry" type="button"'
@@ -68,13 +72,13 @@
 						<!-- <div class="label upper xs op__4">(Contact)</div> -->
 						<div class="grid__2 gap__02">
 							<?= snippet('atoms/Button', [
-								'label' => 'Domluvit schůzku',
+								'label' => $site->headerMeetingLabel()->or('Domluvit schůzku'),
 								'theme' => 'invert-ghost',
 								'css'   => 'justify__center',
 								'node'  => 'data-scroll data-contact-toggle="contact" type="button"'
 							]) ?>
 							<?= snippet('atoms/Button', [
-								'label' => 'Poptat projekt',
+								'label' => $site->headerCtaLabel()->or('Poptat projekt'),
 								'theme' => 'acc',
 								'css'   => 'justify__center',
 								'node'  => 'data-scroll data-contact-toggle="inquiry" type="button"'

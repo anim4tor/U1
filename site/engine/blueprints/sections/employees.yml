@@ -1,12 +1,11 @@
 type: pages
-headline: Employee
+headline: Zaměstnanci
 parent: site.find("about")
 size: small
 layout: cards
 template: employee
-empty: Add employee
+empty: Žádní zaměstnanci
 image:
   query: page.photo.toFile
   cover: true
   ratio: 4/5
-#

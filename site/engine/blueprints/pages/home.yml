@@ -1,74 +1,210 @@
 title: Home
+icon: home
 
 tabs:
-  content:
+
+  # 1. ÚVOD & O NÁS
+  # ----------------------------------------
+  intro:
+    label: Úvod & O nás
+    icon: home
     columns:
-      - width: 3/4
+      - width: 2/3
         fields:
+          heroHeadline:
+            type: headline
+            label: Úvodní obrazovka (Hero)
           hero:
             extends: fields/hero
-            width: 1/2
-          heroSlider:
-            label: Hero Projects
-            type: pages
-            query: site.find('projects')
-            width: 1/2
+            label: Hero blok
 
+          aboutHeadline:
+            type: headline
+            label: Sekce O studiu
           about:
-            width: 1/1
             extends: fields/section
-            label: About
-          aboutFigures:
-            width: 1/1
-            type: structure
-            fields:
-              feature:
-                label: Number
-                type: text
-              label:
-                label: Label
-                type: text
-          
-          projects:
-            width: 1/1
-            extends: fields/section
-            label: Projects
-          featuredProjects:
-            width: 1/2
-            label: Featured Projects
+            label: O studiu (nadpis, text, tlačítko)
+
+      - width: 1/3
+        fields:
+          heroSliderHeadline:
+            type: headline
+            label: Realizace v Hero
+          heroSlider:
+            label: Realizace pro carousel v pozadí
             type: pages
+            query: site.find('projects').children.listed
             layout: list
-            query: site.find('projects')
             image:
               cover: true
-          featuredTestimonials:
-            width: 1/2
-            label: Featured Testimonials
+
+          aboutFiguresHeadline:
+            type: headline
+            label: Klíčová čísla / Fakta
+          aboutFigures:
+            label: Čísla studia (Figures)
+            type: structure
+            columns:
+              feature:
+                width: 1/3
+              label:
+                width: 2/3
+            fields:
+              feature:
+                label: Číslo / Hodnota (např. 25, 2, 1.)
+                type: text
+                width: 1/3
+              label:
+                label: Popis (např. let navrhujeme a stavíme...)
+                type: text
+                width: 2/3
+
+  # 2. REALIZACE
+  # ----------------------------------------
+  projects:
+    label: Realizace
+    icon: image
+    columns:
+      - width: 2/3
+        fields:
+          projectsHeadline:
+            type: headline
+            label: Hlavička sekce realizací
+          projects:
+            extends: fields/section
+            label: Realizace (label, nadpis, tlačítko)
+
+      - width: 1/3
+        fields:
+          featuredProjectsHeadline:
+            type: headline
+            label: Výběr realizací
+          featuredProjects:
+            label: Vybrané realizace (Carousel)
             type: pages
-            query: site.find('projects')
+            layout: list
+            query: site.find('projects').children.listed
+            image:
+              cover: true
 
-          process:
-            width: 1/1
-            extends: fields/section
-            label: Process
+          featuredTestimonialsHeadline:
+            type: headline
+            label: Reference klientů
+          featuredTestimonials:
+            label: Realizace s referencí (Citace)
+            type: pages
+            query: site.find('projects').children.listed
+            layout: list
+            image:
+              cover: true
 
+  # 3. SLUŽBY & SPOLUPRÁCE
+  # ----------------------------------------
+  services:
+    label: Služby & Spolupráce
+    icon: layers
+    columns:
+      - width: 1/2
+        fields:
+          servicesHeadline:
+            type: headline
+            label: Sekce Služby
           services:
-            width: 1/1
             extends: fields/section
-            label: Services
+            label: Služby (label, nadpis, perex, tlačítko)
 
+          processHeadline:
+            type: headline
+            label: Sekce Proces (Jak pracujeme)
+          processInfo:
+            type: info
+            theme: positive
+            text: "Jednotlivé kroky procesu jsou definovány 1× v sekci Služby (DRY). Zde upravujete pouze nadpis a tlačítko této sekce."
+          process:
+            extends: fields/section
+            label: Proces (label, nadpis)
+
+      - width: 1/2
+        fields:
+          cooperationHeadline:
+            type: headline
+            label: Sekce Jak spolupracovat
+          cooperationHeading:
+            label: Nadpis sekce
+            type: text
+            default: Jak s námi můžete spolupracovat
+          cooperationItems:
+            label: Modely spolupráce (Karty)
+            type: structure
+            fields:
+              badge:
+                label: Štítek / Badge (např. Vše pod jednou smlouvou)
+                type: text
+                width: 1/2
+              title:
+                label: Název modelu
+                type: text
+                width: 1/2
+              text:
+                label: Stručný popis
+                type: textarea
+              url:
+                label: Odkaz (URL nebo slug např. services)
+                type: text
+                width: 2/3
+                default: services
+              main:
+                label: Zvýrazněná karta (tmavý styl)
+                type: toggle
+                width: 1/3
+                default: false
+
+  # 4. TÝM & DŮVĚRA
+  # ----------------------------------------
+  trust:
+    label: Tým & Důvěra
+    icon: users
+    columns:
+      - width: 1/2
+        fields:
+          teamsHeadline:
+            type: headline
+            label: Sekce Týmy
+          teamsInfo:
+            type: info
+            theme: positive
+            text: "Seznam týmů a jejich členů se načítá centrálně z O nás (DRY). Zde nastavujete nadpis, úvodní text a odkaz."
           teams:
-            width: 1/1
             extends: fields/section
-            label: Teams
+            label: Týmy (label, nadpis, text, tlačítko)
 
+          recognitionHeadline:
+            type: headline
+            label: Napsali o nás (Média)
+          recognitionHeading:
+            label: Titulek sekce
+            type: text
+            default: Napsali o nás
+          recognitionLogos:
+            label: Loga médií
+            type: files
+            template: logo
+            uploads:
+              template: logo
+            layout: cards
+            help: "Nahrajte loga médií pro běžící pás. Pokud je prázdné, použijí se výchozí loga z podkladů."
+
+      - width: 1/2
+        fields:
+          faqHeadline:
+            type: headline
+            label: Časté otázky (FAQ)
           faqHeading:
             label: Nadpis sekce FAQ
             type: text
             default: Časté otázky
-
           faq:
-            label: Časté otázky (FAQ)
+            label: Otázky a odpovědi
             type: structure
             fields:
               question:
@@ -78,22 +214,27 @@ tabs:
                 label: Odpověď
                 type: textarea
 
-      - width: 1/4
-        sticky: true
+  # 5. ŘAZENÍ SEKCE
+  # ----------------------------------------
+  layout:
+    label: Řazení sekcí
+    icon: sort
+    columns:
+      - width: 1/1
         fields:
           order:
-            type: structure 
-            wysiwyg: true
+            type: structure
+            label: Pořadí sekcí na Homepage
+            help: "Můžete měnit pořadí jednotlivých sekcí tažením myší."
             fields:
               label:
-                label: Choose Section Layout
+                label: Vyberte sekci
                 type: select
                 options: query
                 query:
                   fetch: page.getCurrentAndGlobalSnippets
                   text: "{{ item.text }}"
                   value: "{{ item.value }}"
-    
 
   cta: tabs/cta
   meta: tabs/meta/page

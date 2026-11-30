@@ -1,13 +1,12 @@
 type: pages
-headline: Solutions
+headline: Služby
 parent: site.find("services")
 size: large
 info: "{{ page.category }}"
 layout: cards
 template: solution
-empty: Add solution
+empty: Žádné služby
 image:
   query: page.cover.toFile
   cover: true
   ratio: 5/3
-#

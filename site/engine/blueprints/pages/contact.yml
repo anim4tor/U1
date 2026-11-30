@@ -1,15 +1,35 @@
-title: Contact
+title: Kontakt
+icon: phone
 
 tabs:
-  content:
+
+  # 1. ÚVOD & ODDĚLENÍ
+  # ----------------------------------------
+  info:
+    label: Úvod & Oddělení
+    icon: mail
     columns:
-      - width: 3/4
+      - width: 1/2
         fields:
+          heroHeadline:
+            type: headline
+            label: Úvodní Hero blok
           hero:
             extends: fields/hero
+            label: Hero blok
+
+          introHeadline:
+            type: headline
+            label: Úvodní text
           intro:
             extends: fields/header
+            label: Úvodní blok kontaktů
 
+      - width: 1/2
+        fields:
+          departmentsHeadline:
+            type: headline
+            label: Kontakty na oddělení
           departmentsHeading:
             label: Nadpis sekce oddělení
             type: text
@@ -19,7 +39,7 @@ tabs:
             type: text
             default: Poptávku můžete poslat i přes formulář, otevře ho tlačítko Poptat projekt.
           departments:
-            label: Kontakty na oddělení
+            label: Seznam oddělení
             type: structure
             fields:
               name:
@@ -35,6 +55,17 @@ tabs:
                 type: text
                 width: 1/3
 
+  # 2. SHOWROOM & FAKTURACE
+  # ----------------------------------------
+  locations:
+    label: Pobočky & Fakturace
+    icon: map-pin
+    columns:
+      - width: 2/3
+        fields:
+          locationsHeadline:
+            type: headline
+            label: Pobočky a showroomy
           locationsHeading:
             label: Nadpis showroomů a poboček
             type: text
@@ -44,7 +75,7 @@ tabs:
             type: structure
             fields:
               title:
-                label: Město / Název
+                label: Město / Název pobočky
                 type: text
                 width: 1/2
               address:
@@ -52,7 +83,7 @@ tabs:
                 type: text
                 width: 1/2
               note:
-                label: Poznámka (např. budova)
+                label: Poznámka (např. budova, patro)
                 type: text
                 width: 1/2
               mapUrl:
@@ -60,10 +91,15 @@ tabs:
                 type: url
                 width: 1/2
               image:
-                label: Fotografie
+                label: Fotografie showroomu
                 type: files
                 max: 1
 
+      - width: 1/3
+        fields:
+          billingHeadline:
+            type: headline
+            label: Fakturační údaje společnosti
           billingLabel:
             label: Popisek fakturačních údajů
             type: text
@@ -71,16 +107,22 @@ tabs:
           billingText:
             label: Text fakturačních údajů
             type: textarea
-            default: U1 s.r.o. · Nejedlého 373/1, 638 00 Brno-Lesná · IČO 26273179 · DIČ CZ26273179 · Krajský soud v Brně, oddíl C, vložka 41126
+            default: "U1 s.r.o. · Nejedlého 373/1, 638 00 Brno-Lesná · IČO 26273179 · DIČ CZ26273179 · Krajský soud v Brně, oddíl C, vložka 41126"
 
-      - width: 1/4
-        sticky: true
+  # 3. ROZVRŽENÍ
+  # ----------------------------------------
+  layout:
+    label: Řazení sekcí
+    icon: sort
+    columns:
+      - width: 1/1
         fields:
           order:
-            type: structure 
+            type: structure
+            label: Pořadí sekcí na stránce Kontakt
             fields:
               label:
-                label: Choose Section Layout
+                label: Vyberte sekci
                 type: select
                 options: query
                 query:

@@ -1,6 +1,7 @@
 <?php
-$title = 'Jak s námi můžete spolupracovat';
-$items = [
+$title = $page->cooperationHeading()->or('Jak s námi můžete spolupracovat');
+
+$defaultItems = [
     [
         'badge' => 'Vše pod jednou smlouvou',
         'title' => 'Kanceláře na klíč',
@@ -23,6 +24,25 @@ $items = [
         'main' => false
     ]
 ];
+
+$items = [];
+if ($page->cooperationItems()->isNotEmpty()) {
+    foreach ($page->cooperationItems()->toStructure() as $rawItem) {
+        $rawUrl = $rawItem->url()->value();
+        $targetUrl = str_starts_with($rawUrl, 'http') ? $rawUrl : url($rawUrl ?: 'services');
+        $items[] = [
+            'badge' => $rawItem->badge()->value(),
+            'title' => $rawItem->title()->value(),
+            'text'  => $rawItem->text()->value(),
+            'url'   => $targetUrl,
+            'main'  => $rawItem->main()->toBool()
+        ];
+    }
+}
+
+if (empty($items)) {
+    $items = $defaultItems;
+}
 ?>
 <section class="cooperation radius" theme="light" data-scroll>
 	<div class="grid place__start-stretch gap__1 inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3">
