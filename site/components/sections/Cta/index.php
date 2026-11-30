@@ -1,5 +1,6 @@
 <?php 
-$ctaData = $page->resolvedCta('contact');
+$type = in_array($page->intendedTemplate()->name(), ['career', 'job']) ? 'career' : 'contact';
+$ctaData = $page->resolvedCta($type);
 ?>
 <?php if ($ctaData && $ctaData->isNotEmpty()) : ?>
 <?php $GLOBALS['hasCtaSection'] = true; ?>

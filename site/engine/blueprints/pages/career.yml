@@ -276,5 +276,27 @@ tabs:
                   text: "{{ item.text }}"
                   value: "{{ item.value }}"
 
-  cta: tabs/cta
+  # 5. KARIÉRNÍ CTA
+  # ----------------------------------------
+  cta:
+    label: Kariérní CTA
+    icon: bolt
+    columns:
+      - width: 2/3
+        fields:
+          careerCtaInfo:
+            type: info
+            theme: info
+            text: |
+              **Kariérní CTA sekce (pro Kariéru a Pozice)**
+              Tato sekce se zobrazuje ve spodní části stránky Kariéra a automaticky ji dědí všechny otevřené pozice (pokud si na pozici nenastavíte unikátní CTA).
+              
+              Zahrnuje fotografii HR partnerky, nadpis, text a akční tlačítka (*Volné pozice*, *Poslat životopis*), a zároveň napájí plovoucí spodní lištu (floating CTA) na detailu každé pozice.
+          careerCtaHeadline:
+            type: headline
+            label: Obsah kariérního CTA
+          cta:
+            extends: fields/section
+            label: Kariérní CTA blok
+
   meta: tabs/meta/page

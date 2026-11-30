@@ -329,3 +329,94 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- CTA zápatí -->
 <?= snippet('sections/Cta/career') ?>
+
+<?php
+$ctaImage = null;
+$ctaHeading = 'Máš o pozici zájem? Dej nám vědět!';
+$ctaSub = 'Zuzana Lucková, HR Partner';
+$careerPage = page('career') ?? site()->find('career');
+$positionsUrl = $careerPage ? $careerPage->url() : url('career');
+$openJobsCount = $careerPage ? $careerPage->children()->listed()->count() : 5;
+
+$resolvedJobCta = $page->resolvedCta('career');
+if ($resolvedJobCta && $resolvedJobCta->isNotEmpty()) {
+	foreach ($resolvedJobCta->toBlocks() as $block) {
+		if ($block->type() === 'image' && $img = $block->image()->toFile()) {
+			$ctaImage = $img;
+		}
+		if ($block->type() === 'heading' && $block->text()->isNotEmpty()) {
+			$ctaHeading = strip_tags(str_replace('<br>', ' ', $block->text()->value()));
+		}
+		if ($block->type() === 'text' && $block->text()->isNotEmpty()) {
+			$ctaSub = strip_tags(html_entity_decode($block->text()->value()));
+		}
+		if ($block->type() === 'button' && $block->href()->isNotEmpty()) {
+			if ($targetPage = $block->href()->toPage()) {
+				$positionsUrl = $targetPage->url();
+			}
+		}
+	}
+}
+?>
+<div class="job-sticky-cta" data-job-sticky-cta>
+	<div class="job-sticky-cta__card" theme="dark">
+		<div class="job-sticky-cta__left">
+			<?php if ($ctaImage) : ?>
+				<div class="job-sticky-cta__avatar">
+					<img src="<?= $ctaImage->url() ?>" alt="<?= html($ctaSub) ?>">
+				</div>
+			<?php endif ?>
+			<div class="job-sticky-cta__content">
+				<span class="job-sticky-cta__title"><?= $ctaHeading ?></span>
+				<span class="job-sticky-cta__sub"><?= $ctaSub ?></span>
+			</div>
+		</div>
+		<div class="flex gap__02 align__center">
+			<?= snippet('atoms/Button', [
+				'url'   => $positionsUrl,
+				'label' => 'Volné pozice (' . $openJobsCount . ')',
+				'theme' => 'invert-ghost',
+				'hover' => 'invert',
+			]) ?>
+			<?= snippet('atoms/Button', [
+				'label' => 'Mám zájem o pozici',
+				'icon'  => 'arrow-right',
+				'theme' => 'acc',
+				'hover' => 'dark',
+				'node'  => 'data-contact-toggle="inquiry"'
+			]) ?>
+		</div>
+	</div>
+</div>
+
+<script>
+	(function() {
+		const initStickyCta = () => {
+			const bigCta = document.querySelector('section.cta');
+			const stickyCta = document.querySelector('[data-job-sticky-cta]');
+			if (!bigCta || !stickyCta) return;
+
+			const observer = new IntersectionObserver((entries) => {
+				entries.forEach(entry => {
+					if (entry.isIntersecting) {
+						stickyCta.classList.add('is-hidden');
+					} else {
+						stickyCta.classList.remove('is-hidden');
+					}
+				});
+			}, {
+				root: null,
+				rootMargin: '0px 0px 80px 0px',
+				threshold: 0
+			});
+
+			observer.observe(bigCta);
+		};
+
+		if (document.readyState === 'loading') {
+			document.addEventListener('DOMContentLoaded', initStickyCta);
+		} else {
+			initStickyCta();
+		}
+	})();
+</script>

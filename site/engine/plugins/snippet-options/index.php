@@ -130,9 +130,13 @@ Kirby::plugin('yourname/snippet-options', [
                 }
             }
 
-            // 3. Fallback to site global CTA
+            // 3. Fallback to site global CTA or career page
             $site = $this->site();
             if ($type === 'career') {
+                $careerPage = $site->find('career');
+                if ($careerPage && $careerPage->cta()->isNotEmpty()) {
+                    return $careerPage->cta();
+                }
                 if ($site->ctaCareer()->isNotEmpty()) {
                     return $site->ctaCareer();
                 }

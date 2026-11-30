@@ -191,15 +191,11 @@ tabs:
           ctaInfo:
             type: info
             theme: positive
-            text: "Tyto dvě CTA sekce se automaticky zobrazují nad patičkou na všech stránkách webu, pokud podstránka nemá zapnuté vlastní unikátní CTA."
+            text: "Tato výchozí CTA sekce se automaticky zobrazuje nad patičkou na stránkách webu, pokud stránka nemá nastavené vlastní unikátní CTA (stránky Kariéra a Pozice mají vlastní přizpůsobitelné CTA)."
 
           ctaContact:
             extends: fields/section
             label: Výchozí CTA pro poptávku projektu (Contact)
-
-          ctaCareer:
-            extends: fields/section
-            label: Výchozí CTA pro kariéru (Career)
 
   # CONTACT & STUDIO
   # -------------------
