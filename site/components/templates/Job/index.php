@@ -331,31 +331,52 @@ document.addEventListener('DOMContentLoaded', function() {
 <?= snippet('sections/Cta/career') ?>
 
 <?php
-$ctaImage = null;
-$ctaHeading = 'Máš o pozici zájem? Dej nám vědět!';
-$ctaSub = 'Zuzana Lucková, HR Partner';
 $careerPage = page('career') ?? site()->find('career');
 $positionsUrl = $careerPage ? $careerPage->url() : url('career');
 $openJobsCount = $careerPage ? $careerPage->children()->listed()->count() : 5;
 
-$resolvedJobCta = $page->resolvedCta('career');
-if ($resolvedJobCta && $resolvedJobCta->isNotEmpty()) {
-	foreach ($resolvedJobCta->toBlocks() as $block) {
-		if ($block->type() === 'image' && $img = $block->image()->toFile()) {
-			$ctaImage = $img;
-		}
-		if ($block->type() === 'heading' && $block->text()->isNotEmpty()) {
-			$ctaHeading = strip_tags(str_replace('<br>', ' ', $block->text()->value()));
-		}
-		if ($block->type() === 'text' && $block->text()->isNotEmpty()) {
-			$ctaSub = strip_tags(html_entity_decode($block->text()->value()));
-		}
-		if ($block->type() === 'button' && $block->href()->isNotEmpty()) {
-			if ($targetPage = $block->href()->toPage()) {
-				$positionsUrl = $targetPage->url();
+// 1. Dedicated floating CTA fields (from specific job if overridden, or from career)
+$ctaImage = ($page->floatingCtaAvatar()->isNotEmpty() ? $page->floatingCtaAvatar()->toFile() : null)
+    ?? ($careerPage && $careerPage->floatingCtaAvatar()->isNotEmpty() ? $careerPage->floatingCtaAvatar()->toFile() : null);
+
+$ctaHeading = ($page->floatingCtaTitle()->isNotEmpty() ? $page->floatingCtaTitle()->value() : null)
+    ?? ($careerPage && $careerPage->floatingCtaTitle()->isNotEmpty() ? $careerPage->floatingCtaTitle()->value() : null);
+
+$ctaSub = ($page->floatingCtaSubtitle()->isNotEmpty() ? $page->floatingCtaSubtitle()->value() : null)
+    ?? ($careerPage && $careerPage->floatingCtaSubtitle()->isNotEmpty() ? $careerPage->floatingCtaSubtitle()->value() : null);
+
+$btnApplyText = ($page->floatingCtaButtonText()->isNotEmpty() ? $page->floatingCtaButtonText()->value() : null)
+    ?? ($careerPage && $careerPage->floatingCtaButtonText()->isNotEmpty() ? $careerPage->floatingCtaButtonText()->value() : 'Mám zájem o pozici');
+
+// 2. Fallback to blocks from resolvedCta('career')
+if (!$ctaHeading || !$ctaImage) {
+	$resolvedJobCta = $page->resolvedCta('career');
+	if ($resolvedJobCta && $resolvedJobCta->isNotEmpty()) {
+		foreach ($resolvedJobCta->toBlocks() as $block) {
+			if (!$ctaImage && $block->type() === 'image' && $img = $block->image()->toFile()) {
+				$ctaImage = $img;
+			}
+			if (!$ctaHeading && $block->type() === 'heading' && $block->text()->isNotEmpty()) {
+				$ctaHeading = strip_tags(str_replace('<br>', ' ', $block->text()->value()));
+			}
+			if (!$ctaSub && $block->type() === 'text' && $block->text()->isNotEmpty()) {
+				$ctaSub = strip_tags(html_entity_decode($block->text()->value()));
+			}
+			if ($block->type() === 'button' && $block->href()->isNotEmpty()) {
+				if ($targetPage = $block->href()->toPage()) {
+					$positionsUrl = $targetPage->url();
+				}
 			}
 		}
 	}
+}
+
+// 3. Fallbacks
+$ctaHeading = $ctaHeading ?? 'Máte o pozici zájem? Napište nám.';
+$ctaSub = $ctaSub ?? 'Zuzana Lucková, HR Partner';
+if (!$ctaImage) {
+	$ctaImage = site()->files()->filterBy('name', '*=', 'contact_hr')->first()
+		?? site()->images()->first();
 }
 ?>
 <div class="job-sticky-cta" data-job-sticky-cta>
@@ -379,7 +400,7 @@ if ($resolvedJobCta && $resolvedJobCta->isNotEmpty()) {
 				'hover' => 'invert',
 			]) ?>
 			<?= snippet('atoms/Button', [
-				'label' => 'Mám zájem o pozici',
+				'label' => $btnApplyText,
 				'icon'  => 'arrow-right',
 				'theme' => 'acc',
 				'hover' => 'dark',

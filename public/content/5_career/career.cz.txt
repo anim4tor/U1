@@ -294,6 +294,24 @@ Cta: [{"content":{"image":["file://WEVIRVoPipvIkHdc"],"hasparallax":"false","par
 
 ----
 
+Floatingctatitle: Máte o pozici zájem? Napište nám.
+
+----
+
+Floatingctasubtitle: Zuzana Lucková, HR Partner
+
+----
+
+Floatingctaavatar:
+
+- file://WEVIRVoPipvIkHdc
+
+----
+
+Floatingctabuttontext: Mám zájem o pozici
+
+----
+
 Meta-description: 
 
 ----

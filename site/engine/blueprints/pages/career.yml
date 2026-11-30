@@ -61,18 +61,6 @@ tabs:
             type: text
             default: Vhodnou pozici nevidíte? Pošlete nám životopis na hr@u1.cz.
 
-          ctaApplyHeadline:
-            type: headline
-            label: Kontaktní výzva
-          ctaApplyHeading:
-            label: Nadpis výzvy pro zaslání životopisu
-            type: text
-            default: Máte o pozici zájem? Napište nám.
-          ctaApplyEmail:
-            label: Kontaktní e-mail
-            type: email
-            default: hr@u1.cz
-
   # 2. BENEFITY & KULTURA
   # ----------------------------------------
   culture:
@@ -276,27 +264,62 @@ tabs:
                   text: "{{ item.text }}"
                   value: "{{ item.value }}"
 
-  # 5. KARIÉRNÍ CTA
+  # 5. KARIÉRNÍ CTA & PLOVOUCÍ LIŠTA
   # ----------------------------------------
   cta:
-    label: Kariérní CTA
+    label: Kariérní CTA & Lišta
     icon: bolt
     columns:
-      - width: 2/3
+      - width: 1/1
         fields:
+          floatingCtaHeadline:
+            type: headline
+            label: Plovoucí spodní lišta na pozicích (Floating CTA Bar)
+          floatingCtaInfo:
+            type: info
+            theme: positive
+            text: |
+              Tato plovoucí lišta se zobrazuje ve spodní části obrazovky při prohlížení jakékoliv pracovní pozice.
+              Umožňuje uchazeči rychle otevřít kontaktní formulář nebo přejít zpět na přehled všech volných míst.
+          floatingCtaAvatar:
+            label: Fotografie zástupce HR (Avatar v liště)
+            type: files
+            max: 1
+            uploads:
+              template: image
+            image:
+              cover: true
+              ratio: 1/1
+            width: 1/4
+          floatingCtaTitle:
+            label: Hlavní nadpis lišty
+            type: text
+            placeholder: "Máte o pozici zájem? Napište nám."
+            default: "Máte o pozici zájem? Napište nám."
+            width: 3/4
+          floatingCtaSubtitle:
+            label: Jméno a pracovní role (Podtitul)
+            type: text
+            placeholder: "Zuzana Lucková, HR Partner"
+            default: "Zuzana Lucková, HR Partner"
+            width: 1/2
+          floatingCtaButtonText:
+            label: Text akčního tlačítka
+            type: text
+            placeholder: "Mám zájem o pozici"
+            default: "Mám zájem o pozici"
+            width: 1/2
+
+          careerCtaHeadline:
+            type: headline
+            label: Velká spodní CTA sekce (nad patičkou)
           careerCtaInfo:
             type: info
             theme: info
             text: |
-              **Kariérní CTA sekce (pro Kariéru a Pozice)**
-              Tato sekce se zobrazuje ve spodní části stránky Kariéra a automaticky ji dědí všechny otevřené pozice (pokud si na pozici nenastavíte unikátní CTA).
-              
-              Zahrnuje fotografii HR partnerky, nadpis, text a akční tlačítka (*Volné pozice*, *Poslat životopis*), a zároveň napájí plovoucí spodní lištu (floating CTA) na detailu každé pozice.
-          careerCtaHeadline:
-            type: headline
-            label: Obsah kariérního CTA
+              Tato velká CTA sekce se zobrazuje v zápatí stránky Kariéra a automaticky ji dědí všechny pozice před patičkou webu.
           cta:
             extends: fields/section
-            label: Kariérní CTA blok
+            label: Obsah velké CTA sekce
 
   meta: tabs/meta/page

@@ -9,7 +9,7 @@ tabs:
     label: Příběh & Hodnoty
     icon: book
     columns:
-      - width: 2/3
+      - width: 1/1
         fields:
           storyTabInfo:
             type: info
@@ -54,8 +54,6 @@ tabs:
                 type: text
                 width: 2/3
 
-      - width: 1/3
-        fields:
           valuesHeadline:
             type: headline
             label: Na čem stavíme (Hodnoty)
@@ -89,7 +87,7 @@ tabs:
     label: Tým & Lidé
     icon: users
     columns:
-      - width: 2/3
+      - width: 1/1
         sections:
           teamsSettings:
             type: fields
@@ -145,13 +143,12 @@ tabs:
             headline: Aktivní členové týmu
             status: listed
 
-      - width: 1/3
-        sections:
           drafts:
             extends: sections/employees
             headline: K nástupu (Drafty)
             layout: list
             status: draft
+
           unlisted:
             extends: sections/employees
             headline: Neaktivní / Archiv
@@ -164,7 +161,7 @@ tabs:
     label: Ocenění a nominace
     icon: badge
     columns:
-      - width: 2/3
+      - width: 1/1
         fields:
           awardsTabInfo:
             type: info
