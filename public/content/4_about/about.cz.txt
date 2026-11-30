@@ -10,15 +10,6 @@ Hero: [{"content":{"text":"Jsme U1 Space Design","level":"h1","mod":"l","hasreve
 
 ----
 
-Featuredtestimonials:
-
-- page://4YelEyMbDu0MnevU
-- page://X5ZaG3cFKtoi7WTz
-- page://iw5wpXmSaoxIdHjj
-- page://NVWahod5DcLtOlh5
-
-----
-
 About: [{"content":{"text":"<p>Náš příběh</p>","mod":"","face":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"5e0df47c-57f1-406d-9197-2497acc20f90","isHidden":false,"type":"label"},{"content":{"text":"Jsme tým designérů a architektů, kteří tvoří prostory s hlubším lidským rozměrem.","level":"h3","mod":"s","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d215d6bd-e78a-4705-9435-1aa034f0c716","isHidden":false,"type":"heading"},{"content":{"text":"Vytváříme moderní pracovní a komerční prostory, které propojují estetiku s maximální funkčností. Naším cílem je navrhovat prostředí, kde se lidé cítí přirozeně, motivovaně a svobodně. Každý projekt je pro nás jedinečným dialogem mezi architekturou a firemní kulturou.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"74f54930-d64b-4af1-af0b-b854cd5707a0","isHidden":false,"type":"text"},{"content":{"image":["file://gQrBkYsL9KNrFgwt"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"c333acbf-6d5b-495e-b0f3-d07d97ce65e0","isHidden":false,"type":"image"}]
 
 ----
@@ -58,21 +49,21 @@ Values:
 - 
   step: 1
   value: Odpovědnost za celek
+  detail: '<p>U kanceláří na klíč propojujeme návrh, stavbu a vybavení pod jednou smlouvou. Za dohodnutý rozsah odpovídáme jako jeden partner.</p>'
   figure:
     - file://Hzplof4PlkodvbqM
-  detail: '<p>U kanceláří na klíč propojujeme návrh, stavbu a vybavení pod jednou smlouvou. Za dohodnutý rozsah odpovídáme jako jeden partner.</p>'
 - 
   step: 2
   value: Znalost provedení
+  detail: '<p>Máme vlastní architekty, projektové manažery a stavební tým. Jejich zkušenosti propojujeme při realizaci konkrétního interiéru.</p>'
   figure:
     - file://LIAFLCCTEOYkZ0tC
-  detail: '<p>Máme vlastní architekty, projektové manažery a stavební tým. Jejich zkušenosti propojujeme při realizaci konkrétního interiéru.</p>'
 - 
   step: 3
   value: Respekt k autorství
+  detail: '<p>Stavíme také podle projektů architektonických studií. Jejich autorství uvádíme a naši práci popisujeme podle skutečného rozsahu.</p>'
   figure:
     - file://HXa9UZqdtbPdhTUQ
-  detail: '<p>Stavíme také podle projektů architektonických studií. Jejich autorství uvádíme a naši práci popisujeme podle skutečného rozsahu.</p>'
 
 ----
 
@@ -80,36 +71,42 @@ Teamsheader: [{"content":{"text":"Týmy","level":"h2","mod":"","hasreveal":"fals
 
 ----
 
+Teamsintro: 
+
+----
+
 Teams:
 
 - 
   name: Obchod
-  details: '<p>S vámi projdeme zadání a rozsah spolupráce na interiéru.</p>'
-  figure:
-    - file://LIAFLCCTEOYkZ0tC
   leader:
     - page://FHQvOe3o8GYV6EL7
+  details: >
+    S vámi projdeme zadání a rozsah
+    spolupráce na interiéru.
+  figure:
+    - file://LIAFLCCTEOYkZ0tC
 - 
   name: Architektura a design
+  leader:
+    - page://SGCtsAHVoB3rp6GJ
   details: '<p>Připravujeme dispozice, materiálové řešení a dokumentaci pro realizaci.</p>'
   figure:
     - file://EvzC0b5nfuTdhNrI
-  leader:
-    - page://SGCtsAHVoB3rp6GJ
 - 
   name: Projektové řízení
+  leader:
+    - page://B16gOIE45vW4gRog
   details: '<p>Koordinujeme dodavatele, sledujeme náklady a průběh projektu.</p>'
   figure:
     - file://Hzplof4PlkodvbqM
-  leader:
-    - page://B16gOIE45vW4gRog
 - 
   name: Stavební realizace
+  leader:
+    - page://FHQvOe3o8GYV6EL7
   details: '<p>Provádíme fit-out kanceláří podle našeho návrhu i projektu jiného studia.</p>'
   figure:
     - file://BRZLiXm4VlnbLheE
-  leader:
-    - page://FHQvOe3o8GYV6EL7
 
 ----
 
@@ -126,23 +123,38 @@ Awards:
 - 
   year: "2025"
   title: Kanceláře roku
-  detail: vítěz, Direct pojišťovna
+  detail: Vítěz – Direct pojišťovna
 - 
   year: "2023"
-  title: Grand Prix architektů
-  detail: nominace
+  title: 'Architekt roku & Grand Prix architektů'
+  detail: Nominace – Volareza Restaurace Evropa
 - 
   year: "2022"
   title: Interiér roku
-  detail: nominace
+  detail: Nominace – Plzeňský Prazdroj
 - 
   year: "2021"
-  title: Interiér roku, Kanceláře roku
-  detail: nominace
+  title: 'Kanceláře roku & Interiér roku'
+  detail: Nominace – Hartmann-Rico
 - 
   year: "2018"
   title: Designblok
-  detail: Nejlepší novinka výrobce, ONLY2
+  detail: >
+    Vítěz – Nejlepší novinka výrobce,
+    ONLY2
+
+----
+
+Featuredtestimonials:
+
+- page://4YelEyMbDu0MnevU
+- page://X5ZaG3cFKtoi7WTz
+- page://iw5wpXmSaoxIdHjj
+- page://NVWahod5DcLtOlh5
+
+----
+
+Career: [{"content":{"text":"Staňte se součástí týmu, který tvoří smysluplná místa.","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"ca715af6-ac89-43af-9a8f-eecfe11da498","isHidden":false,"type":"heading"},{"content":{"text":"","mod":"","face":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"8fab0190-b9e2-4092-a560-152a6767164c","isHidden":false,"type":"label"},{"content":{"text":"Hledáme motivované, zvídavé a zapálené talenty, kteří se chtějí podílet na našem růstu a sdílet naše hodnoty.","mod":"","face":"","case":"lower","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"f7cd36bd-697d-44a1-9b79-d9c978dfe267","isHidden":false,"type":"text"},{"content":{"href":"page://VdrNcpDJpzhLQIxA","target":"false","label":"Volné pozice","counter":["page://9a41hc2Jz9NaZ0SH"],"theme":"invert","hover":"dark","size":"default","icon":"arrow-right","hasreveal":"true","bid":"","attr":"","css":"","node":""},"id":"a4e52313-dc62-4372-959d-a1b4dcfd66b5","isHidden":false,"type":"button"},{"content":{"image":["file://LIAFLCCTEOYkZ0tC"],"hasparallax":"true","parallax":2,"hasreveal":"true","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"23032cf4-7798-4dae-95cb-183ae2520af8","isHidden":false,"type":"image"}]
 
 ----
 
@@ -150,11 +162,76 @@ Clientsheading: Pro koho pracujeme
 
 ----
 
-Clients: Direct pojišťovna, Plzeňský Prazdroj, Siemens Healthineers, STRV, IBM, Kentico, Atlas Copco, Continental, Smurfit Westrock, CTP, Hartmann Rico, Konica Minolta, Miele, Grundfos, Phonexia, Purple Technology, Seyfor
+Clients:
 
-----
-
-Career: [{"content":{"text":"Staňte se součástí týmu, který tvoří smysluplná místa.","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"ca715af6-ac89-43af-9a8f-eecfe11da498","isHidden":false,"type":"heading"},{"content":{"text":"","mod":"","face":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"8fab0190-b9e2-4092-a560-152a6767164c","isHidden":false,"type":"label"},{"content":{"text":"Hledáme motivované, zvídavé a zapálené talenty, kteří se chtějí podílet na našem růstu a sdílet naše hodnoty.","mod":"","face":"","case":"lower","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"f7cd36bd-697d-44a1-9b79-d9c978dfe267","isHidden":false,"type":"text"},{"content":{"href":"page://VdrNcpDJpzhLQIxA","target":"false","label":"Volné pozice","counter":["page://9a41hc2Jz9NaZ0SH"],"theme":"invert","hover":"dark","size":"default","icon":"arrow-right","hasreveal":"true","bid":"","attr":"","css":"","node":""},"id":"a4e52313-dc62-4372-959d-a1b4dcfd66b5","isHidden":false,"type":"button"},{"content":{"image":["file://LIAFLCCTEOYkZ0tC"],"hasparallax":"true","parallax":2,"hasreveal":"true","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"23032cf4-7798-4dae-95cb-183ae2520af8","isHidden":false,"type":"image"}]
+- 
+  name: Direct pojišťovna
+  logo:
+    - file://QX2VMaEM56TeJWbf
+- 
+  name: Plzeňský Prazdroj
+  logo:
+    - file://7sawzNhX4zYkvOzK
+- 
+  name: Siemens Healthineers
+  logo:
+    - file://QXxbYFkQYa4TUZoT
+- 
+  name: STRV
+  logo:
+    - file://DoC7aXFJhftw8nr8
+- 
+  name: IBM
+  logo:
+    - file://p98R9ef4MCyrcOGq
+- 
+  name: Kentico
+  logo:
+    - file://AqUKk2DJpa0v0Ls7
+- 
+  name: Atlas Copco
+  logo:
+    - file://JwHQpNCSvPNv4yzp
+- 
+  name: Continental
+  logo:
+    - file://q03P0GHLEAJbgvRY
+- 
+  name: Smurfit Westrock
+  logo:
+    - file://zLWru0NoXRpin89G
+- 
+  name: CTP
+  logo:
+    - file://ubXf9A2Ebnzfqer8
+- 
+  name: Hartmann Rico
+  logo:
+    - file://obFPkjO0fCedvCsE
+- 
+  name: Konica Minolta
+  logo:
+    - file://RwRq7E8Dc89TeD0n
+- 
+  name: Miele
+  logo:
+    - file://ZeefyLV9UJSFGDQ9
+- 
+  name: Grundfos
+  logo:
+    - file://MNRavDK1kaTNIanK
+- 
+  name: Phonexia
+  logo:
+    - file://ZtQHg3Sep0k2nQg8
+- 
+  name: Purple Technology
+  logo:
+    - file://H6EG9nKGncZxmmWZ
+- 
+  name: Seyfor
+  logo:
+    - file://CtRkcX60Ww0ap9fB
 
 ----
 
