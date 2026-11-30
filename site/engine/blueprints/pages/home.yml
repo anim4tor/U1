@@ -235,19 +235,25 @@ tabs:
 
           recognitionHeadline:
             type: headline
-            label: Napsali o nás (Média)
+            label: Napsali o nás (Média & Partneři)
+          recognitionInfo:
+            type: info
+            theme: info
+            text: |
+              **Běžící pás s logy médií**
+              Plynule rotující pás s logy médií a ocenění na Homepage. Zde můžete měnit nadpis a nahrávat, přetahovat nebo mazat jednotlivá loga (SVG i PNG).
           recognitionHeading:
             label: Titulek sekce
             type: text
             default: Napsali o nás
           recognitionLogos:
-            label: Loga médií
+            label: Loga médií v běžícím pásu
             type: files
-            template: logo
+            layout: cards
+            size: small
             uploads:
               template: logo
-            layout: cards
-            help: "Nahrajte loga médií pro běžící pás. Pokud je prázdné, použijí se výchozí loga z podkladů."
+            help: "Přetažením myší změníte pořadí log v pásu. Podporovány jsou SVG i PNG formáty."
 
       - width: 1/2
         fields:

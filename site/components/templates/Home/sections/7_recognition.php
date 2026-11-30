@@ -1,4 +1,3 @@
-<?php if (collection('Team')->isNotEmpty()) : ?>
 <?php
 $recognitionHeading = $page->recognitionHeading()->or('Napsali o nás');
 $uploadedLogos = $page->recognitionLogos()->isNotEmpty() ? $page->recognitionLogos()->toFiles() : null;
@@ -6,7 +5,7 @@ $uploadedLogos = $page->recognitionLogos()->isNotEmpty() ? $page->recognitionLog
 <section class="recognition radius" theme="light" >
 	<div class="flex align__center inner-x__4 gap__2">
 		<div class="no__wrap">
-			<div class="label"><?= esc($recognitionHeading) ?></div>
+			<div class="upper op__6"><?= esc($recognitionHeading) ?></div>
 		</div>
 		<div class="logo-ticker-container">
 			<div class="logo-ticker-track">
@@ -14,7 +13,7 @@ $uploadedLogos = $page->recognitionLogos()->isNotEmpty() ? $page->recognitionLog
 					<?php if ($uploadedLogos && $uploadedLogos->isNotEmpty()): ?>
 						<?php foreach ($uploadedLogos as $l): ?>
 							<figure class="grid place__center-center inner-y__1 op__3">
-								<?= $l->extension() === 'svg' ? svg($l) : $l ?>
+								<?= $l->extension() === 'svg' ? svg($l) : '<img src="' . $l->url() . '" alt="' . esc($l->alt()->or($l->name())) . '" loading="lazy">' ?>
 							</figure>
 						<?php endforeach ?>
 					<?php else: ?>
@@ -29,7 +28,7 @@ $uploadedLogos = $page->recognitionLogos()->isNotEmpty() ? $page->recognitionLog
 					<?php if ($uploadedLogos && $uploadedLogos->isNotEmpty()): ?>
 						<?php foreach ($uploadedLogos as $l): ?>
 							<figure class="grid place__center-center inner-y__1 op__3">
-								<?= $l->extension() === 'svg' ? svg($l) : $l ?>
+								<?= $l->extension() === 'svg' ? svg($l) : '<img src="' . $l->url() . '" alt="' . esc($l->alt()->or($l->name())) . '" loading="lazy">' ?>
 							</figure>
 						<?php endforeach ?>
 					<?php else: ?>
@@ -44,4 +43,3 @@ $uploadedLogos = $page->recognitionLogos()->isNotEmpty() ? $page->recognitionLog
 		</div>
 	</div>
 </section>
-<?php endif ?>

@@ -309,4 +309,14 @@ Recognitionheading: Napsali o nás
 
 ----
 
+Recognitionlogos:
+
+- logo_featured_1.png
+- logo_featured_2.png
+- logo_featured_3.png
+- logo_featured_4.png
+- logo_featured_5.png
+
+----
+
 Uuid: gMJ9MlLXvV9J1haq
