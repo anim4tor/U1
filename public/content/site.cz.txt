@@ -15,15 +15,61 @@ Menumain:
 - page://gMJ9MlLXvV9J1haq
 - page://2KXhsd8bxkU6MDcP
 - page://0j5PLDVM3c0BZlmY
-- page://OnxNo5NPXHwFBup4
-
-----
-
-Menuabout:
-
 - page://YASipJpnQrG05UlL
 - page://9a41hc2Jz9NaZ0SH
 - page://VdrNcpDJpzhLQIxA
+
+----
+
+Headerctalabel: Poptat projekt
+
+----
+
+Headermeetinglabel: Domluvit schůzku
+
+----
+
+Footerslogan: Dobrý design.<br>Dobrý byznys.
+
+----
+
+Footerservices:
+
+- page://IFg7BzaJzY3lYxuN
+- page://tWASAQkaljyTUYxM
+- page://Ob1NrAjJLcuKIwUa
+- page://HVtP2o21xJQJFAZM
+- page://E13lclfMHMJKVCUH
+
+----
+
+Footeraddressbrnotitle: Brno, sídlo
+
+----
+
+Footeraddressbrnotext:
+
+Nejedlého 373/1
+638 00 Brno-Lesná
+
+----
+
+Footeraddressprahatitle: Praha
+
+----
+
+Footeraddressprahatext:
+
+Na Valentince 3336/4
+150 00 Praha 5
+
+----
+
+Footeremail1: info@u1.cz
+
+----
+
+Footeremail2: sales@u1.cz
 
 ----
 

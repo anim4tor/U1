@@ -58,7 +58,12 @@
 					<div class="grid gap__05 inner-y__1">
 						<!-- <div class="label upper xs op__4">(Menu)</div> -->
 						<nav navbar-menu class="grid upper no__wrap">
-							<?php foreach ($pages->listed() as $p): ?>
+							<?php 
+							$expandedLinks = $site->menuMain()->isNotEmpty() 
+								? $site->menuMain()->toPages() 
+								: $pages->listed();
+							?>
+							<?php foreach ($expandedLinks as $p): ?>
 								<div class="grid place__center-center">
 									<a href="<?= $p->url() ?>" class="link <?= ($p->isActive() || $page->parents()->has($p)) ? '' : 'op__4' ?>">
 										<h3 class="larger" data-reveal-text data-reveal-on-navbar data-split-ignore><?= $p->title() ?></h3>

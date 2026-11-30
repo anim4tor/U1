@@ -138,6 +138,79 @@ Kirby::plugin('yourname/snippet-options', [
                 }
             }
             return $site->ctaContact();
+        },
+        'subpageCountInfo' => function () {
+            $template = $this->intendedTemplate()->name();
+            $czechPlural = function ($count, $one, $few, $many) {
+                if ($count === 1) return '1 ' . $one;
+                if ($count >= 2 && $count <= 4) return $count . ' ' . $few;
+                return $count . ' ' . $many;
+            };
+
+            switch ($template) {
+                case 'projects':
+                    $count = $this->children()->listed()->count();
+                    return $czechPlural($count, 'realizace', 'realizace', 'realizací');
+                case 'services':
+                    $count = $this->children()->listed()->count();
+                    return $czechPlural($count, 'služba', 'služby', 'služeb');
+                case 'about':
+                    $count = $this->children()->listed()->count();
+                    return $czechPlural($count, 'člen týmu', 'členové týmu', 'členů týmu');
+                case 'feed':
+                    $count = $this->children()->listed()->count();
+                    return $czechPlural($count, 'článek', 'články', 'článků');
+                case 'career':
+                    $jobs = $this->index()->filterBy('intendedTemplate', 'job')->listed()->count();
+                    return $czechPlural($jobs, 'otevřená pozice', 'otevřené pozice', 'otevřených pozic');
+                case 'home':
+                    return 'Úvodní stránka';
+                case 'contact':
+                    return 'Kontaktní údaje a showroom';
+                default:
+                    $count = $this->children()->listed()->count();
+                    if ($count > 0) {
+                        return $czechPlural($count, 'podstránka', 'podstránky', 'podstránek');
+                    }
+                    return '';
+            }
+        },
+        'panelCardImage' => function () {
+            // 1. Zkusíme vlastní cover
+            if ($this->cover()->isNotEmpty() && $cov = $this->cover()->toFile()) {
+                return $cov;
+            }
+            // 2. Zkusíme vlastní první obrázek
+            if ($img = $this->images()->first()) {
+                return $img;
+            }
+            // 3. Zkusíme cover/photo/image první zalistované podstránky
+            foreach ($this->children()->listed() as $child) {
+                if ($child->cover()->isNotEmpty() && $cov = $child->cover()->toFile()) {
+                    return $cov;
+                }
+                if ($child->photo()->isNotEmpty() && $photo = $child->photo()->toFile()) {
+                    return $photo;
+                }
+                if ($cImg = $child->images()->first()) {
+                    return $cImg;
+                }
+            }
+            // 4. Zkusíme hlouběji zanořené podstránky (např. career -> positions -> job)
+            foreach ($this->children() as $sub) {
+                foreach ($sub->children()->listed() as $subchild) {
+                    if ($subchild->cover()->isNotEmpty() && $cov = $subchild->cover()->toFile()) {
+                        return $cov;
+                    }
+                    if ($subchild->photo()->isNotEmpty() && $photo = $subchild->photo()->toFile()) {
+                        return $photo;
+                    }
+                    if ($scImg = $subchild->images()->first()) {
+                        return $scImg;
+                    }
+                }
+            }
+            return null;
         }
     ]
 ]);
