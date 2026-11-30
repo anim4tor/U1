@@ -161,8 +161,12 @@ Kirby::plugin('yourname/snippet-options', [
                     $count = $this->children()->listed()->count();
                     return $czechPlural($count, 'článek', 'články', 'článků');
                 case 'career':
-                    $jobs = $this->index()->filterBy('intendedTemplate', 'job')->listed()->count();
-                    return $czechPlural($jobs, 'otevřená pozice', 'otevřené pozice', 'otevřených pozic');
+                    $jobs = $this->children()->filterBy('intendedTemplate', 'job')->listed();
+                    if ($jobs->isEmpty()) {
+                        $jobs = $this->index()->filterBy('intendedTemplate', 'job')->listed();
+                    }
+                    $count = $jobs->count();
+                    return $czechPlural($count, 'otevřená pozice', 'otevřené pozice', 'otevřených pozic');
                 case 'home':
                     return 'Úvodní stránka';
                 case 'contact':
@@ -176,37 +180,41 @@ Kirby::plugin('yourname/snippet-options', [
             }
         },
         'panelCardImage' => function () {
-            // 1. Zkusíme vlastní cover
+            $isPhoto = function ($file) {
+                return $file && !in_array(strtolower($file->extension()), ['svg', 'ico']);
+            };
+
+            // 1. Zkusíme vlastní cover (pokud to není SVG)
             if ($this->cover()->isNotEmpty() && $cov = $this->cover()->toFile()) {
-                return $cov;
+                if ($isPhoto($cov)) return $cov;
             }
-            // 2. Zkusíme vlastní první obrázek
-            if ($img = $this->images()->first()) {
-                return $img;
+            // 2. Zkusíme vlastní první fotografii (ignorujeme SVG ikony)
+            foreach ($this->images() as $img) {
+                if ($isPhoto($img)) return $img;
             }
             // 3. Zkusíme cover/photo/image první zalistované podstránky
             foreach ($this->children()->listed() as $child) {
                 if ($child->cover()->isNotEmpty() && $cov = $child->cover()->toFile()) {
-                    return $cov;
+                    if ($isPhoto($cov)) return $cov;
                 }
                 if ($child->photo()->isNotEmpty() && $photo = $child->photo()->toFile()) {
-                    return $photo;
+                    if ($isPhoto($photo)) return $photo;
                 }
-                if ($cImg = $child->images()->first()) {
-                    return $cImg;
+                foreach ($child->images() as $cImg) {
+                    if ($isPhoto($cImg)) return $cImg;
                 }
             }
-            // 4. Zkusíme hlouběji zanořené podstránky (např. career -> positions -> job)
+            // 4. Zkusíme hlouběji zanořené podstránky
             foreach ($this->children() as $sub) {
                 foreach ($sub->children()->listed() as $subchild) {
                     if ($subchild->cover()->isNotEmpty() && $cov = $subchild->cover()->toFile()) {
-                        return $cov;
+                        if ($isPhoto($cov)) return $cov;
                     }
                     if ($subchild->photo()->isNotEmpty() && $photo = $subchild->photo()->toFile()) {
-                        return $photo;
+                        if ($isPhoto($photo)) return $photo;
                     }
-                    if ($scImg = $subchild->images()->first()) {
-                        return $scImg;
+                    foreach ($subchild->images() as $scImg) {
+                        if ($isPhoto($scImg)) return $scImg;
                     }
                 }
             }

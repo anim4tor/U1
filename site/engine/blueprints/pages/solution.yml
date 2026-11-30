@@ -1,5 +1,5 @@
 title: Detail služby
-icon: layer
+icon: layers
 
 status:
   draft: Rozpracováno (Draft)
@@ -16,6 +16,15 @@ tabs:
     columns:
       - width: 2/3
         fields:
+          solutionIntroInfo:
+            type: info
+            theme: info
+            text: |
+              **Základní informace o službě**
+              - **Hero & Texty**: Název, podtitul a detailní představení dané specializace studia.
+              - **Parametry (vpravo)**: Zařazení do kategorie, model spolupráce a územní působnost.
+              - **Cover fotografie**: Reprezentativní snímek služby zobrazený na kartách.
+
           heroHeadline:
             type: headline
             label: Úvodní Hero blok
@@ -75,6 +84,13 @@ tabs:
     columns:
       - width: 1/1
         fields:
+          solutionIncludesInfo:
+            type: info
+            theme: info
+            text: |
+              **Rozsah a činnosti služby (Co zahrnuje)**
+              Konkrétní činnosti, které v rámci této služby pro klienta zajišťujeme (např. *Analýza prostoru, Výkresová dokumentace, Výběr materiálů, Autorský dozor* apod.).
+
           includesHeadline:
             label: Nadpis sekce Co zahrnuje
             type: text
@@ -100,6 +116,13 @@ tabs:
     columns:
       - width: 1/2
         fields:
+          solutionProjectsInfo:
+            type: info
+            theme: info
+            text: |
+              **Související realizace**
+              Vyberte projekty, ve kterých se tato služba výrazně uplatnila.
+
           relatedProjectsHeadline:
             type: headline
             label: Ukázkové realizace
@@ -134,6 +157,13 @@ tabs:
     columns:
       - width: 1/1
         fields:
+          solutionFaqInfo:
+            type: info
+            theme: info
+            text: |
+              **Časté otázky k této službě**
+              Specifické dotazy a odpovědi týkající se této konkrétní specializace.
+
           faqHeadline:
             label: Nadpis FAQ
             type: text

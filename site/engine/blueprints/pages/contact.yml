@@ -7,10 +7,18 @@ tabs:
   # ----------------------------------------
   info:
     label: Úvod & Oddělení
-    icon: mail
+    icon: email
     columns:
       - width: 1/2
         fields:
+          contactIntroInfo:
+            type: info
+            theme: info
+            text: |
+              **Úvodní Hero a kontakty na oddělení**
+              - **Hero & Úvod**: Uvítací slogan a výzva k nezávazné konzultaci.
+              - **Kontakty na oddělení**: Přímé telefonní a e-mailové spojení na Obchod, Architekturu, Realizaci a HR.
+
           heroHeadline:
             type: headline
             label: Úvodní Hero blok
@@ -59,10 +67,18 @@ tabs:
   # ----------------------------------------
   locations:
     label: Pobočky & Fakturace
-    icon: map-pin
+    icon: pin
     columns:
       - width: 2/3
         fields:
+          contactLocationsInfo:
+            type: info
+            theme: info
+            text: |
+              **Showroomy a oficiální fakturace**
+              - **Showroomy (Brno, Praha)**: Adresa, poznámka k parkování/vstupu, odkaz na Google Maps a fotografie pobočky.
+              - **Fakturační údaje**: Oficiální sídlo, IČO, DIČ a zápis u Krajského soudu v Brně.
+
           locationsHeadline:
             type: headline
             label: Pobočky a showroomy
@@ -117,6 +133,13 @@ tabs:
     columns:
       - width: 1/1
         fields:
+          layoutTabInfo:
+            type: info
+            theme: positive
+            text: |
+              **Pořadí sekcí na stránce Kontakt**
+              Měňte pořadí sekcí pouhým přetažením položek (drag & drop).
+
           order:
             type: structure
             label: Pořadí sekcí na stránce Kontakt

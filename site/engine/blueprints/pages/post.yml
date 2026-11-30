@@ -16,6 +16,14 @@ tabs:
     columns:
       - width: 2/3
         fields:
+          postIntroInfo:
+            type: info
+            theme: info
+            text: |
+              **Editor článku magazínu**
+              - **Obsah**: Hlavní reprezentativní fotografie, úvodní perex a flexibilní bloky textu, fotek a citací.
+              - **Parametry (vpravo)**: Datum publikace, orientační doba čtení, autor a související služby.
+
           coverHeadline:
             type: headline
             label: Hlavní fotografie (Cover)
@@ -72,6 +80,13 @@ tabs:
     columns:
       - width: 1/1
         fields:
+          postFaqInfo:
+            type: info
+            theme: info
+            text: |
+              **Strukturované FAQ k tématu článku**
+              Odpovědi na otázky související s tématem článku a citace legislativních či odborných zdrojů.
+
           faqHeadline:
             label: Nadpis Časté otázky (volitelný)
             type: text
@@ -99,6 +114,13 @@ tabs:
     columns:
       - width: 1/1
         fields:
+          postProjectsInfo:
+            type: info
+            theme: info
+            text: |
+              **Související realizace**
+              Vyberte projekty U1, které tématem odpovídají článku (zobrazí se na konci příspěvku).
+
           relatedHeadline:
             type: headline
             label: Vybrané realizace

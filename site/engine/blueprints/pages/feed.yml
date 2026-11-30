@@ -1,5 +1,5 @@
 title: Feed
-icon: newspaper
+icon: document
 
 tabs:
 
@@ -11,6 +11,13 @@ tabs:
     columns:
       - width: 2/3
         sections:
+          feedOverviewInfo:
+            type: info
+            theme: info
+            headline: Magazín a články U1
+            text: |
+              Zde spravujete blogové články, novinky ze studia a trendy kancelářského designu. Každý příspěvek má vlastní detail s obsahem, fotkami a autorem. Nový článek přidáte tlačítkem "Přidat".
+
           listed:
             extends: sections/news
             headline: Publikované články
@@ -37,6 +44,13 @@ tabs:
     columns:
       - width: 1/1
         fields:
+          feedContentInfo:
+            type: info
+            theme: info
+            text: |
+              **Záhlaví stránky Feed**
+              Hlavní uvítací text a motto nad výpisem článků a sociálního obsahu.
+
           heroHeadline:
             type: headline
             label: Úvodní Hero stránky Feed

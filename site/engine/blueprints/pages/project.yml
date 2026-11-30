@@ -16,6 +16,15 @@ tabs:
     columns:
       - width: 2/3
         fields:
+          projectIntroInfo:
+            type: info
+            theme: info
+            text: |
+              **Základní parametry realizace**
+              - **Představení & parametry**: Klient, rok, lokalita, metráž prostoru a autorský tým.
+              - **Hlavní fotografie (Cover)**: Reprezentativní fotka zobrazená v záhlaví a na kartách realizací.
+              - **Taxonomie**: Obor klienta, typ prostoru a zapojené služby pro filtrování portfolia.
+
           mainHeadline:
             type: headline
             label: Úvod a specifikace projektu
@@ -130,6 +139,14 @@ tabs:
     columns:
       - width: 2/3
         fields:
+          projectContentInfo:
+            type: info
+            theme: info
+            text: |
+              **Redakční obsah a srovnání Před / Po**
+              - **Hero & Detaily**: Rozšířené textové bloky a citace popisující architektonické řešení.
+              - **Před a Po (Slider)**: Volitelný interaktivní posuvník srovnávající původní stav a novou realizaci.
+
           heroHeadline:
             type: headline
             label: Hero blok realizace
@@ -167,10 +184,17 @@ tabs:
   # ----------------------------------------
   gallery:
     label: Fotogalerie
-    icon: camera
+    icon: images
     columns:
       - width: 1/1
         fields:
+          projectGalleryInfo:
+            type: info
+            theme: info
+            text: |
+              **Fotogalerie realizace**
+              Nahrajte fotografie realizace ve vysokém rozlišení. Pořadí fotografií v galerii můžete měnit přetažením myší.
+
           gallery:
             width: 1/1
             label: Fotogalerie realizace
@@ -194,6 +218,13 @@ tabs:
     columns:
       - width: 2/3
         fields:
+          projectTestimonialInfo:
+            type: info
+            theme: info
+            text: |
+              **Zákaznická reference a hodnocení**
+              Pokud klient poskytl referenci, zadejte jeho citaci, jméno, pozici a logo společnosti. Realizace s referencí lze pak snadno vybírat pro zobrazení na Homepage nebo v sekci O nás.
+
           testimonialQuoteHeadline:
             type: headline
             label: Citace klienta

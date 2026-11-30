@@ -1,8 +1,16 @@
 <?php
 return function () {
-	$positions = page('career')->find('positions');
-	if (!$positions) {
-		return page('career')->children()->filterBy('template', 'job')->listed();
+	$career = page('career');
+	if (!$career) {
+		return new Pages();
 	}
-	return $positions->children()->listed();
+	$jobs = $career->children()->filterBy('intendedTemplate', 'job')->listed();
+	if ($jobs->isNotEmpty()) {
+		return $jobs;
+	}
+	$positions = $career->find('positions');
+	if ($positions) {
+		return $positions->children()->listed();
+	}
+	return new Pages();
 };

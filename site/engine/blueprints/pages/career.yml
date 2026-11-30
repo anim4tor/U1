@@ -1,5 +1,5 @@
 title: Kariéra
-icon: briefcase
+icon: users
 
 tabs:
 
@@ -7,18 +7,26 @@ tabs:
   # ----------------------------------------
   positions:
     label: Volné pozice
-    icon: briefcase
+    icon: user
     columns:
       - width: 2/3
         sections:
+          positionsSectionInfo:
+            type: info
+            theme: info
+            headline: Otevřené pozice (Přímé podstránky)
+            text: |
+              Pracovní pozice jsou vedeny přímo pod Kariérou (`career > job`). Každá karta představuje samostatnou podstránku s vlastním detailem, požadavky a formulářem. Novou pozici vytvoříte kliknutím na tlačítko "Přidat".
+
           jobs:
             type: pages
             headline: Otevřené pracovní pozice
-            parent: page.find('positions')
+            parent: page
             status: listed
             layout: cards
             size: small
             template: job
+            create: job
             empty: Přidat novou pozici
             image:
               query: page.cover.toFile
@@ -69,16 +77,6 @@ tabs:
             type: email
             default: hr@u1.cz
 
-        sections:
-          positions_page:
-            type: pages
-            headline: Správa podsložky pozic
-            parent: page
-            templates:
-              - positions
-            layout: list
-            empty: Složka "positions" existuje
-
   # 2. BENEFITY & KULTURA
   # ----------------------------------------
   culture:
@@ -87,6 +85,15 @@ tabs:
     columns:
       - width: 1/2
         fields:
+          cultureTabInfo:
+            type: info
+            theme: info
+            text: |
+              **Kultura, benefity a proces výběru**
+              - **Benefity**: Přehled firemního zázemí a výhod nabízených zaměstnancům U1.
+              - **Jak probíhá výběr**: Postupné kroky náborového procesu.
+              - **Citát zaměstnance**: Osobní reference člena týmu s fotografií a pozicí.
+
           heroHeadline:
             type: headline
             label: Úvodní Hero blok
@@ -171,6 +178,13 @@ tabs:
     columns:
       - width: 1/1
         fields:
+          layoutTabInfo:
+            type: info
+            theme: positive
+            text: |
+              **Pořadí sekcí na stránce Kariéra**
+              Měňte pořadí sekcí pouhým přetažením položek (drag & drop).
+
           order:
             type: structure
             label: Pořadí sekcí na stránce Kariéra

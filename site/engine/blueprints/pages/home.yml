@@ -11,6 +11,15 @@ tabs:
     columns:
       - width: 2/3
         fields:
+          introTabInfo:
+            type: info
+            theme: info
+            text: |
+              **Úvodní obrazovka & O studiu**
+              První sekce, kterou návštěvník uvidí:
+              - **Hero blok**: Hlavní slogan a podtitul s interaktivním carouselem vybraných realizací na pozadí.
+              - **Sekce O studiu**: Představení filozofie a přístupu U1 doplněné o klíčová fakta a čísla.
+
           heroHeadline:
             type: headline
             label: Úvodní obrazovka (Hero)
@@ -67,6 +76,15 @@ tabs:
     columns:
       - width: 2/3
         fields:
+          projectsTabInfo:
+            type: info
+            theme: info
+            text: |
+              **Prezentace realizací na Homepage**
+              - **Hlavička sekce**: Textové uvedení a odkaz na kompletní portfolio.
+              - **Výběr realizací**: Projekty pro interaktivní posuvný pás (carousel).
+              - **Reference klientů**: Realizace, ze kterých se na úvodní stránce zobrazují citace a reference.
+
           projectsHeadline:
             type: headline
             label: Hlavička sekce realizací
@@ -106,6 +124,15 @@ tabs:
     columns:
       - width: 1/2
         fields:
+          servicesTabInfo:
+            type: info
+            theme: info
+            text: |
+              **Služby, Proces a Modely spolupráce**
+              - **Služby**: Úvodní představení hlavních oblastí činnosti studia U1.
+              - **Proces spolupráce**: Jednotlivé kroky se propisují přímo ze sekce Služby (DRY).
+              - **Modely spolupráce**: Přehledové karty (např. *Vše pod jednou smlouvou, Konzultace* apod.).
+
           servicesHeadline:
             type: headline
             label: Sekce Služby
@@ -167,6 +194,15 @@ tabs:
     columns:
       - width: 1/2
         fields:
+          trustTabInfo:
+            type: info
+            theme: info
+            text: |
+              **Důvěra, Týmy a FAQ**
+              - **Týmy**: Propisují se automaticky z dat zadaných na stránce *O nás* (DRY).
+              - **Napsali o nás**: Běžící pás s logy médií a ocenění.
+              - **Časté dotazy (FAQ)**: Odpovědi na nejčastější otázky klientů před zahájením spolupráce.
+
           teamsHeadline:
             type: headline
             label: Sekce Týmy
@@ -222,6 +258,13 @@ tabs:
     columns:
       - width: 1/1
         fields:
+          layoutTabInfo:
+            type: info
+            theme: positive
+            text: |
+              **Flexibilní pořadí sekcí na Homepage**
+              Pomocí seznamu níže můžete libovolně měnit vizuální pořadí jednotlivých sekcí na úvodní stránce pouhým přetažením myší (drag & drop).
+
           order:
             type: structure
             label: Pořadí sekcí na Homepage

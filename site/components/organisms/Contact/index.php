@@ -3,8 +3,9 @@ $templateName    = $page->intendedTemplate()->name();
 $isCareerLanding = ($templateName === 'career');
 $isJobsContext   = in_array($templateName, ['positions', 'job'], true);
 $jobsCount       = collection('Jobs')->count();
-$positionsPage   = page('career/positions') ?? page('career')->find('positions');
-$positionsUrl    = $positionsPage ? $positionsPage->url() : url('career/positions');
+$careerPage      = page('career');
+$careerUrl       = $careerPage ? $careerPage->url() : url('career');
+$positionsUrl    = $isCareerLanding ? '#positions-heading' : ($careerUrl . '#positions-heading');
 $showFab         = ($templateName !== 'job');
 $showFab         = false;
 ?>

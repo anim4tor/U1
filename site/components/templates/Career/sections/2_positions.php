@@ -8,10 +8,13 @@ $subtitle = $page->positionsSubtitle()->or('Vhodnou pozici nevidíte? Pošlete n
 
 $positions = [];
 
-// 1. Zkusíme načíst z podstránek positions
-$subpage = $page->find('positions');
-if ($subpage && $subpage->children()->listed()->isNotEmpty()) {
-    foreach ($subpage->children()->listed() as $pos) {
+// 1. Zkusíme načíst z přímých podstránek career (nebo legacy podsložky positions)
+$jobs = $page->children()->filterBy('intendedTemplate', 'job')->listed();
+if ($jobs->isEmpty() && ($subpage = $page->find('positions'))) {
+    $jobs = $subpage->children()->listed();
+}
+if ($jobs->isNotEmpty()) {
+    foreach ($jobs as $pos) {
         $loc = $pos->location()->value();
         if ($pos->slug() === 'project-manager' && !str_contains($loc, 'úvazek')) {
             $loc = 'Brno · plný úvazek';
@@ -38,7 +41,7 @@ if (empty($positions) && $page->positionsList()->isNotEmpty()) {
 // 3. Fallback na v65 data
 if (empty($positions)) {
     $positions = [
-        ['title' => 'Projektový manažer', 'location' => 'Brno · plný úvazek', 'url' => url('kariera/positions/project-manager')],
+        ['title' => 'Projektový manažer', 'location' => 'Brno · plný úvazek', 'url' => url('career/project-manager')],
         ['title' => 'Rozpočtář stavební části interiéru', 'location' => 'Brno', 'url' => 'mailto:hr@u1.cz?subject=' . rawurlencode('Rozpočtář stavební části interiéru')],
         ['title' => 'Obchodní manažer', 'location' => 'Brno', 'url' => 'mailto:hr@u1.cz?subject=' . rawurlencode('Obchodní manažer')],
         ['title' => 'Kalkulant interiérů', 'location' => 'Brno', 'url' => 'mailto:hr@u1.cz?subject=' . rawurlencode('Kalkulant interiérů')],

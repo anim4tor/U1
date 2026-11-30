@@ -18,6 +18,13 @@ tabs:
     columns:
       - width: 2/3
         sections:
+          overviewInfo:
+            type: info
+            theme: info
+            headline: Přehled sekcí webu
+            text: |
+              Zde vidíte všechny hlavní sekce webu s počtem podstránek (realizací, služeb, pozic, článků apod.). Kliknutím na kartu otevřete editaci konkrétní stránky.
+
           pages:
             type: pages
             label: Hlavní stránky
@@ -53,6 +60,15 @@ tabs:
     columns:
       - width: 2/3
         fields:
+          navInfo:
+            type: info
+            theme: info
+            text: |
+              **Správa navigace a menu**
+              Web U1 využívá dva typy zobrazení navigace:
+              - **Horní lišta (nerozbalené menu)**: Odkazy viditelné přímo v záhlaví vedle loga (např. *Projekty, Služby, Feed*).
+              - **Rozbalené menu**: Kompletní strom stránek přístupný po kliknutí na navigační ikonu menu.
+
           navHeadline:
             type: headline
             label: Navigační menu
@@ -103,6 +119,13 @@ tabs:
     columns:
       - width: 1/2
         fields:
+          footerInfo:
+            type: info
+            theme: info
+            text: |
+              **Společná patička webu**
+              Patička se zobrazuje na spodním okraji každé stránky webu. Zahrnuje hlavní firemní slogan, vybrané stěžejní služby, přímé kontaktní e-maily a adresy poboček v Brně a Praze.
+
           footerGeneralHeadline:
             type: headline
             label: Obecné informace
@@ -186,6 +209,13 @@ tabs:
     columns:
       - width: 1/1
         fields:
+          studioInfo:
+            type: info
+            theme: info
+            text: |
+              **Firemní identita a globální kontakty**
+              Zde spravujete centrální identifikační a fakturační údaje společnosti U1 Space Design, sociální sítě a tokeny pro napojení Instagramu. Tyto údaje se propisují do patičky a kontaktních prvků napříč webem.
+
           contactCompany:
             type: text
             label: Název společnosti

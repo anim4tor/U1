@@ -2,6 +2,10 @@ Title: Kariéra
 
 ----
 
+Cover: - grilovacka.webp
+
+----
+
 Slug: career
 
 ----

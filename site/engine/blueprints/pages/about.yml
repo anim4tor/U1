@@ -11,6 +11,15 @@ tabs:
     columns:
       - width: 2/3
         fields:
+          storyTabInfo:
+            type: info
+            theme: info
+            text: |
+              **Příběh a hodnoty studia U1**
+              - **Úvodní Hero & O studiu**: Základní motto a úvodní představení.
+              - **Příběh studia**: Vývoj studia, klíčové milníky a velká doprovodná fotografie.
+              - **Na čem stavíme**: Tři základní pilíře a firemní hodnoty (s čísly a popisem).
+
           heroHeadline:
             type: headline
             label: Úvodní Hero
@@ -89,6 +98,14 @@ tabs:
     columns:
       - width: 2/3
         fields:
+          peopleTabInfo:
+            type: info
+            theme: info
+            text: |
+              **Týmy a lidé v U1**
+              - **Struktura týmů**: Specializované týmy (Realizace, Architektura, Akustika atd.) s vedoucím a popisem. Propisují se i na Homepage (DRY).
+              - **Aktivní členové týmu**: Karty zaměstnanců. Každý člen má detailní profil s fotografií, pozicí a přímým kontaktem.
+
           teamsSectionHeadline:
             type: headline
             label: Struktura týmů
@@ -150,10 +167,19 @@ tabs:
   # ----------------------------------------
   awards:
     label: Ocenění & Reference
-    icon: award
+    icon: badge
     columns:
       - width: 2/3
         fields:
+          awardsTabInfo:
+            type: info
+            theme: info
+            text: |
+              **Ocenění, nominace a reference**
+              - **Ocenění a nominace**: Seznam úspěchů v architektonických soutěžích (rok, soutěž, projekt).
+              - **Doporučené reference**: Výběr realizací se zákaznickými citacemi.
+              - **Kariérní výzva**: Banner zvoucí do týmu U1 s odkazem na volné pozice.
+
           awardsHeadline:
             type: headline
             label: Ocenění a nominace

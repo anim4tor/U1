@@ -1,5 +1,5 @@
 title: Pracovní pozice
-icon: briefcase
+icon: user
 
 status:
   draft: Rozpracováno (Draft)
@@ -16,6 +16,15 @@ tabs:
     columns:
       - width: 2/3
         fields:
+          jobIntroInfo:
+            type: info
+            theme: info
+            text: |
+              **Základní údaje a parametry pozice**
+              - **Hero & Představení**: Název pozice, úvodní slogan a detailní textový popis role.
+              - **Parametry (vpravo)**: Místo pracoviště, typ úvazku, možný nástup a tým U1.
+              - **Kontakt**: Zodpovědná kontaktní osoba pro přímé dotazy a zasílání životopisů.
+
           heroHeadline:
             type: headline
             label: Úvodní Hero blok
@@ -89,10 +98,17 @@ tabs:
   # ----------------------------------------
   description:
     label: Náplň práce & Požadavky
-    icon: list
+    icon: checklist
     columns:
       - width: 1/3
         fields:
+          jobDescInfo:
+            type: info
+            theme: info
+            text: |
+              **Strukturované body pozice**
+              Tyto položky se na stránce pozice zobrazují jako přehledný odrážkový seznam se zelenými fajfkami.
+
           descriptionHeadline:
             type: headline
             label: Náplň práce (Body)
@@ -146,6 +162,14 @@ tabs:
     columns:
       - width: 1/2
         fields:
+          jobProcessInfo:
+            type: info
+            theme: info
+            text: |
+              **Firemní benefity a průběh výběru**
+              - **Karty výhod s ikonami**: Rychlé vizuální karty (Notebook, Mobil, Flexibilní hodiny apod.).
+              - **Kroky náboru**: Popis etap pohovoru a výběrového řízení pro konkrétní pozici.
+
           whyusSectionHeadline:
             type: headline
             label: Sekce Proč pracovat u nás

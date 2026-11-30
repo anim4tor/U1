@@ -11,6 +11,13 @@ tabs:
     columns:
       - width: 2/3
         sections:
+          projectsOverviewInfo:
+            type: info
+            theme: info
+            headline: Portfolio realizací U1
+            text: |
+              Zde spravujete všechny architektonické realizace a fit-out projekty. Každý projekt má detailní stránku s fotografiemi, parametry a případnou referencí. Nový projekt přidáte tlačítkem "Přidat".
+
           listed:
             extends: sections/projects
             headline: Zveřejněné realizace
@@ -37,6 +44,14 @@ tabs:
     columns:
       - width: 1/2
         fields:
+          projectsContentInfo:
+            type: info
+            theme: info
+            text: |
+              **Úvodní Hero a reference na stránce Realizace**
+              - **Hero sekce**: Hlavní uvítací text a motto nad katalogem projektů.
+              - **Reference klientů**: Výběr realizací se zákaznickými recenzemi a citacemi.
+
           heroHeadline:
             type: headline
             label: Úvodní Hero sekce
@@ -68,6 +83,13 @@ tabs:
     columns:
       - width: 1/1
         fields:
+          layoutTabInfo:
+            type: info
+            theme: positive
+            text: |
+              **Pořadí sekcí na stránce Realizace**
+              Měňte pořadí sekcí pouhým přetažením položek (drag & drop).
+
           order:
             type: structure
             label: Pořadí sekcí na stránce Realizace

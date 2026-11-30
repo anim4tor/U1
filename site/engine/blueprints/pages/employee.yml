@@ -10,6 +10,15 @@ columns:
   main:
     width: 2/3
     fields:
+      employeeInfo:
+        type: info
+        theme: info
+        text: |
+          **Profil člena týmu U1**
+          - **Role & Tým**: Pracovní zařazení pro přehled v sekci *O nás* a propojení s projekty.
+          - **Bio**: Stručný medailonek zobrazený u karty zaměstnance.
+          - **Projekty**: Významné realizace, na kterých se člověk autorsky nebo projektově podílel.
+
       role:
         label: Pracovní pozice / Role
         type: text

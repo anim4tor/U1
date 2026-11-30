@@ -11,6 +11,13 @@ tabs:
     columns:
       - width: 2/3
         sections:
+          servicesOverviewInfo:
+            type: info
+            theme: info
+            headline: Správa nabízených služeb U1
+            text: |
+              Zde spravujete přehled služeb studia U1 (Architektura, Akustika, Fit-out, Zakázková výroba apod.). Každá služba má detailní podstránku s vlastním popisem, výhodami a galerií.
+
           listed:
             extends: sections/solutions
             headline: Aktivní služby
@@ -37,6 +44,14 @@ tabs:
     columns:
       - width: 1/2
         fields:
+          servicesContentInfo:
+            type: info
+            theme: info
+            text: |
+              **Úvodní Hero a garance jedné smlouvy**
+              - **Hero sekce**: Hlavní nadpis a motto sekce služeb.
+              - **Vše pod jednou smlouvou**: Vysvětlení klíčové konkurenční výhody U1 – partnerství pod jednou střechou od návrhu po realizaci.
+
           heroHeadline:
             type: headline
             label: Úvodní Hero sekce
@@ -80,7 +95,7 @@ tabs:
   # ----------------------------------------
   process:
     label: Proces spolupráce
-    icon: route
+    icon: merge
     columns:
       - width: 1/1
         fields:
@@ -117,6 +132,13 @@ tabs:
     columns:
       - width: 1/1
         fields:
+          layoutTabInfo:
+            type: info
+            theme: positive
+            text: |
+              **Pořadí sekcí na stránce Služby**
+              Měňte pořadí sekcí pouhým přetažením položek (drag & drop).
+
           order:
             type: structure
             label: Pořadí sekcí na stránce Služby
