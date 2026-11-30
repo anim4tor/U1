@@ -28,8 +28,14 @@ $defaultItems = [
 $items = [];
 if ($page->cooperationItems()->isNotEmpty()) {
     foreach ($page->cooperationItems()->toStructure() as $rawItem) {
-        $rawUrl = $rawItem->url()->value();
-        $targetUrl = str_starts_with($rawUrl, 'http') ? $rawUrl : url($rawUrl ?: 'services');
+        $rawUrl = trim($rawItem->url()->value());
+        if ($targetPage = page($rawUrl)) {
+            $targetUrl = $targetPage->url();
+        } elseif (str_starts_with($rawUrl, 'http') || str_starts_with($rawUrl, '#') || str_starts_with($rawUrl, 'mailto:')) {
+            $targetUrl = $rawUrl;
+        } else {
+            $targetUrl = url($rawUrl ?: 'services');
+        }
         $items[] = [
             'badge' => $rawItem->badge()->value(),
             'title' => $rawItem->title()->value(),

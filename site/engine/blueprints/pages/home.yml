@@ -156,6 +156,12 @@ tabs:
           cooperationHeadline:
             type: headline
             label: Sekce Jak spolupracovat
+          cooperationInfo:
+            type: info
+            theme: info
+            text: |
+              **Modely spolupráce na Homepage**
+              Karty představují flexibilní možnosti kooperace s U1 (např. *Kanceláře na klíč, Pouze architektonický návrh, Realizace pro architekty*). Pro hlavní model lze zapnout zvýrazněný tmavý styl.
           cooperationHeading:
             label: Nadpis sekce
             type: text
@@ -163,6 +169,16 @@ tabs:
           cooperationItems:
             label: Modely spolupráce (Karty)
             type: structure
+            columns:
+              badge:
+                label: Štítek
+                width: 1/4
+              title:
+                label: Model spolupráce
+                width: 2/4
+              main:
+                label: Zvýrazněno
+                width: 1/4
             fields:
               badge:
                 label: Štítek / Badge (např. Vše pod jednou smlouvou)
@@ -183,6 +199,9 @@ tabs:
               main:
                 label: Zvýrazněná karta (tmavý styl)
                 type: toggle
+                text:
+                  - "Světlý styl"
+                  - "Tmavý styl (zvýrazněný)"
                 width: 1/3
                 default: false
 
