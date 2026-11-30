@@ -14,24 +14,20 @@ tabs:
           positionsSectionInfo:
             type: info
             theme: info
-            headline: Otevřené pozice (Podstránky)
+            headline: Otevřené pracovní pozice
             text: |
-              Zde jsou zobrazeny všechny podstránky pracovních pozic (`career > job`). Každá karta představuje samostatnou publikovanou pozici. Novou pozici vytvoříte kliknutím na tlačítko "Přidat".
+              Zde spravujete přehled všech nabízených pracovních míst. Kliknutím na řádek pozice otevřete její detail, požadavky a parametry. Novou pozici přidáte tlačítkem "Přidat".
 
           jobs:
             type: pages
             headline: Otevřené pracovní pozice
             parent: page
             status: listed
-            layout: cards
-            size: small
+            layout: list
             template: job
             create: job
-            empty: Přidat novou pozici
-            image:
-              query: page.cover.toFile
-              cover: true
-              ratio: 4/5
+            info: "{{ page.location }} · {{ page.duration }}"
+            empty: Žádné aktivní pozice (klikněte na Přidat pro vytvoření)
 
           drafts:
             type: pages
@@ -40,6 +36,7 @@ tabs:
             status: draft
             layout: list
             template: job
+            info: "{{ page.location }}"
 
           unlisted:
             type: pages
@@ -48,6 +45,7 @@ tabs:
             status: unlisted
             layout: list
             template: job
+            info: "{{ page.location }}"
 
       - width: 1/3
         fields:
