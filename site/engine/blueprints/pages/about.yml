@@ -16,7 +16,7 @@ tabs:
             theme: info
             text: |
               **Příběh a hodnoty studia U1**
-              - **Úvodní Hero & O studiu**: Základní motto a úvodní představení.
+              - **Úvodní Hero**: Základní motto a úvodní představení studia U1.
               - **Příběh studia**: Vývoj studia, klíčové milníky a velká doprovodná fotografie.
               - **Na čem stavíme**: Tři základní pilíře a firemní hodnoty (s čísly a popisem).
 
@@ -26,13 +26,6 @@ tabs:
           hero:
             extends: fields/hero
             label: Hero blok
-
-          aboutHeadline:
-            type: headline
-            label: O studiu (Intro)
-          about:
-            extends: fields/header
-            label: O nás (perex a tlačítko)
 
           storyHeadline:
             type: headline
