@@ -97,54 +97,56 @@ tabs:
     icon: users
     columns:
       - width: 2/3
-        fields:
-          peopleTabInfo:
-            type: info
-            theme: info
-            text: |
-              **Týmy a lidé v U1**
-              - **Struktura týmů**: Specializované týmy (Realizace, Architektura, Akustika atd.) s vedoucím a popisem. Propisují se i na Homepage (DRY).
-              - **Aktivní členové týmu**: Karty zaměstnanců. Každý člen má detailní profil s fotografií, pozicí a přímým kontaktem.
-
-          teamsSectionHeadline:
-            type: headline
-            label: Struktura týmů
-          teamsHeader:
-            extends: fields/section
-            label: Nadpis sekce Týmy
-          teamsIntro:
-            label: Úvodní perex nad týmy
-            type: text
-            default: S vámi projdeme zadání a rozsah spolupráce na interiéru.
-          teams:
-            label: Seznam týmů
-            type: structure
-            fields:
-              name:
-                label: Název týmu
-                type: text
-                width: 1/2
-              leader:
-                label: Vedoucí týmu
-                type: pages
-                query: page.children.listed
-                width: 1/2
-              details:
-                label: Popis činnosti týmu
-                type: textarea
-              figure:
-                label: Fotografie týmu
-                type: files
-                max: 1
-
-          peopleSectionHeadline:
-            type: headline
-            label: Seznam zaměstnanců
-          peopleHeader:
-            extends: fields/section
-            label: Nadpis sekce Lidé
-
         sections:
+          teamsSettings:
+            type: fields
+            fields:
+              peopleTabInfo:
+                type: info
+                theme: info
+                text: |
+                  **Týmy a lidé v U1**
+                  - **Struktura týmů**: Specializované týmy (Realizace, Architektura, Akustika atd.) s vedoucím a popisem. Propisují se i na Homepage (DRY).
+                  - **Aktivní členové týmu**: Karty zaměstnanců. Každý člen má detailní profil s fotografií, pozicí a přímým kontaktem.
+
+              teamsSectionHeadline:
+                type: headline
+                label: Struktura týmů
+              teamsHeader:
+                extends: fields/section
+                label: Nadpis sekce Týmy
+              teamsIntro:
+                label: Úvodní perex nad týmy
+                type: text
+                default: S vámi projdeme zadání a rozsah spolupráce na interiéru.
+              teams:
+                label: Seznam týmů
+                type: structure
+                fields:
+                  name:
+                    label: Název týmu
+                    type: text
+                    width: 1/2
+                  leader:
+                    label: Vedoucí týmu
+                    type: pages
+                    query: page.children.listed
+                    width: 1/2
+                  details:
+                    label: Popis činnosti týmu
+                    type: textarea
+                  figure:
+                    label: Fotografie týmu
+                    type: files
+                    max: 1
+
+              peopleSectionHeadline:
+                type: headline
+                label: Seznam zaměstnanců
+              peopleHeader:
+                extends: fields/section
+                label: Nadpis sekce Lidé
+
           listed:
             extends: sections/employees
             headline: Aktivní členové týmu
