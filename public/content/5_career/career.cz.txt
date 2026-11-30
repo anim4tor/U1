@@ -6,98 +6,6 @@ Slug: career
 
 ----
 
-Hero: [{"content":{"text":"Kariéra v U1","level":"h1","mod":"xs","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"b184f43d-31ab-419a-8c6c-0430dbdf4156","isHidden":false,"type":"heading"},{"content":{"text":"U nás se potkává návrh interiéru, stavba a projektové řízení.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"3ff9902c-8a26-481b-b274-80976cc59bcd","isHidden":false,"type":"text"},{"content":{"href":"page://VdrNcpDJpzhLQIxA","target":"false","label":"Volné pozice","counter":["page://VdrNcpDJpzhLQIxA"],"theme":"invert-ghost","hover":"invert","size":"default","icon":"arrow-right","hasreveal":"true","bid":"","attr":"","css":"","node":""},"id":"e74109fd-5569-469b-bc56-18bf9bed5be2","isHidden":true,"type":"button"},{"content":{"image":["file://rKxIYd1om9PSKV7H"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"overlay__bottom","href":"","target":"false","node":""},"id":"5b02c2ca-0422-40b4-b898-9db7469f43ce","isHidden":false,"type":"cover"}]
-
-----
-
-Cultureheader: [{"content":{"text":"Benefity","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"5bf1042d-565b-4efa-8647-fe2837f7a68a","isHidden":false,"type":"heading"},{"content":{"text":"<p>Benefity</p>","mod":"","face":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"369b1667-cedc-40a2-b462-17e816f66046","isHidden":false,"type":"label"}]
-
-----
-
-Culture:
-
-- 
-  label: 'Budeme ti jistotou '
-  image:
-    - file://JQHKNAREbWBLaxDF
-  text: '<p>Stabilní a silná společnost s více jak 2 200 zaměstnanci.</p>'
-- 
-  label: Nemusíš se kvůli nám měnit
-  image:
-    - file://ksXZvWvE53LbYK25
-  text: '<p>Mnoho produktů a týmů - každý s vlastní kulturou.</p>'
-- 
-  label: Vyber si projekt, který ti sedne
-  image:
-    - file://Aff5uP9z8FvK9wF6
-  text: '<p>Pracujeme pro živnostníky, firmy i nadnárodní korporace. Jak je libo.</p>'
-- 
-  label: Dělej to, co tě baví
-  image:
-    - file://DiUU5nkhaJkFLlHC
-  text: '<p>96 % zaměstnanců je u nás spokojených. Přidáš se?</p>'
-
-----
-
-Coleaguesheader: [{"content":{"text":"Co říkají na život v U1 naši kolegové?","level":"h2","mod":"","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"a73ed639-0976-484c-86af-75f9bbf18fd1","isHidden":false,"type":"heading"},{"content":{"text":"","mod":"","face":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"5166d3e3-ee17-4609-a43b-910890146578","isHidden":false,"type":"label"}]
-
-----
-
-Coleagues:
-
-- 
-  title: '96%'
-  image:
-    - file://sZRbZagT6UU9Qxum
-  text: '<p>Více než 96 % zaměstnanců to u nás baví.</p>'
-- 
-  title: '95% '
-  image:
-    - file://sZRbZagT6UU9Qxum
-  text: '<p>zaměstnanců chválí skvělou spolupráci se svým nadřízeným.</p>'
-- 
-  title: '83%'
-  image:
-    - file://sZRbZagT6UU9Qxum
-  text: '<p>zaměstnanců je spokojených s benefity, které dostávají.</p>'
-
-----
-
-Life:
-
-- 
-  title: Sporty
-  image:
-    - file://rKxIYd1om9PSKV7H
-  text: '<p>Společně sportujeme a dobíjíme energii. Ať už jde o běh, kolo nebo týmové sporty, pohyb je přirozenou součástí našeho života.</p>'
-- 
-  title: Eventy
-  image:
-    - file://sZRbZagT6UU9Qxum
-  text: '<p>Pravidelně se potkáváme na teambuildinzích, workshopech a designových akcích, které nás inspirují a posouvají dál.</p>'
-- 
-  title: Grilovačky
-  image:
-    - file://aIhgHI4zAF9EzQAf
-  text: '<p>Neformální setkání na terase u dobrého jídla a pití. Protože ty nejlepší nápady a přátelství často vznikají mimo zasedačky.</p>'
-- 
-  title: Snídaně
-  image:
-    - file://aN871a0rLQgKvwR6
-  text: '<p>Společné páteční snídaně jsou naší oblíbenou tradicí. Probereme uplynulý týden a nastartujeme víkend se skvělou kávou.</p>'
-
-----
-
-Projects:
-
-- page://4YelEyMbDu0MnevU
-- page://9HLrFqw7JW1oq44n
-- page://jGv5KOraCDTVOPmA
-- page://iw5wpXmSaoxIdHjj
-- page://NVWahod5DcLtOlh5
-
-----
-
 Positionsheading: Volné pozice
 
 ----
@@ -106,31 +14,15 @@ Positionssubtitle: Vhodnou pozici nevidíte? Pošlete nám životopis na hr@u1.c
 
 ----
 
-Positionslist:
+Ctaapplyheading: Máte o pozici zájem? Napište nám.
 
-- 
-  title: Projektový manažer
-  location: Brno · plný úvazek
-  url: /kariera/positions/project-manager
-- 
-  title: >
-    Rozpočtář stavební části
-    interiéru
-  location: Brno
-  url: >
-    /kariera/positions/rozpoctar-stavebni-casti-interieru
-- 
-  title: Obchodní manažer
-  location: Brno
-  url: /kariera/positions/obchodni-manazer
-- 
-  title: Kalkulant interiérů
-  location: Brno
-  url: /kariera/positions/kalkulant-interieru
-- 
-  title: Designér
-  location: Brno
-  url: /kariera/positions/designer
+----
+
+Ctaapplyemail: hr@u1.cz
+
+----
+
+Hero: [{"content":{"text":"Kariéra v U1","level":"h1","mod":"xs","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"b184f43d-31ab-419a-8c6c-0430dbdf4156","isHidden":false,"type":"heading"},{"content":{"text":"U nás se potkává návrh interiéru, stavba a projektové řízení.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"3ff9902c-8a26-481b-b274-80976cc59bcd","isHidden":false,"type":"text"},{"content":{"href":"page://VdrNcpDJpzhLQIxA","target":"false","label":"Volné pozice","counter":[],"theme":"invert-ghost","hover":"invert","size":"default","icon":"arrow-right","hasreveal":"true","bid":"","attr":"","css":"","node":""},"id":"e74109fd-5569-469b-bc56-18bf9bed5be2","isHidden":true,"type":"button"},{"content":{"image":["file://rKxIYd1om9PSKV7H"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"overlay__bottom","href":"","target":"false","node":""},"id":"5b02c2ca-0422-40b4-b898-9db7469f43ce","isHidden":false,"type":"cover"}]
 
 ----
 
@@ -190,39 +82,82 @@ Hiringprocess:
 
 ----
 
-Ctaapplyheading: Máte o pozici zájem? Napište nám.
+Life:
+
+- 
+  title: Sporty
+  image:
+    - file://rKxIYd1om9PSKV7H
+  text: '<p>Společně sportujeme a dobíjíme energii. Ať už jde o běh, kolo nebo týmové sporty, pohyb je přirozenou součástí našeho života.</p>'
+- 
+  title: Eventy
+  image:
+    - file://sZRbZagT6UU9Qxum
+  text: '<p>Pravidelně se potkáváme na teambuildinzích, workshopech a designových akcích, které nás inspirují a posouvají dál.</p>'
+- 
+  title: Grilovačky
+  image:
+    - file://aIhgHI4zAF9EzQAf
+  text: '<p>Neformální setkání na terase u dobrého jídla a pití. Protože ty nejlepší nápady a přátelství často vznikají mimo zasedačky.</p>'
+- 
+  title: Snídaně
+  image:
+    - file://aN871a0rLQgKvwR6
+  text: '<p>Společné páteční snídaně jsou naší oblíbenou tradicí. Probereme uplynulý týden a nastartujeme víkend se skvělou kávou.</p>'
 
 ----
 
-Ctaapplyemail: hr@u1.cz
+Testimonialsheading: Recenze zaměstnanců
 
 ----
 
-Positions: [{"content":{"text":"Volné pozice","level":"h2","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"5358e90d-9029-4bcd-a24f-c159d2af4d52","isHidden":false,"type":"heading"}]
+Testimonials:
 
-----
-
-About: [{"content":{"text":"Pojď dělat na zajímavých projektech","level":"h2","mod":"s","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"b38aeedd-197e-4b23-a624-b87bbbb4a38e","isHidden":false,"type":"heading"},{"content":{"text":"","mod":"","face":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"399d4bff-79e4-4edb-a748-c26ced040916","isHidden":false,"type":"label"},{"content":{"text":"Dvacet pět let zkušeností promítnutých do ucelených architektonických a designových řešení, která prohlubují radost ze společných okamžiků.","mod":"","face":"","case":"lower","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"7ed68db6-be8e-4318-a06b-07b6fd61861c","isHidden":false,"type":"text"},{"content":{"href":"page://YASipJpnQrG05UlL","target":"false","label":"O nás","counter":[],"theme":"invert","hover":"dark","size":"default","icon":"arrow-right","hasreveal":"true","bid":"","attr":"","css":"","node":""},"id":"ee9fc54c-0d02-4d65-976f-2ce8da0d854f","isHidden":false,"type":"button"},{"content":{"image":["file://sZRbZagT6UU9Qxum"],"hasparallax":"true","parallax":2,"hasreveal":"true","reveal":"left","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"0192e1d6-7bc5-4dd1-a53e-56cf1127d30d","isHidden":false,"type":"image"}]
-
-----
-
-Quoteheader: 
-
-----
-
-Quotelabel: CEO
-
-----
-
-Quoteauthor: David L., CEO
-
-----
-
-Quoteimage: - file://PEwZNL6rqyOCK1VM
-
-----
-
-Quotetext: Dvacet pět let zkušeností promítnutých do ucelených architektonických a designových řešení vytvářejících prostředí, které podporuje radost ze společných okamžiků.
+- 
+  testimonialquote: >
+    Skvělý tým lidí, kteří táhnou za
+    jeden provaz. Projektové řízení u
+    nás není jen o tabulkách, ale o
+    skutečné koordinaci na stavbě a
+    partnerství s klienty i dodavateli.
+  testimonialauthor: Jaromír Popek
+  testimonialposition: Projektový manažer
+  testimonialimage:
+    - file://sZRbZagT6UU9Qxum
+  projectslug: direct-pojistovna
+  projectname: Direct pojišťovna
+  projectimage:
+    - pojistovna-direct-11-dsc00379-1.webp
+- 
+  testimonialquote: >
+    V U1 mě baví volnost a důvěra,
+    kterou dostáváme. Každý projekt je
+    jiný a máme možnost přinášet
+    vlastní řešení od prvního konceptu
+    až po předání hotového interiéru.
+  testimonialauthor: Michal Grof
+  testimonialposition: 'Architekt & Vedoucí studia'
+  testimonialimage:
+    - file://PEwZNL6rqyOCK1VM
+  projectslug: plzensky-prazdroj
+  projectname: Plzeňský Prazdroj
+  projectimage:
+    - prazdroj-dsf0723a4.webp
+- 
+  testimonialquote: >
+    Spojení vlastního designu, výroby a
+    realizace dává práci v U1 obrovský
+    smysl. Vidět, jak se skica promění v
+    reálný pracovní prostor, je ta
+    nejlepší motivace.
+  testimonialauthor: David L.
+  testimonialposition: 'CEO & Partner'
+  testimonialimage:
+    - file://vrID4107Rb90yYX9
+  projectslug: hartmann-rico
+  projectname: Hartmann-Rico
+  projectimage:
+    - hartmann-1-1.webp
 
 ----
 
@@ -237,6 +172,8 @@ Order:
 - 
   label: life
 - 
+  label: 5_references
+- 
   label: 4_process
 - 
   label: sections/Feed/index
@@ -245,7 +182,7 @@ Order:
 
 ----
 
-Cta: 
+Cta: [{"content":{"image":["file://WEVIRVoPipvIkHdc"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"9c6529c3-f675-48f2-8783-c5f878ecb1de","isHidden":false,"type":"image"},{"content":{"text":"Máte o pozici zájem? Napište nám.","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"37fc1117-d6d1-4cf0-8047-cf0e424a867e","isHidden":false,"type":"heading"},{"content":{"text":"Zuzana Lucková, HR Partner","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"21dc1f41-f4a6-44ef-b07e-79cc9490ddba","isHidden":false,"type":"text"},{"content":{"href":"","target":"false","label":"Poslat životopis","counter":[],"theme":"acc","hover":"invert","size":"default","icon":"arrow-right","hasreveal":"false","bid":"","attr":"data-contact-toggle=\"inquiry\"","css":"","node":""},"id":"6ff6157f-8757-492c-b0fc-b79f7ef0b3d7","isHidden":false,"type":"button"}]
 
 ----
 
@@ -290,6 +227,129 @@ Robots-imageindex:
 ----
 
 Robots-snippet: 
+
+----
+
+Cover: - grilovacka.webp
+
+----
+
+Cultureheader: [{"content":{"text":"Benefity","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"5bf1042d-565b-4efa-8647-fe2837f7a68a","isHidden":false,"type":"heading"},{"content":{"text":"<p>Benefity</p>","mod":"","face":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"369b1667-cedc-40a2-b462-17e816f66046","isHidden":false,"type":"label"}]
+
+----
+
+Culture:
+
+- 
+  label: 'Budeme ti jistotou '
+  image:
+    - file://JQHKNAREbWBLaxDF
+  text: '<p>Stabilní a silná společnost s více jak 2 200 zaměstnanci.</p>'
+- 
+  label: Nemusíš se kvůli nám měnit
+  image:
+    - file://ksXZvWvE53LbYK25
+  text: '<p>Mnoho produktů a týmů - každý s vlastní kulturou.</p>'
+- 
+  label: Vyber si projekt, který ti sedne
+  image:
+    - file://Aff5uP9z8FvK9wF6
+  text: '<p>Pracujeme pro živnostníky, firmy i nadnárodní korporace. Jak je libo.</p>'
+- 
+  label: Dělej to, co tě baví
+  image:
+    - file://DiUU5nkhaJkFLlHC
+  text: '<p>96 % zaměstnanců je u nás spokojených. Přidáš se?</p>'
+
+----
+
+Coleaguesheader: [{"content":{"text":"Co říkají na život v U1 naši kolegové?","level":"h2","mod":"","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"a73ed639-0976-484c-86af-75f9bbf18fd1","isHidden":false,"type":"heading"},{"content":{"text":"","mod":"","face":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"5166d3e3-ee17-4609-a43b-910890146578","isHidden":false,"type":"label"}]
+
+----
+
+Coleagues:
+
+- 
+  title: '96%'
+  image:
+    - file://sZRbZagT6UU9Qxum
+  text: '<p>Více než 96 % zaměstnanců to u nás baví.</p>'
+- 
+  title: '95% '
+  image:
+    - file://sZRbZagT6UU9Qxum
+  text: '<p>zaměstnanců chválí skvělou spolupráci se svým nadřízeným.</p>'
+- 
+  title: '83%'
+  image:
+    - file://sZRbZagT6UU9Qxum
+  text: '<p>zaměstnanců je spokojených s benefity, které dostávají.</p>'
+
+----
+
+Projects:
+
+- page://4YelEyMbDu0MnevU
+- page://9HLrFqw7JW1oq44n
+- page://jGv5KOraCDTVOPmA
+- page://iw5wpXmSaoxIdHjj
+- page://NVWahod5DcLtOlh5
+
+----
+
+Positionslist:
+
+- 
+  title: Projektový manažer
+  location: Brno · plný úvazek
+  url: /kariera/positions/project-manager
+- 
+  title: >
+    Rozpočtář stavební části
+    interiéru
+  location: Brno
+  url: >
+    /kariera/positions/rozpoctar-stavebni-casti-interieru
+- 
+  title: Obchodní manažer
+  location: Brno
+  url: /kariera/positions/obchodni-manazer
+- 
+  title: Kalkulant interiérů
+  location: Brno
+  url: /kariera/positions/kalkulant-interieru
+- 
+  title: Designér
+  location: Brno
+  url: /kariera/positions/designer
+
+----
+
+Positions: [{"content":{"text":"Volné pozice","level":"h2","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"5358e90d-9029-4bcd-a24f-c159d2af4d52","isHidden":false,"type":"heading"}]
+
+----
+
+About: [{"content":{"text":"Pojď dělat na zajímavých projektech","level":"h2","mod":"s","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"b38aeedd-197e-4b23-a624-b87bbbb4a38e","isHidden":false,"type":"heading"},{"content":{"text":"","mod":"","face":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"399d4bff-79e4-4edb-a748-c26ced040916","isHidden":false,"type":"label"},{"content":{"text":"Dvacet pět let zkušeností promítnutých do ucelených architektonických a designových řešení, která prohlubují radost ze společných okamžiků.","mod":"","face":"","case":"lower","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"7ed68db6-be8e-4318-a06b-07b6fd61861c","isHidden":false,"type":"text"},{"content":{"href":"page://YASipJpnQrG05UlL","target":"false","label":"O nás","counter":[],"theme":"invert","hover":"dark","size":"default","icon":"arrow-right","hasreveal":"true","bid":"","attr":"","css":"","node":""},"id":"ee9fc54c-0d02-4d65-976f-2ce8da0d854f","isHidden":false,"type":"button"},{"content":{"image":["file://sZRbZagT6UU9Qxum"],"hasparallax":"true","parallax":2,"hasreveal":"true","reveal":"left","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"0192e1d6-7bc5-4dd1-a53e-56cf1127d30d","isHidden":false,"type":"image"}]
+
+----
+
+Quoteheader: 
+
+----
+
+Quotelabel: CEO
+
+----
+
+Quoteauthor: David L., CEO
+
+----
+
+Quoteimage: - file://PEwZNL6rqyOCK1VM
+
+----
+
+Quotetext: Dvacet pět let zkušeností promítnutých do ucelených architektonických a designových řešení vytvářejících prostředí, které podporuje radost ze společných okamžiků.
 
 ----
 
