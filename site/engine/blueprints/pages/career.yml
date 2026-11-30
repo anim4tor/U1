@@ -86,9 +86,9 @@ tabs:
             theme: info
             text: |
               **Kultura, benefity a proces výběru**
+              - **Hero blok**: Úvodní uvítací text a fotografie.
               - **Benefity**: Přehled firemního zázemí a výhod nabízených zaměstnancům U1.
               - **Jak probíhá výběr**: Postupné kroky náborového procesu.
-              - **Citát zaměstnance**: Osobní reference člena týmu s fotografií a pozicí.
 
           heroHeadline:
             type: headline
@@ -140,31 +140,113 @@ tabs:
                 label: Popis kroku
                 type: textarea
 
-          quoteHeadline:
-            type: headline
-            label: Citát zaměstnance
-          quoteLabel:
-            label: Nadtitulek / Label
-            type: text
-            placeholder: "např. Z týmu / Citát"
-            width: 1/2
-          quoteAuthor:
-            label: Autor a pozice
-            type: text
-            placeholder: "např. David L., provozní manažer"
-            width: 1/2
-          quoteImage:
-            extends: fields/image
-            label: Fotografie k citátu
-            width: 1/2
-          quoteText:
-            label: Text citátu
-            type: textarea
-            width: 1/1
-
-  # 3. REFERENCE ZAMĚSTNANCŮ
+  # 3. ŽIVOT V U1 (SLIDER)
   # ----------------------------------------
-  testimonials: tabs/testimonials
+  life:
+    label: Život v U1
+    icon: images
+    columns:
+      - width: 2/3
+        fields:
+          lifeTabInfo:
+            type: info
+            theme: info
+            text: |
+              **Sekce Život v U1 (Interaktivní slider)**
+              Prezentace neformálního života studia (sporty, eventy, grilovačky, snídaně apod.).
+              
+              - Na webu funguje jako **automatický slider s časovačem na 10 sekund**.
+              - Během 10 sekund se plynule načítá **růžový progress bar (color-acc)** a poté se automaticky přepne na další téma.
+              - Kliknutím na libovolnou záložku uživatel přepne přímo na dané téma a časovač se restartuje.
+          lifeHeadline:
+            type: headline
+            label: Položky slideru Život v U1
+          life:
+            label: Seznam témat slideru
+            type: structure
+            columns:
+              image:
+                width: 1/6
+              title:
+                width: 1/3
+              text:
+                width: 1/2
+            fields:
+              title:
+                label: Téma / Nadpis záložky
+                type: text
+                placeholder: "např. Sporty, Eventy, Grilovačky, Snídaně..."
+                width: 1/2
+              image:
+                label: Fotografie na pozadí
+                type: files
+                max: 1
+                uploads:
+                  template: image
+                image:
+                  cover: true
+                  ratio: 16/9
+                width: 1/2
+              text:
+                label: Popis aktivity / atmosféry
+                type: textarea
+                placeholder: "Popište týmovou aktivitu nebo neformální setkání..."
+
+  # 4. REFERENCE ZAMĚSTNANCŮ
+  # ----------------------------------------
+  testimonials:
+    label: Reference
+    icon: quote
+    columns:
+      - width: 2/3
+        fields:
+          testimonialsInfo:
+            type: info
+            theme: info
+            text: |
+              **Reference kolegů a zaměstnanců**
+              Osobní zkušenosti členů týmu U1 zobrazené v přehledném karuselu s citací, jménem, pozicí a fotografií.
+          testimonialsHeading:
+            label: Nadpis sekce referencí
+            type: text
+            default: Co o práci v U1 říkají kolegové
+          testimonials:
+            label: Reference zaměstnanců
+            type: structure
+            columns:
+              testimonialImage:
+                width: 1/6
+              testimonialAuthor:
+                width: 1/3
+              testimonialPosition:
+                width: 1/3
+              testimonialQuote:
+                width: 1/3
+            fields:
+              testimonialQuote:
+                label: Citace / Reference zaměstnance
+                type: textarea
+                required: true
+              testimonialAuthor:
+                label: Jméno zaměstnance
+                type: text
+                required: true
+                width: 1/2
+              testimonialPosition:
+                label: Pracovní pozice / Role
+                type: text
+                width: 1/2
+              testimonialImage:
+                label: Fotografie zaměstnance
+                type: files
+                max: 1
+                multiple: false
+                uploads:
+                  template: image
+                image:
+                  cover: true
+                  ratio: 1/1
+                width: 1/2
 
   # 4. ROZVRŽENÍ
   # ----------------------------------------

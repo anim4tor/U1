@@ -36,21 +36,20 @@ tabs:
             layout: list
             status: unlisted
 
-  # 2. ÚVOD & REFERENCE
+  # 2. ÚVOD & HERO
   # ----------------------------------------
-  content:
-    label: Úvod & Reference
+  hero:
+    label: Úvod & Hero
     icon: document
     columns:
-      - width: 1/2
+      - width: 2/3
         fields:
-          projectsContentInfo:
+          projectsHeroInfo:
             type: info
             theme: info
             text: |
-              **Úvodní Hero a reference na stránce Realizace**
-              - **Hero sekce**: Hlavní uvítací text a motto nad katalogem projektů.
-              - **Reference klientů**: Výběr realizací se zákaznickými recenzemi a citacemi.
+              **Úvodní Hero sekce na stránce Realizace**
+              Hlavní uvítací text, perex a motto nad katalogem a filtrem projektů.
 
           heroHeadline:
             type: headline
@@ -59,21 +58,42 @@ tabs:
             extends: fields/hero
             label: Hero blok (nadpis, text, tlačítko)
 
-      - width: 1/2
+  # 3. REFERENCE KLIENTŮ
+  # ----------------------------------------
+  testimonials:
+    label: Reference
+    icon: quote
+    columns:
+      - width: 2/3
         fields:
+          testimonialsInfo:
+            type: info
+            theme: info
+            text: |
+              **Reference a citace klientů na stránce Realizace**
+              Zákaznické reference a citace se zadávají přímo u jednotlivých projektů (v záložce *Reference klienta* na detailu realizace).
+              
+              Zde spravujete:
+              - **Záhlaví sekce Reference**: Label, nadpis a úvodní text zobrazený nad karuselem.
+              - **Vybrané realizace s referencí**: Zvolte, které realizace se zobrazí v karuselu a tažením myši určete jejich pořadí. V nabídce se nabízí realizace, které mají citaci vyplněnou.
           referenceHeadline:
             type: headline
-            label: Sekce Reference
+            label: Záhlaví sekce Reference
           reference:
             extends: fields/section
-            label: Reference (label, nadpis sekce)
+            label: Texty záhlaví (label, nadpis sekce)
+          featuredHeadline:
+            type: headline
+            label: Výběr referencí do karuselu
           featuredTestimonials:
             label: Vybrané realizace s referencí
             type: pages
-            query: page.children.listed
+            query: page.children.listed.filterBy("testimonialQuote", "!=", "")
             layout: list
+            info: "{{ page.testimonialAuthor }} · {{ page.testimonialPosition }}"
             image:
               cover: true
+            help: "Vyberte realizace s referencí a přetažením myši určete jejich pořadí v karuselu. Pokud pole necháte prázdné, načtou se automaticky všechny realizace s citací."
 
   # 3. ROZVRŽENÍ
   # ----------------------------------------

@@ -14,6 +14,15 @@ Reference: [{"content":{"text":"Co říkají klienti","level":"h2","mod":"","has
 
 ----
 
+Featuredtestimonials:
+
+- page://4YelEyMbDu0MnevU
+- page://DFrA65LRGEbhv2uf
+- page://9HLrFqw7JW1oq44n
+- page://NVWahod5DcLtOlh5
+
+----
+
 Order:
 
 - 

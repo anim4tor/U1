@@ -165,10 +165,10 @@ tabs:
             layout: list
             status: unlisted
 
-  # 3. OCENĚNÍ & REFERENCE
+  # 3. OCENĚNÍ A NOMINACE
   # ----------------------------------------
   awards:
-    label: Ocenění & Reference
+    label: Ocenění a nominace
     icon: badge
     columns:
       - width: 2/3
@@ -177,10 +177,8 @@ tabs:
             type: info
             theme: info
             text: |
-              **Ocenění, nominace a reference**
-              - **Ocenění a nominace**: Seznam úspěchů v architektonických soutěžích (rok, soutěž, projekt).
-              - **Doporučené reference**: Výběr realizací se zákaznickými citacemi.
-              - **Kariérní výzva**: Banner zvoucí do týmu U1 s odkazem na volné pozice.
+              **Ocenění a nominace studia U1**
+              Přehled architektonických a designových ocenění (např. Kanceláře roku, Grand Prix architektů). Položky se na stránce O nás řadí do přehledné časové osy.
 
           awardsHeadline:
             type: headline
@@ -205,27 +203,6 @@ tabs:
                 label: Detail / Projekt
                 type: text
                 width: 1/4
-
-      - width: 1/3
-        fields:
-          testimonialsHeadline:
-            type: headline
-            label: Doporučené reference
-          featuredTestimonials:
-            width: 1/1
-            label: Vybrané realizace s citacemi
-            type: pages
-            layout: list
-            query: site.find('projects').children.listed
-            image:
-              cover: true
-
-          careerHeadline:
-            type: headline
-            label: Kariérní výzva
-          career:
-            extends: fields/section
-            label: Kariéra banner (nadpis a tlačítko)
 
   # 4. KLIENTI
   # ----------------------------------------

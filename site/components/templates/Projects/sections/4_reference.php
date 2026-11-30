@@ -8,7 +8,7 @@ $title        = $title ?? t('testimonials', 'Reference');
 
 // 1. Fetch testimonials (explicit $testimonials, or featured, or listed project subpages with quotes)
 if (!isset($testimonials)) {
-    if ($projectsPage && method_exists($projectsPage, 'featuredTestimonials') && $projectsPage->featuredTestimonials()->isNotEmpty()) {
+    if ($projectsPage && $projectsPage->featuredTestimonials()->isNotEmpty()) {
         $testimonials = $projectsPage->featuredTestimonials()->toPages();
     } elseif ($projectsPage) {
         $testimonials = $projectsPage->children()->listed()->filter(function ($p) {
