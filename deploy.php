@@ -124,10 +124,11 @@ $cleanContent = function () use ($projectDir, $flushDirectory) {
             }
         }
 
-        // 4. Clean career obsolete copies
+        // 4. Clean career obsolete copies & old positions container (jobs are now direct children of 5_career)
         $careerObsolete = [
-            $contentDir . '/5_career/positions/2_project-manager-copy',
-            $contentDir . '/5_career/positions/3_project-manager-copy-copy'
+            $contentDir . '/5_career/positions',
+            $contentDir . '/5_career/2_project-manager-copy',
+            $contentDir . '/5_career/3_project-manager-copy-copy'
         ];
         foreach ($careerObsolete as $cDir) {
             if (is_dir($cDir)) {
