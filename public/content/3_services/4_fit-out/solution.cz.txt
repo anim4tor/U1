@@ -1,8 +1,4 @@
-Title: Fit-out a stavební úpravy
-
-----
-
-Hero: [{"content":{"text":"Fit-out kanceláří a rekonstrukce","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-6aoh0r1v","isHidden":false,"type":"heading"},{"content":{"image":["file://B3qzowr055hl3ljC"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-1cvy6rlu","isHidden":false,"type":"cover"},{"content":{"text":"Postavíme nové kanceláře nebo přestavíme stávající. Pracujeme podle vlastního i externího návrhu.","mod":"","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-vjqhow4k","isHidden":false,"type":"text"}]
+Title: Fit-out a refit
 
 ----
 
@@ -10,55 +6,136 @@ Category: Celý projekt
 
 ----
 
-Excerpt: <p>Stavíme nové prostory a přestavujeme stávající. Samostatně nebo v rámci kanceláří na klíč.</p>
+Excerpt: <p>Fit-out začíná schváleným návrhem, od nás nebo od vašeho architekta. Podle něj dokončíme nový prostor nebo upravíme interiér, který už používáte. Připravíme podklady pro stavbu a zajistíme její průběh až po předání.</p>
 
 ----
 
-Intro: <p>Fit-out zajistíme samostatně nebo jako součást kanceláří na klíč. Rozsah stavební realizace vychází z projektu a stavu prostoru.</p>
+Intro: <p>Jak se z hotového návrhu stane prostor připravený k provozu? Ukazujeme to na Táckárně Con Gusto v Brně. Architektonický návrh připravilo studio acht, U1 zajistila kompletní realizaci interiéru. Fit-out tak navazuje na návrh vašeho architekta; u interiéru na klíč s vámi začínáme už jeho tvorbou.</p>
 
 ----
 
-Details: <p>Realizujeme kanceláře od holého betonu (shell &amp; core) i úpravy již používaných interiérů. Stavební práce propojujeme s projektovým řízením a koordinací profesí. Navazujeme na vlastní návrh nebo na projekt architektonického studia.</p><p>V CTParku Borská pole v Plzni jsme podle externího návrhu postavili kanceláře za pět měsíců. U Direct pojišťovny v Brně jsme spojili rekonstrukci a novostavbu do jednoho funkčního celku.</p>
+Details: 
 
 ----
 
-Includesheadline: Co zahrnuje
+Includesheadline: Co je součástí služby
 
 ----
 
 Includes:
 
 - 
-  title: 'Fit-out nových prostor (Shell & Core)'
-  text: >
-    Kompletní vestavba kanceláří od
-    základních betonových konstrukcí
-    přes instalace až po finální
-    povrchy.
+  title: "Zadání a prověření prostoru"
+  text: "Probereme, jak budete prostor využívat, co má být hotové a kdy. Projektový manažer porovná dodané podklady se skutečným stavem. Podle potřeby doplníme zaměření a prověříme stávající rozvody."
 - 
-  title: >
-    Refit a rekonstrukce stávajících
-    kanceláří
-  text: >
-    Modernizace dispozic, výměna podlah,
-    úpravy akustiky a osvětlení za
-    provozu či v etapách.
+  title: "Převzetí a dopracování návrhu"
+  text: "Převezmeme hotový návrh od vašeho architekta a projdeme, co bude stavba potřebovat. Chybějící technické detaily dopracujeme. Potřebné změny s vámi a autorem návrhu probereme předem."
 - 
-  title: >
-    Stavební realizaci podle vlastního i
-    externího návrhu
-  text: >
-    Precizní provedení detailů s
-    respektem k autorskému záměru a
-    technickým normám budovy.
+  title: "Rozpočet a harmonogram"
+  text: "Podle návrhu a stavu prostoru naceníme stavební práce, technické vybavení a dodávky. Před zahájením prací si odsouhlasíte rozsah, cenu a termín."
 - 
-  title: >
-    Inženýring a jednání se správou
-    budovy
-  text: >
-    Zajištění vstupů, požární
-    ochrany, koordinace s technickým
-    dozorem pronajímatele a revize.
+  title: "Výkresy, materiály a vzorky"
+  text: "Podle potřeby doplníme podrobné výkresy pro řemeslníky. Připravíme vzorky navržených povrchů a materiálů, abyste si je mohli prohlédnout před objednáním."
+- 
+  title: "Stavební úpravy a povrchy"
+  text: "Podle projektu zajistíme příčky a prosklené stěny, dveře, podhledy, podlahy, povrchy a akustické úpravy. Rozměry a návaznosti konstrukcí prověříme před výrobou a montáží."
+- 
+  title: "Technické vybavení prostoru"
+  text: "Zajistíme domluvené rozvody elektřiny, zásuvky, osvětlení, vzduchotechniku a chlazení. S projektanty ověříme například to, aby se svítidla i větrání vešly do podhledu a vývody navazovaly na nábytek."
+- 
+  title: "Projektové řízení"
+  text: "Projektový manažer plánuje práci řemeslníků a dodavatelů, kontroluje postup a kvalitu provedení. Změny, které mají vliv na rozsah, cenu nebo termín, s vámi probereme."
+- 
+  title: "Předání a péče po dokončení"
+  text: "Projdeme s vámi hotovou stavbu a předáme domluvené podklady. Pokud zbývá něco doladit, zapíšeme to a domluvíme termín. Po předání se na nás můžete obrátit, když bude potřeba něco dořešit."
+- 
+  title: "Nábytek, vybavení a dekorace"
+  text: "Na přání dodáme typový nábytek, nábytek na míru i dekorace. Dopravu a montáž sladíme s dokončením stavby."
+
+----
+
+Storyheading: Fit-out krok za krokem: Táckárna Con Gusto
+
+----
+
+Storyintro: 
+
+----
+
+Storysteps:
+
+- 
+  title: "Nejdřív si u nás projdeme váš návrh"
+  anchor: ""
+  text: "<p>Máte hotový architektonický návrh? Navážeme na něj a zajistíme jeho realizaci. U Táckárny Con Gusto vycházela U1 z návrhu studia acht. U vaší zakázky si na první schůzce v U1 ujasníme rozsah prací, vybavení, termín a požadavky každodenního provozu.</p>"
+  image:
+    - file://X46Eyk2nch9kTZja
+  caption: "Ilustrační schůzka v zasedačce U1 nad návrhem a rozsahem realizace Táckárny"
+- 
+  title: "Zaměříme prázdný prostor"
+  anchor: ""
+  text: "<p>Přímo na místě porovnáme rozměry z výkresu se skutečností. Ověříme polohu přípojek a šířku průchodů kolem budoucího výdeje. Podle těchto údajů můžeme dopracovat technické podklady pro realizaci i rozměry vybavení.</p>"
+  image:
+    - file://j9vvFqyI73rEzu4O
+  caption: "Ilustrační zaměření prázdného prostoru Táckárny před zahájením realizace"
+- 
+  title: "Z architektonického návrhu uděláme podklady pro realizaci"
+  anchor: ""
+  text: "<p>Autorem architektonického návrhu je studio acht. Designér U1 František Novák ho po konzultacích s architektem rozpracoval do technicky proveditelného řešení. U dřevěných obkladů a gastro ostrůvků řešil spoje, návaznosti, místa pro tácy i úložné části. U vaší zakázky stejně doplníme detaily, podle kterých mohou pracovat jednotlivé profese a výrobci.</p>"
+  image:
+    - file://2kyNatEAOsGFAhID
+  caption: "Ilustrační technické dopracování nábytku u dvou monitorů s výkresem a návrhem Táckárny"
+- 
+  title: "Materiály, rozsah prací a termín si odsouhlasíme předem"
+  anchor: ""
+  text: "<p>Světlé dřevo a zelený čtvercový rastr drží Táckárnu pohromadě. U vaší zakázky vám povrchy ukážeme na skutečných vzorcích a sladíme je s návrhem architekta. Upřesníme stavební práce, navazující profese i vybavení. Před zahájením si odsouhlasíte materiály, rozpočet a harmonogram.</p>"
+  image:
+    - file://qpJWijSGCf7dxdCw
+  caption: "Ilustrační výběr zelených povrchů a světlého dřeva pro Táckárnu ve vzorkovně U1"
+- 
+  title: "Připravíme prostor a sladíme navazující práce"
+  anchor: ""
+  text: "<p>Podle schválených podkladů zajistíme potřebné úpravy prostoru a koordinujeme navazující profese. Na místě zkontrolujeme připravené konstrukce a přívody: kde pult dosedne a kudy se do něj zapojí gastro vybavení. Přípravu prostoru a výrobu dílů koordinujeme souběžně.</p>"
+  image:
+    - file://vxM9a53y5Ng80zp0
+  caption: "Ilustrační kontrola připravených rámů a přívodů výdejního ostrůvku Táckárny před osazením nábytkových dílů"
+- 
+  title: "Vyrobíme atypické prvky a sladíme dodávky"
+  anchor: ""
+  text: "<p>Výdejní ostrůvky, obklady a další atypické díly musí odpovídat návrhu i požadavkům provozu. U1 u Táckárny zajišťovala zakázkovou výrobu a koordinaci dodávek. U vaší zakázky podle schválených podkladů připravíme díly na míru a domluvíme jejich dodání společně s typovým vybavením.</p>"
+  image:
+    - file://0Xm9yfR4MSdFePIw
+  caption: "Ilustrační výroba zaobleného dřevěného obkladu ostrůvku pro Táckárnu v truhlářské dílně"
+- 
+  title: "Na místě všechno osadíme a zkontrolujeme"
+  anchor: ""
+  text: "<p>Na přípravu prostoru naváže montáž vybavení a dokončení povrchů. U Táckárny U1 zajistila také montáž a dotažení detailů. U vaší zakázky pohlídáme návaznost dodávek, lícování obkladů, spáry, stabilitu i funkci vybavení. Jednotlivé části musí společně fungovat v každodenním provozu.</p>"
+  image:
+    - file://6rarlzOsKDxIiB36
+  caption: "Ilustrační montáž zeleného a dřevěného obkladu výdejního ostrůvku v Táckárně"
+- 
+  title: "Společně projdeme hotový interiér"
+  anchor: ""
+  text: "<p>Při předání s vámi projdeme domluvený rozsah prací, zkontrolujeme povrchy, vyzkoušíme funkci vybavení a předáme podklady. Pokud zbývá něco doladit, zapíšeme to do předávacího protokolu a dohodneme termín.</p>"
+  image:
+    - file://jZoyqp3QtHS4b4C2
+  caption: "Ilustrační předání dokončeného interiéru Táckárny s protokolem a podáním ruky"
+- 
+  title: "Hotová Táckárna Con Gusto"
+  anchor: ""
+  text: "<p>Hotová Táckárna Con Gusto v Brně spojuje několik provozů jednotným interiérem: od výdejních ostrůvků přes společné stoly až po klidnější boxy. Fotografie dole už ukazují skutečný výsledek. Architektonický návrh připravilo studio acht, U1 zajistila kompletní realizaci interiéru. Právě na tomto rozdělení rolí ukazujeme službu fit-out.</p><p>Prohlédnout celou realizaci Táckárna Con Gusto</p>"
+  image:
+    - file://26tPPMbIL1EjPHTc
+  caption: "Skutečná Táckárna Con Gusto: hotové výdejní ostrůvky se zeleným a dřevěným obkladem"
+
+----
+
+Teamheading: 
+
+----
+
+Teamroles:
+
 
 ----
 
@@ -69,55 +146,17 @@ Faqheadline: Časté otázky
 Faq:
 
 - 
-  question: >
-    Jaký je rozdíl mezi fit-outem a
-    refitem?
-  answer: 'Fit-out je kompletní stavební dobudování nového surového prostoru (shell & core). Refit je přestavba a modernizace stávajících, již dříve využívaných kanceláří.'
+  question: "Jaký je rozdíl mezi fit-outem a refitem?"
+  answer: "Fit-out je stavební dokončení a přizpůsobení prostoru pro konkrétní provoz, nejčastěji kancelářský. Refit označuje úpravy již existujícího interiéru. U nás můžete zadat obě podoby realizace."
 - 
-  question: >
-    Máte zkušenost s realizací od holého
-    betonu?
-  answer: >
-    Ano, máme desítky úspěšných
-    realizací ve špičkových
-    administrativních budovách a business
-    parcích po celé ČR (např. CTParky,
-    Vlněna, Titanium).
+  question: "Máte zkušenost s realizací od holého betonu?"
+  answer: "Ano. V CTParku Borská pole jsme takto postavili kanceláře podle externího návrhu. Termín pro váš projekt stanovíme podle jeho rozsahu a výchozího stavu."
 - 
-  question: >
-    Realizujete fit-out i podle projektu
-    jiného architekta?
-  answer: >
-    Ano, velmi úzce a rádi spolupracujeme
-    s externími architekty a designovými
-    studii, kterým garantujeme přesné
-    dodržení jejich projektu.
+  question: "Realizujete fit-out i podle projektu jiného architekta?"
+  answer: "Ano. Pro architektonická studia zajišťujeme také čistě stavební realizace. Autorství návrhu zůstává studiu."
 - 
-  question: >
-    Patří k fit-outu také návrh a
-    nábytek?
-  answer: >
-    Může i nemusí. Pokud máte zájem
-    pouze o stavební fit-out, zrealizujeme
-    jej samostatně. V rámci kanceláří
-    na klíč však zajistíme i návrh a
-    kompletní nábytkové vybavení.
-
-----
-
-Gallery: 
-
-----
-
-Relatedprojects:
-
-- page://DFrA65LRGEbhv2uf
-- page://X5ZaG3cFKtoi7WTz
-- page://iw5wpXmSaoxIdHjj
-
-----
-
-Cover: - file://B3qzowr055hl3ljC
+  question: "Patří k fit-outu také návrh a nábytek?"
+  answer: "Samostatná stavební realizace navazuje na hotový návrh, který technicky rozpracujeme pro stavbu. Nábytek, vybavení a dekorace zajistíme na přání. Pokud chcete celý projekt u nás, interiér na klíč propojí návrh, stavbu i vybavení."
 
 ----
 
@@ -125,59 +164,23 @@ Workmodel: Design & Build nebo samostatně
 
 ----
 
-Location: Celá Česká republika a Slovensko
+Location: Celá Česká republika
 
 ----
 
-Ctaoverride: false
+Cover: - file://B3qzowr055hl3ljC
 
 ----
 
-Cta: 
+Hero: [{"content":{"text":"Fit-out a refit","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-4_fit-out","isHidden":false,"type":"heading"},{"content":{"image":["file://B3qzowr055hl3ljC"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-4_fit-out","isHidden":false,"type":"cover"},{"content":{"text":"Fit-out začíná schváleným návrhem, od nás nebo od vašeho architekta. Podle něj dokončíme nový prostor nebo upravíme interiér, který už používáte. Připravíme podklady pro stavbu a zajistíme její průběh až po předání.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-4_fit-out","isHidden":false,"type":"text"}]
 
 ----
 
-Meta-description: 
+Meta-title: Fit-out a refit kanceláří a komerčních interiérů
 
 ----
 
-Meta-title: 
-
-----
-
-Meta-canonical-url: 
-
-----
-
-Og-title: 
-
-----
-
-Og-description: 
-
-----
-
-Og-image: 
-
-----
-
-Robots-index: 
-
-----
-
-Robots-follow: 
-
-----
-
-Robots-archive: 
-
-----
-
-Robots-imageindex: 
-
-----
-
-Robots-snippet: 
+Meta-description: Provádíme fit-out a refit kanceláří i dalších komerčních interiérů. Převezmeme hotový návrh, připravíme podklady pro stavbu a zkoordinujeme realizaci.
 
 ----
 

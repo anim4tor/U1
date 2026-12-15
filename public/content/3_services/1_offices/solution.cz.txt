@@ -1,4 +1,4 @@
-Title: Kanceláře na klíč
+Title: Interiér na klíč
 
 ----
 
@@ -6,43 +6,134 @@ Category: Celý projekt
 
 ----
 
-Excerpt: <p>Navrhneme, postavíme a vybavíme vaše kanceláře. Za celý projekt odpovídáme my.</p>
+Excerpt: <p>Návrh, stavbu i vybavení zajistí jeden tým U1 Space Design. Celou zakázkou vás provází obchodní manažer.</p>
 
 ----
 
-Intro: <p>Design & Build u nás znamená návrh a realizaci kanceláří v jedné spolupráci. Jedna smlouva propojí architekturu, stavbu, projektové řízení a vybavení.</p>
+Intro: <p>Na příkladu Directu ukazujeme, jak vás celý tým U1 Space Design provází od zadání až po předání hotového interiéru. Po celou dobu je vaším hlavním kontaktem obchodní manažer, který na zakázce spolupracuje s designérem, projektovým manažerem a týmem Business Support.</p>
 
 ----
 
-Details: <p>Začneme společným zadáním: jak vaše firma pracuje a k čemu má nový prostor sloužit. Náš návrh interiéru pak naváže na stavební realizaci a nábytek. Architekti, projektoví manažeři a stavební tým se na projektu podílejí pod jednou střechou.</p><p>Práci ukazujeme na konkrétních realizacích. Pro Direct pojišťovnu v Brně jsme navrhli a realizovali přibližně 2 700 m² kanceláří. Vzniklo 275 stálých míst, 35 sdílených pracovních míst a 24 zasedacích a focus místností. Projekt získal ocenění Kanceláře roku v kategorii Velké kanceláře.</p>
+Details: 
 
 ----
 
-Includesheadline: Co zahrnuje
+Includesheadline: Co je součástí služby
 
 ----
 
 Includes:
-- 
-  title: Architektonický návrh interiéru
-  text: Koncept, space planning, dispoziční uspořádání a 3D vizualizace přizpůsobené dynamice růstu firmy.
 
 - 
-  title: Stavební realizaci a fit-out
-  text: Přestavba od holého betonu i refit stávajících prostor, SDK příčky, sklo, podlahy i technické instalace.
+  title: "Zadání a prověření prostoru"
+  text: "S obchodním manažerem proberete provoz, počet lidí, termín a rámec rozpočtu. Designér s projektovým manažerem prověří výkresy, stav prostoru a technologie. Podle potřeby doplní zaměření nebo sken."
+- 
+  title: "Architektonický návrh z dílny U1"
+  text: "Navrhneme uspořádání pracovišť, zasedaček a dalšího zázemí. Ve studii rozpracujeme vybranou variantu, materiály, osvětlení, barevnost a vybavení. Podobu místností přiblíží vizualizace."
+- 
+  title: "Rozpočet a harmonogram"
+  text: "Ke konceptu připravíme orientační odhad. Nad rozpracovaným návrhem zpřesníme nacenění stavby, technologií i vybavení. Před zahájením prací si s obchodním manažerem odsouhlasíte rozsah, cenu a termín."
+- 
+  title: "Výkresy, materiály a vzorky"
+  text: "Připravíme výkresy a popíšeme, co se použije. Podle rozsahu zakázky doplníme podrobné výkresy pro stavbu a výrobu nábytku. Vzorky povrchů, textilií a dalších materiálů si odsouhlasíme před objednáním."
+- 
+  title: "Stavební úpravy a povrchy"
+  text: "Podle projektu zajistíme příčky a prosklené stěny, dveře, podhledy, podlahy, povrchy a akustické úpravy. Rozměry a návaznosti konstrukcí prověříme před výrobou a montáží."
+- 
+  title: "Technické vybavení prostoru"
+  text: "Zajistíme domluvené rozvody elektřiny, zásuvky, osvětlení, vzduchotechniku a chlazení. S projektanty ověříme například to, aby se svítidla i větrání vešly do podhledu a vývody navazovaly na nábytek."
+- 
+  title: "Nábytek, vybavení a dekorace"
+  text: "Připravíme specifikace vybavení, zajistíme vzorky a podle zadání doplníme dekorace. U nábytku na míru prověříme rozměry, materiál a konstrukci, připravíme výrobní výkresy a sladíme výrobu, dodání a montáž se stavbou."
+- 
+  title: "Projektové řízení a autorský dozor"
+  text: "Projektový manažer domlouvá, kdy přijdou jednotliví řemeslníci a kdy se nábytek vyrobí a namontuje. Designér sleduje, že práce odpovídá schválenému návrhu. Změny rozsahu, ceny nebo termínu s vámi probere obchodní manažer."
+- 
+  title: "Předání a péče po dokončení"
+  text: "Zkontrolujeme práce i vybavení, předáme domluvené podklady a zapíšeme případné vady či nedodělky s termínem dořešení. Po nastěhování nás zajímá, jak vám prostor slouží. Podle dohody připravíme i podklady pro společné představení projektu."
+
+----
+
+Storyheading: 
+
+----
+
+Storyintro: 
+
+----
+
+Storysteps:
 
 - 
-  title: Projektové řízení a koordinaci profesí
-  text: Kompletní dohled nad rozpočtem, harmonogramem a návazností jednotlivých stavebních a technických řemesel.
+  title: "První schůzka a společné zadání"
+  anchor: ""
+  text: "<p>U nás v zasedačce s obchodním manažerem proberete, kdo bude v prostoru pracovat, jaké místnosti potřebujete, kolik chcete investovat a kdy se potřebujete nastěhovat. Domluvené zadání předá designérovi a projektovému manažerovi. U Directu to znamenalo najít na jednom patře místo pro soustředěnou práci, porady i společná setkání.</p>"
+  image:
+    - file://qydESMkLc7PdV8wE
+  caption: "Společné zadání nad plánem v ilustrované zasedačce U1"
+- 
+  title: "Co nám dovolí budova"
+  anchor: ""
+  text: "<p>Designér a projektový manažer porovnají výkresy se skutečným stavem. Při propojení dvou částí budovy zjišťují, kde mohou navázat, co lze zachovat a kudy vedou rozvody. Podle potřeby doplní zaměření nebo sken. Návrh pak vychází z toho, co je na místě možné.</p>"
+  image:
+    - file://ZOPw8ZYr6TmOoQY0
+  caption: "Zaměření prázdného prostoru skenerem a kontrola půdorysu"
+- 
+  title: "Ze skici vzniká půdorys"
+  anchor: ""
+  text: "<p>František Novák navrhl pro Direct pracovní místa u oken a zasedačky uvnitř dispozice. Dvě souběžné trasy odvádějí pohyb lidí od stolů. Společenskou místnost lze podle potřeby rozdělit na menší prostory pro porady a školení.</p><p>U nás si s designérem nad skicami a půdorysem projdete, jak bude prostor fungovat v běžném dni. Ke konceptu dostanete orientační rozpočet, abyste při výběru varianty znali i předpokládané náklady.</p>"
+  image:
+    - file://1227eCOeP0NKYoFX
+  caption: "Designér kreslí skicu rozmístění pracovišť a zasedacích místností"
+- 
+  title: "Návrh uvidíte dřív, než začneme stavět"
+  anchor: ""
+  text: "<p>Designér rozpracuje vybraný koncept do studie. Na 3D vizualizaci uvidíte, jak spolu fungují světlo, materiály a nábytek. Povrchy a textilie si u nás v zasedačce prohlédnete na skutečných vzorcích.</p><p>Projektový manažer s designérem připraví podklady pro stavbu a výrobu. Vyřeší třeba, kudy přivést elektřinu k vestavěnému pultu. Business Support mezitím zjišťuje u dodavatelů ceny vybavení. Obchodní manažer s vámi projde výslednou nabídku a domluví rozsah, cenu a termín.</p>"
+  image:
+    - file://uog0HRCFpSsv34sB
+  caption: "Trojrozměrný návrh kanceláře na monitoru návrhového programu"
+- 
+  title: "Stavba dostane jasný plán"
+  anchor: ""
+  text: "<p>U Directu vedl technickou koordinaci Ladislav Chládek. Firma během prací zůstala v provozu, proto se hlučné práce i dovoz materiálu plánovaly s ohledem na lidi v budově.</p><p>Projektový manažer koordinuje stavební úpravy, techniku i dodávky. Designér při kontrolách hlídá soulad s návrhem. Pokud se na stavbě objeví změna, její dopad na cenu nebo termín s vámi probere obchodní manažer.</p>"
+  image:
+    - file://azfDTnDf21f3VLDv
+  caption: "Dva pracovníci kontrolují rozvody podle plánu na rozestavěné chodbě"
+- 
+  title: "Na stavbu naváže vybavení"
+  anchor: ""
+  text: "<p>Nábytek na míru připravujeme souběžně se stavbou. Před montáží ověříme skutečné rozměry a polohu přívodů, aby vestavby na místě seděly. Business Support objedná typový nábytek i doplňky a s dodavateli dořeší detaily. Projektový manažer sladí příjezd dodávek a montáž s dokončováním stavby.</p>"
+  image:
+    - file://TQQNxh72t7eAW6RJ
+  caption: "Montážníci sestavují recepční pult v prostoru Directu"
+- 
+  title: "Hotový prostor si spolu projdeme"
+  anchor: ""
+  text: "<p>Týmy Directu mají na jednom patře přibližně 2 700 m² kanceláří se stálými i sdílenými pracovními místy, zasedačkami a zázemím pro školení a společné akce.</p><p>Při předání s vámi projektový manažer projde stavbu i vybavení a předá domluvené podklady. Pokud zbývá něco doladit, zapíšeme to a domluvíme termín. Na stejného obchodního manažera se můžete obrátit i po nastěhování.</p>"
+  image:
+    - file://oW9lgUbTzUyc0yuh
+  caption: "Dokončená společenská zóna Direct Brno"
+
+----
+
+Teamheading: Kdo se stará o váš projekt
+
+----
+
+Teamroles:
 
 - 
-  title: Dodávku vybavení a nábytku
-  text: Pracovní místa, zasedačky, recepce i relax zóny, včetně autorských řad Only1 a Only2 a zakázkových atypů.
-
+  role: "Obchodní manažer"
+  text: "Je vaším hlavním kontaktem od první schůzky a můžete se na něj obrátit i po předání. Domlouvá s vámi rozsah, cenu a termín a průběžně vám dává vědět, jak práce pokračují."
 - 
-  title: Jednu smlouvu na celý rozsah
-  text: Jediný partner, který přebírá plnou právní i realizační garanci za termín, cenu a výslednou kvalitu.
-
+  role: "Designér"
+  text: "Převede vaše zadání do návrhu. Na vizualizacích a vzorcích vám ukáže, jak bude interiér vypadat, a při realizaci dohlíží, aby odpovídal schválenému návrhu."
+- 
+  role: "Projektový manažer"
+  text: "Připraví stavbu a vyřeší technické návaznosti. Sladí práci řemesel, dodávky a montáž, aby na sebe navazovaly. Při předání s vámi projde hotový interiér."
+- 
+  role: "Business Support"
+  text: "Po celou zakázku pomáhá týmu s praktickými detaily. Ověřuje ceny u dodavatelů, objednává materiály a vybavení a domlouvá, kdy a kam mají dorazit."
 
 ----
 
@@ -51,30 +142,22 @@ Faqheadline: Časté otázky
 ----
 
 Faq:
-- 
-  question: Co znamenají kanceláře na klíč?
-  answer: Kanceláře na klíč (model Design & Build) představují kompletní převzetí projektu jedním partnerem. Zajišťujeme vše od úvodní studie a architektonického návrhu přes stavební povolení, výběr materiálů a stavbu až po výrobu nábytku a finální nastěhování.
 
 - 
-  question: Kolik stojí kanceláře na klíč?
-  answer: Cena se odvíjí od výchozího stavu budovy (shell & core vs. rekonstrukce stávajících kanceláří) a standardu materiálů. Pohybuje se typicky od 15 000 do 35 000 Kč za m². Už v úvodní studii nastavujeme reálný rozpočtový strop, který je pro nás závazný.
-
+  question: "Co znamená interiér na klíč?"
+  answer: "Návrh, stavbu i vybavení včetně nábytku na míru zajistí jeden tým U1. Tento způsob spolupráce se nazývá Design & Build. Vaším hlavním kontaktem je po celou dobu obchodní manažer."
 - 
-  question: Pro jak velké firmy kanceláře realizujete?
-  answer: Realizujeme kanceláře pro rostoucí firmy od cca 200 m² až po rozsáhlé korporátní centrály o rozloze 3 000+ m² pro stovky zaměstnanců.
-
+  question: "Kolik stojí interiér na klíč?"
+  answer: "Pro nacenění potřebujeme znát prostor a požadovaný rozsah. Pošlete nám jeho plochu, současný stav, počet pracovních míst nebo provozní požadavky a představu o vybavení. Tyto údaje nám umožní probrat konkrétní zadání."
 - 
-  question: Můžeme využít jen návrh nebo stavební realizaci?
-  answer: Ano. Ačkoliv největší úsporu času i nákladů přináší kompletní dodávka pod jednou smlouvou, rádi pro vás zajistíme i samostatný architektonický návrh nebo čistě stavební fit-out podle projektu vašeho architekta.
-
+  question: "Pro koho interiéry realizujete?"
+  answer: "Nejčastěji realizujeme kanceláře pro firmy a developery. Děláme také ordinace a kliniky, restaurace, bary a hotely a zázemí výrobních areálů. Projekty realizujeme po celé České republice a na Slovensku."
 - 
-  question: Jaký je rozdíl mezi Design & Build a klasickým postupem?
-  answer: V klasickém postupu najímáte zvlášť architekta a zvlášť generálního dodavatele, což často vede k prodlužování termínů, vícenákladům a přehazování odpovědnosti. V modelu Design & Build odpovídá za celý proces jeden tým od prvního náčrtu po předání klíčů.
-
+  question: "Jaký je rozdíl mezi Design & Build a klasickým postupem?"
+  answer: "Při klasickém postupu vybíráte zvlášť architekta a zvlášť stavební firmu a odpovědnost se mezi nimi dělí. Při Design & Build odpovídá za návrh i stavbu jedna firma, takže změny se řeší rychleji a rozpočet se hlídá od prvního návrhu."
 - 
-  question: Jak dlouho trvá realizace kanceláří na klíč?
-  answer: Celý proces od úvodního briefu po nastěhování obvykle trvá 4 až 8 měsíců v závislosti na ploše, technické náročnosti a nutnosti stavebního povolení.
-
+  question: "Jak dlouho trvá realizace interiéru na klíč?"
+  answer: "Záleží na rozsahu, typu provozu a stavu budovy. Termín stanovíme podle konkrétního zadání."
 
 ----
 
@@ -82,14 +165,7 @@ Workmodel: Design & Build nebo samostatně
 
 ----
 
-Location: Celá Česká republika a Slovensko
-
-----
-
-Relatedprojects:
-- projects/direct-pojistovna
-- projects/fcc
-- projects/hartmann-rico
+Location: Celá Česká republika
 
 ----
 
@@ -97,7 +173,15 @@ Cover: - file://GQ11bD7Ux3WfiTJa
 
 ----
 
-Hero: [{"content":{"text":"Kanceláře","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-7rspjmoy","isHidden":false,"type":"heading"},{"content":{"image":["file://GQ11bD7Ux3WfiTJa"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-k6px5mqc","isHidden":false,"type":"cover"},{"content":{"text":"Kancelářské interiéry nejsou jen o estetice a prvním dojmu. Propojují design, funkčnost a technologie.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-rhl90bh4","isHidden":false,"type":"text"}]
+Hero: [{"content":{"text":"Interiér na klíč","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-1_offices","isHidden":false,"type":"heading"},{"content":{"image":["file://GQ11bD7Ux3WfiTJa"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-1_offices","isHidden":false,"type":"cover"},{"content":{"text":"Návrh, stavbu i vybavení zajistí jeden tým U1 Space Design. Celou zakázkou vás provází obchodní manažer.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-1_offices","isHidden":false,"type":"text"}]
+
+----
+
+Meta-title: Interiér na klíč pro kanceláře a komerční prostory
+
+----
+
+Meta-description: Jeden tým U1 Space Design pro návrh, stavbu i vybavení. Podívejte se, jak s námi interiér na klíč vzniká.
 
 ----
 

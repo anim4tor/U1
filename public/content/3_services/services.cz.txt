@@ -6,7 +6,7 @@ Slug: services
 
 ----
 
-Hero: [{"content":{"text":"Služby","level":"h1","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"9aad427c-0306-47d7-8e74-f5361d9935fd","isHidden":false,"type":"heading"},{"content":{"text":"Kancelářské interiéry řešíme jako celek i po jednotlivých částech.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"78fa0991-b3b4-4e20-804d-b8d90471b058","isHidden":false,"type":"text"},{"content":{"image":["file://hpZivlSnzrAGErus"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"34cf3fb4-d010-4e84-b268-7966d81b920a","isHidden":false,"type":"cover"}]
+Hero: [{"content":{"text":"Služby","level":"h1","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"9aad427c-0306-47d7-8e74-f5361d9935fd","isHidden":false,"type":"heading"},{"content":{"text":"Interiéry řešíme jako celek i po jednotlivých částech. Pracujeme pro kanceláře, ordinace, gastro, hotely i průmysl.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"78fa0991-b3b4-4e20-804d-b8d90471b058","isHidden":false,"type":"text"},{"content":{"image":["file://hpZivlSnzrAGErus"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"34cf3fb4-d010-4e84-b268-7966d81b920a","isHidden":false,"type":"cover"}]
 
 ----
 
@@ -14,34 +14,34 @@ Process:
 
 - 
   step: 1
-  label: Dialog
+  label: Zadání
   figure:
     - file://zFyM7mkR8tJn9ji8
-  detail: '<p>Probereme s vámi, jak pracujete a co má nové zázemí umožnit. Ujasníme si rozsah spolupráce.</p>'
+  detail: '<p>Společně si ujasníme, kdo bude prostor používat a co má zvládnout. Projdeme prostor, rozpočet a termín.</p>'
 - 
   step: 2
-  label: Studie
+  label: Návrh
   figure:
     - file://j3hFwcIS8Jjjr2Hj
-  detail: '<p>Připravíme návrh interiéru podle společného zadání. Propojíme uspořádání prostoru, materiály a nábytek.</p>'
+  detail: '<p>Připravíme dispozici, materiály a podobu interiéru nebo navážeme na návrh vašeho architekta.</p>'
 - 
   step: 3
-  label: Realizace
+  label: Příprava
   figure:
     - file://Ya6rkpReR0jAZkEn
-  detail: '<p>Na návrh navážeme stavebními pracemi. Projektové řízení propojí práci jednotlivých profesí.</p>'
+  detail: '<p>Podle návrhu připravíme cenu. Po potvrzení rozsahu dopracujeme výkresy a domluvíme průběh stavby.</p>'
 - 
   step: 4
-  label: Vybavení
+  label: Stavba
   figure:
     - file://HlaVcAy9a1rVT91c
-  detail: '<p>Nábytek dodáme jako součást kanceláří na klíč, k projektu jiného architektonického studia, nebo samostatně.</p>'
+  detail: '<p>Projektový manažer koordinuje stavbu, dodávky a montáž nábytku a vybavení.</p>'
 - 
   step: 5
-  label: Výzkum
+  label: Předání
   figure:
     - file://RvRLiFTVFPUCkOzq
-  detail: '<p>Po předání sledujeme, jak prostor funguje v běžném provozu, a navrhujeme úpravy. [OVĚŘIT, co výzkum v U1 skutečně zahrnuje]</p>'
+  detail: '<p>Společně projdeme hotový prostor a domluvíme dořešení případných nedodělků.</p>'
 
 ----
 
@@ -71,11 +71,11 @@ Contractsteps:
     dohodnutém rozsahu.
 - 
   number: "03"
-  title: Nábytek Only1, Only2 a atypy na míru
+  title: Nábytek a vybavení na míru
   text: >
-    Atypický a kancelářský nábytek
-    připravujeme s ověřenými truhláři
-    pro konkrétní interiér.
+    Typový i atypický nábytek na míru
+    připravujeme s ověřenými truhláři pro
+    konkrétní interiér.
 - 
   number: "04"
   title: Předání a péče
@@ -107,11 +107,11 @@ Cta:
 
 ----
 
-Meta-description: 
+Meta-description: Pod jednou střechou máme obchod, architekturu a design, projektové řízení a stavební realizaci. Nábytek na míru zajišťujeme s ověřenými truhláři.
 
 ----
 
-Meta-title: 
+Meta-title: Služby: interiér na klíč, fit-out a nábytek
 
 ----
 

@@ -1,4 +1,4 @@
-Title: Návrh interiérů
+Title: Návrh interiéru
 
 ----
 
@@ -6,38 +6,112 @@ Category: Celý projekt
 
 ----
 
-Excerpt: <p>Navrhneme, jak bude vaše kancelář uspořádaná a jak bude vypadat. Vycházíme z toho, jak vaše firma doopravdy pracuje.</p>
+Excerpt: <p>Navrhneme, jak bude váš interiér uspořádaný a jak bude vypadat.</p>
 
 ----
 
-Intro: <p>Vycházíme z práce, pro kterou prostor vzniká. Společné jednání, soustředění a každodenní provoz mají v návrhu své místo.</p>
+Intro: <p>Na kancelářích Cosmonde ukazujeme, jak návrh naváže na provoz, materiály, akustiku a vybavení. Navrhneme prostor podle toho, jak ho budete používat. Výkresy pak můžete předat svým dodavatelům nebo se s námi domluvit, že navážeme stavbou či dodávkou nábytku.</p>
 
 ----
 
-Details: <p>S vámi projdeme potřeby týmu a podobu společného zázemí. Z nich vychází uspořádání pracovišť, místností i vybavení. Materiály a barvy řešíme společně s nábytkem a akustikou.</p><p>U Direct pojišťovny jsme zelenou firemní barvu spojili s terakotou, dřevem a živými rostlinami. Součástí kanceláří jsou zasedací i tiché focus místnosti. Návrh pro vás připravíme samostatně nebo na něj navážeme realizací v rámci kanceláří na klíč.</p>
+Details: 
 
 ----
 
-Includesheadline: Co zahrnuje
+Includesheadline: Co je součástí služby
 
 ----
 
 Includes:
-- 
-  title: Analýza pracovního prostředí a space planning
-  text: Zmapování týmových potřeb, ergonomie, toků pohybu a akustických zón pro klidnou i týmovou práci.
 
 - 
-  title: Architektonická studie a 3D vizualizace
-  text: Konceptuální návrh, prostorové modely a fotorealistické vizualizace klíčových zón a zasedaček.
+  title: "Zadání a prověření prostoru"
+  text: "Společně ujasníme, komu má prostor sloužit, co v něm potřebujete a jaký máte termín a rozpočet. Projdeme podklady, ověříme rozvody a další technické možnosti a podle potřeby prostor zaměříme nebo naskenujeme."
+- 
+  title: "Koncept a první odhad ceny"
+  text: "Ukážeme, jak uspořádat místnosti, kudy se v prostoru bude chodit a jak na sebe jednotlivé části navážou. K prvnímu návrhu přidáme orientační odhad nákladů."
+- 
+  title: "Studie, materiály a vzorky"
+  text: "Vybraný koncept dopracujeme do studie. Na vizualizacích uvidíte, jak bude interiér vypadat, a na vzorcích si prohlédnete navržené materiály a povrchy."
+- 
+  title: "Výkresy pro stavbu a nábytek"
+  text: "Připravíme podrobné výkresy pro stavbu a výkresy nábytku s rozměry, materiály a vybavením. Podle dohody doplníme výrobní výkresy například pro recepci nebo vestavby."
+- 
+  title: "Rozpočet a cenová nabídka"
+  text: "Podle hotových výkresů a domluveného rozsahu zpřesníme rozpočet. Pokud má U1 zajistit i stavbu nebo nábytek, připravíme cenovou nabídku na konkrétní práce a dodávky."
+- 
+  title: "Autorský dozor a řízení projektu"
+  text: "Podle dohody může designér při realizaci kontrolovat, jestli provedení odpovídá návrhu. Projektový manažer může koordinovat dodavatele, termíny a návaznost prací."
+- 
+  title: "Závěrečná kontrola a zpětná vazba"
+  text: "Pokud se podílíme na realizaci, podle dohody s vámi hotový prostor projdeme a domluvíme dořešení případných nedodělků. Po nastěhování nás zajímá, jak vám prostor slouží."
+- 
+  title: "Společné představení projektu"
+  text: "Pokud o to budete stát, domluvíme se, jak hotový interiér společně představíme a které fotografie můžeme použít."
+
+----
+
+Storyheading: Příběh návrhu kanceláří Cosmonde
+
+----
+
+Storyintro: 
+
+----
+
+Storysteps:
 
 - 
-  title: Materiálové a barevné řešení interiéru
-  text: Vzorkování povrchů, podlah, stěrek, akustických prvků a textilií s ohledem na identitu značky.
-
+  title: "První schůzka a prověření budovy"
+  anchor: ""
+  text: "<p>Pro Cosmonde jsme už dříve připravili vývojové zázemí. Při další etapě jsme proto znali prostředí areálu i potřeby firmy. Nový návrh kanceláří na tuto zkušenost navázal. U vašeho projektu stejně nejprve projdeme zadání, budovu a způsob každodenní práce.</p>"
+  image:
+    - file://w6piv0U1WdvUIQtT
+  caption: "Nové kanceláře Cosmonde v brněnské Lesné"
 - 
-  title: Projektová dokumentace pro provedení stavby
-  text: Výkresy dispozic, návaznosti elektroinstalací, světel, příček a výrobní výkresy atypického nábytku.
+  title: "Ze zadání vznikne první návrh"
+  anchor: ""
+  text: "<p>Pro nové kanceláře Cosmonde jsme navrhli světlý základ s jemnými barevnými akcenty. Dispozice zahrnuje místa pro práci, setkávání i soustředění. První návrh vám ukáže, jak budou tyto části fungovat vedle sebe.</p>"
+  image:
+    - file://NbA0VuB2M1fmtxM2
+  caption: "Pracovní prostor Cosmonde po dokončení"
+- 
+  title: "Vybranou variantu dopracujeme do studie"
+  anchor: ""
+  text: "<p>V návrhu Cosmonde bylo důležité akustické řešení a kombinace typového i atypického nábytku. Ve studii s vámi proto projdeme nejen vzhled, ale i materiály, pohodlí při práci a návaznosti mezi vybavením.</p>"
+  image:
+    - file://sjwAvDY6rMjYNXgs
+  caption: "Materiály a barevné akcenty v kancelářích Cosmonde"
+- 
+  title: "Předáme výkresy a zpřesníme rozpočet"
+  anchor: ""
+  text: "<p>Po výběru řešení připravíme podklady pro výrobu a realizaci. U Cosmonde jsme na návrh navázali také vybavením nových kanceláří. U vás může výkresy převzít vlastní dodavatel, nebo se domluvíme na další spolupráci.</p>"
+  image:
+    - file://KG2jz3wR0GT8kWVr
+  caption: "Vybavení nových kanceláří Cosmonde"
+- 
+  title: "Podle dohody pohlídáme provedení"
+  anchor: ""
+  text: "<p>Cosmonde si nové kanceláře převzalo jako navazující etapu spolupráce. Pokud si u nás objednáte i realizaci, designér může hlídat soulad výsledku s návrhem. Rozsah kontroly a dodávek domluvíme předem.</p>"
+  image:
+    - file://HZhEHL1cFHKg4jQV
+  caption: "Dokončený interiér Cosmonde"
+- 
+  title: "Návrh a stavební úpravy"
+  anchor: ""
+  text: "<p>Začneme návrhem ve stejném rozsahu jako u samostatné služby. Po jeho schválení na něj navážeme stavebními úpravami. Podle domluvy zajistíme například příčky, podlahy, osvětlení nebo vzduchotechniku. Projektový manažer koordinuje práce až po předání prostoru. Nábytek a dekorace můžeme dodat na přání.</p><p>Co zahrnuje Fit-out a refit</p>"
+- 
+  title: "Návrh a dodávka nábytku"
+  anchor: ""
+  text: "<p>Po návrhu interiéru s vámi vybereme vhodný nábytek z katalogu i prvky na míru. Po schválení vzorků a nabídky objednáme vybavení, zajistíme výrobu dohodnutých kusů a domluvíme jejich dopravu, montáž a předání.</p><p>Co zahrnuje Nábytek a vybavení</p>"
+
+----
+
+Teamheading: 
+
+----
+
+Teamroles:
 
 
 ----
@@ -47,22 +121,19 @@ Faqheadline: Časté otázky
 ----
 
 Faq:
-- 
-  question: Můžete návrh také postavit?
-  answer: Ano, navrhování s vědomím stavební proveditelnosti je naší největší výhodou. Na vytvořený návrh plynule navážeme realizací vlastním stavebním týmem i výrobou nábytku.
 
 - 
-  question: Co si připravit pro zadání návrhu?
-  answer: Pro začátek nám stačí stavební půdorys v DWG nebo PDF, aktuální počet zaměstnanců, plánovaný růst firmy na další 2–3 roky a představa o fungování jednotlivých týmů.
-
+  question: "Můžete návrh také postavit?"
+  answer: "Ano. K návrhu můžete přidat stavební úpravy nebo dodávku nábytku. Pokud chcete svěřit návrh, stavbu i nábytek jednomu týmu, podívejte se na službu Interiér na klíč."
 - 
-  question: Co je space planning?
-  answer: Space planning je strategické rozvržení prostoru tak, aby podporovalo efektivní komunikaci, eliminovalo rušivé vlivy a nabízelo vyvážený poměr mezi zónami pro soustředění a neformální setkávání.
-
+  question: "Co si připravit pro zadání návrhu?"
+  answer: "Pomůže půdorys, informace o tom, kdo bude prostor používat a co v něm potřebuje, a vaše představa o termínu a rozpočtu. Chybějící podklady doplníme podle dohody."
 - 
-  question: Co obsahuje návrh interiéru kanceláře?
-  answer: Kompletní návrh zahrnuje dispoziční řešení, studii materiálů a barev, vizualizace, specifikaci osvětlení, akustiky a zařizovacích předmětů a prováděcí výkresy pro truhláře a stavbu.
-
+  question: "Co je space planning?"
+  answer: "Jde o rozvržení prostoru. Určíme například, kde budou pracovní místa a zasedačky a kudy se mezi nimi bude chodit."
+- 
+  question: "Co obsahuje návrh interiéru?"
+  answer: "Projdeme s vámi zadání, připravíme koncept s odhadem ceny a vybranou variantu dopracujeme do studie. Na tu navážou výkresy pro stavbu a nábytek a zpřesněný rozpočet podle domluveného rozsahu."
 
 ----
 
@@ -70,24 +141,7 @@ Workmodel: Design & Build nebo samostatně
 
 ----
 
-Location: Celá Česká republika a Slovensko
-
-----
-
-Relatedprojects:
-- projects/direct-pojistovna
-- projects/ortho-dent
-- projects/plzensky-prazdroj
-
-----
-
-Gallery: - file://qLrHqs7h7YPEnP0w
-- file://OTD9tnjm28JW5sgk
-- file://uFRpz9F2ba5jQIlv
-- file://lr5TdRmQ6sXHPsZh
-- file://gM1HxzqIWkYhmC5q
-- file://2LsQX5fPPZpouSwR
-- file://Hu8UQZ9wZEGk7uGh
+Location: Celá Česká republika
 
 ----
 
@@ -95,7 +149,15 @@ Cover: - file://B3qzowr055hl3ljC
 
 ----
 
-Hero: [{"content":{"text":"Návrh interiérů","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-ijr6frvk","isHidden":false,"type":"heading"},{"content":{"image":["file://B3qzowr055hl3ljC"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-gvo8ap5s","isHidden":false,"type":"cover"},{"content":{"text":"Vytváříme architektonické koncepty a návrhy interiérů, které propojují identitu značky, ergonomii a praktické potřeby týmu.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-dsgp0k1l","isHidden":false,"type":"text"}]
+Hero: [{"content":{"text":"Návrh interiéru","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-2_interior-design","isHidden":false,"type":"heading"},{"content":{"image":["file://B3qzowr055hl3ljC"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-2_interior-design","isHidden":false,"type":"cover"},{"content":{"text":"Navrhneme, jak bude váš interiér uspořádaný a jak bude vypadat.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-2_interior-design","isHidden":false,"type":"text"}]
+
+----
+
+Meta-title: Návrh interiéru kanceláří a komerčních prostor
+
+----
+
+Meta-description: Navrhneme kancelář nebo jiný komerční interiér podle práce vašeho týmu. Dispozice, materiály a nábytek v jednom celku. Samostatný návrh i návazná realizace.
 
 ----
 

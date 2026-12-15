@@ -1,0 +1,74 @@
+Title: Kanceláře a pracovní prostředí
+
+----
+
+Category: Obory a prostory
+
+----
+
+Excerpt: <p>Pracovní prostředí pro soustředění, setkávání i každodenní chod firmy. Od jednotlivých místností po celé kanceláře.</p>
+
+----
+
+Intro: <p>Kanceláře mají odpovídat tomu, jak vaše firma skutečně pracuje. Někdo potřebuje klid na soustředění, jiný místo pro společnou práci nebo pravidelná setkání s klienty. Navrhneme uspořádání, ve kterém mají tyto činnosti své místo a vzájemně se neruší.</p>
+
+----
+
+Details: 
+
+----
+
+Storyheading: Jak v této oblasti postupujeme
+
+----
+
+Storysteps:
+
+- 
+  title: "Nejdřív počítáme lidi a činnosti"
+  anchor: ""
+  text: "<p>Kolik vás je a bude, kdo sedí u stolu celý den, kdo telefonuje, kde se scházíte s klienty. Když nové prostory teprve vybíráte, připravíme zkušební dispozice, ať víte, jak se do nich vejdete. Takhle jsme s Kapitolem prošli několik adres v Praze, než padla volba na Holešovický pivovar.</p>"
+- 
+  title: "Pak řešíme, aby se lidé nerušili"
+  anchor: ""
+  text: "<p>Rozmístíme pracovní místa, zasedačky, místa na telefonáty, kuchyňky a recepci. Akustiku, světlo a rozvody navrhujeme zároveň s nábytkem, protože po dokončení se mění těžko.</p>"
+- 
+  title: "Před stavbou víte, co se bude dít"
+  anchor: ""
+  text: "<p>Odsouhlasíte si rozsah, cenu, termín a vzorky materiálů. Hlavní kontakt máte jeden, obchodního manažera. Za ním pracuje designér, projektový manažer a tým Business Support, který hlídá rozpočty a objednávky.</p>"
+- 
+  title: "Na stavbě skládáme profese dohromady"
+  anchor: ""
+  text: "<p>Příčky, podlahy, podhledy, elektro, vzduchotechniku i nábytek na míru plánujeme v jednom harmonogramu. U pražských kanceláří Directu to byly dva prostory a realizace za dva a půl měsíce.</p>"
+- 
+  title: "Nemusíte brát všechno"
+  anchor: ""
+  text: "<p>Postavíme i podle návrhu vašeho architekta, nebo dodáme jen nábytek.</p>"
+
+----
+
+Workmodel: Interiér na klíč, fit-out i samostatná dodávka
+
+----
+
+Location: Celá Česká republika
+
+----
+
+Cover: - file://njcpg33xg0KlytJX
+
+----
+
+Hero: [{"content":{"text":"Kanceláře a pracovní prostředí","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-15_kancelare-a-korporace","isHidden":false,"type":"heading"},{"content":{"image":["file://njcpg33xg0KlytJX"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-15_kancelare-a-korporace","isHidden":false,"type":"cover"},{"content":{"text":"Pracovní prostředí pro soustředění, setkávání i každodenní chod firmy. Od jednotlivých místností po celé kanceláře.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-15_kancelare-a-korporace","isHidden":false,"type":"text"}]
+
+----
+
+Meta-title: Kanceláře a pracovní prostředí
+
+----
+
+Meta-description: Pracovní prostředí pro soustředění, setkávání i každodenní chod firmy. Od jednotlivých místností po celé kanceláře.
+
+----
+
+Uuid: LGwZgUGGj179Fg44

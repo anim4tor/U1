@@ -218,123 +218,72 @@ if (count($storyImages) < 4) {
 					</div>
 				<?php endif ?>
 
-				<!-- Příběh / postup zakázky: Od první schůzky po realizaci fit-outu -->
-				<div class="solution-story grid gap__3 " data-scroll>
-					<div class="grid gap__1 place__start-start">
-						<h3 class="larger">Příběh zakázky: Od první vize po realizaci fit-outu</h2>
-						<p class="font__size__default op__8 leading__relaxed">
-							Kompletní realizace interiéru v modelu Design &amp; Build není sledem náhodných kroků, ale promyšleným partnerským procesem. Od první konzultace až po předání klíčů držíme celou vizi, rozpočet i realizaci pod jednou střechou.
-						</p>
+				<!-- Příběh / postup zakázky z Kirby Panelu -->
+				<?php 
+				$storySteps = $page->storySteps()->toStructure();
+				$teamRoles  = $page->teamRoles()->toStructure();
+				?>
+				<?php if ($storySteps->isNotEmpty()): ?>
+					<div class="solution-story grid gap__3" data-scroll>
+						<?php if ($page->storyHeading()->isNotEmpty() || $page->storyIntro()->isNotEmpty()): ?>
+							<div class="grid gap__1 place__start-start">
+								<?php if ($page->storyHeading()->isNotEmpty()): ?>
+									<h2 class="larger"><?= esc($page->storyHeading()) ?></h2>
+								<?php endif ?>
+								<?php if ($page->storyIntro()->isNotEmpty()): ?>
+									<div class="font__size__default op__8 leading__relaxed grid gap__1">
+										<?= $page->storyIntro() ?>
+									</div>
+								<?php endif ?>
+							</div>
+						<?php endif ?>
+
+						<?php foreach ($storySteps as $stepIdx => $step): ?>
+							<?php 
+							$stepImg = $step->image()->toFile();
+							$anchorAttr = $step->anchor()->isNotEmpty() ? ' id="' . esc($step->anchor()->value()) . '"' : '';
+							?>
+							<article class="solution-step grid gap__1 border__top inner-t__2"<?= $anchorAttr ?> data-scroll>
+								<div class="flex gap__1 align__baseline">
+									<h3 class=""><?= esc($step->title()) ?></h3>
+								</div>
+								<?php if ($step->text()->isNotEmpty()): ?>
+									<div class="grid gap__1 op__8 font__size__default leading__relaxed">
+										<?= $step->text() ?>
+									</div>
+								<?php endif ?>
+								<?php if ($stepImg): ?>
+									<figure class="solution-step__figure grid gap__05 inner-t__05">
+										<div class="aspect__16/9 img__radius relative no__overflow" data-reveal-image>
+											<?= snippet('atoms/Image', [
+												'img'      => $stepImg,
+												'css'      => 'aspect__16/9 img__radius',
+												'parallax' => 1
+											]) ?>
+										</div>
+										<?php if ($step->caption()->isNotEmpty()): ?>
+											<figcaption class="font__size__small op__5"><?= esc($step->caption()) ?></figcaption>
+										<?php endif ?>
+									</figure>
+								<?php endif ?>
+							</article>
+						<?php endforeach ?>
+
+						<?php if ($teamRoles->isNotEmpty()): ?>
+							<div class="solution-team grid gap__1 border__top inner-t__2" data-scroll>
+								<h3 class="larger"><?= esc($page->teamHeading()->or('Kdo se stará o váš projekt')) ?></h3>
+								<dl class="grid gap__1">
+									<?php foreach ($teamRoles as $tRole): ?>
+										<div class="border__top inner-t__1 grid gap__05">
+											<dt class="font__weight__600 font__size__default"><?= esc($tRole->role()) ?></dt>
+											<dd class="op__8 font__size__default leading__relaxed"><?= esc($tRole->text()) ?></dd>
+										</div>
+									<?php endforeach ?>
+								</dl>
+							</div>
+						<?php endif ?>
 					</div>
-
-					<!-- Fáze 01: Úvodní setkání a definice zadání -->
-					<article class="solution-step grid gap__1" data-scroll>
-						<div class="flex gap__1 align__baseline">
-							<h3 class="">Úvodní setkání &amp; space audit</h3>
-						</div>
-						<div class="grid gap__1 op__8 font__size__default leading__relaxed">
-							<p>
-								Každý projekt začíná nasloucháním. Během úvodního workshopu podrobně zjišťujeme, jak vaše firma doopravdy funguje, jaké máte firemní rituály, kolik času lidé tráví v týmech a kolik na soustředěnou práci. Zkoumáme nejen technické parametry budovy, ale i dynamiku plánovaného růstu firmy v horizontu tří až pěti let.
-							</p>
-							<p>
-								Provedeme důkladný stavebně-technický průzkum prostor a definujeme jasné mantinely: časový harmonogram a rozpočtový strop, který je pro nás od první chvíle závazný. Máte jediného partnera, který ručí za celý výsledek.
-							</p>
-						</div>
-						<?php if (!empty($storyImages[0])): ?>
-							<figure class="solution-step__figure grid gap__05 inner-t__05">
-								<div class="aspect__16/9 img__radius relative no__overflow" data-reveal-image>
-									<?= snippet('atoms/Image', [
-										'img'      => $storyImages[0],
-										'css'      => 'aspect__16/9 img__radius',
-										'parallax' => 1
-									]) ?>
-								</div>
-								<figcaption class="font__size__small op__5">Prostorový audit a materiálové vzorkování v úvodní fázi projektu</figcaption>
-							</figure>
-						<?php endif ?>
-					</article>
-
-					<!-- Fáze 02: Architektonický koncept & Space planning -->
-					<article class="solution-step grid gap__1" data-scroll>
-						<div class="flex gap__1 align__baseline">
-							<h3 class="">Architektonický koncept a 3D vizualizace</h3>
-						</div>
-						<div class="grid gap__1 op__8 font__size__default leading__relaxed">
-							<p>
-								Naši architekti přetaví zadání do funkčního dispozičního řešení (space planning). Připravujeme test-fity a varianty uspořádání, které reagují na světelné podmínky, ergonomii i akustickou pohodu. Zónujeme prostor tak, aby tok lidí byl přirozený a nerušil týmy při hluboké práci.
-							</p>
-							<p>
-								Společně ladíme materiály, textury a barevnost ve vzorkovně U1. Vytváříme detailní 3D vizualizace, díky kterým přesně vidíte budoucí atmosféru – od skleněných příček přes akustické podhledy až po osvětlení s proměnlivou chromatičností.
-							</p>
-						</div>
-						<?php if (!empty($storyImages[1])): ?>
-							<figure class="solution-step__figure grid gap__05 inner-t__05">
-								<div class="aspect__16/9 img__radius relative no__overflow" data-reveal-image>
-									<?= snippet('atoms/Image', [
-										'img'      => $storyImages[1],
-										'css'      => 'aspect__16/9 img__radius',
-										'parallax' => 1
-									]) ?>
-								</div>
-								<figcaption class="font__size__small op__5">Dispoziční řešení a návaznost zón pro soustředění i kolaboraci</figcaption>
-							</figure>
-						<?php endif ?>
-					</article>
-
-					<!-- Fáze 03: Vlastní výroba nábytku v dílnách U1 -->
-					<article class="solution-step grid gap__1" data-scroll>
-						<div class="flex gap__1 align__baseline">
-							<h3 class="">Zakázková výroba v dílnách U1</h3>
-						</div>
-						<div class="grid gap__1 op__8 font__size__default leading__relaxed">
-							<p>
-								Srdcem naší soběstačnosti je vlastní výrobní závod. Zatímco na stavbě probíhají přípravné práce, naši truhláři a technologové vyrábí atypický nábytek, recepční pulty, vestavné kuchyňky i modulární sezení přesně na milimetr dle autorského návrhu.
-							</p>
-							<p>
-								Vlastní výroba nám dává stoprocentní kontrolu nad kvalitou materiálů, detaily spojů a především nad termíny dodání. Nejsme závislí na zprostředkovatelích a garantujeme prémiové řemeslné zpracování s dlouhou životností.
-							</p>
-						</div>
-						<?php if (!empty($storyImages[2])): ?>
-							<figure class="solution-step__figure grid gap__05 inner-t__05">
-								<div class="aspect__16/9 img__radius relative no__overflow" data-reveal-image>
-									<?= snippet('atoms/Image', [
-										'img'      => $storyImages[2],
-										'css'      => 'aspect__16/9 img__radius',
-										'parallax' => 1
-									]) ?>
-								</div>
-								<figcaption class="font__size__small op__5">Atypická truhlářská výroba a autorské prvky z výrobního závodu U1</figcaption>
-							</figure>
-						<?php endif ?>
-					</article>
-
-					<!-- Fáze 04: Stavební fit-out a předání na klíč -->
-					<article class="solution-step grid gap__1" data-scroll>
-						<div class="flex gap__1 align__baseline">
-							<h3 class="">Stavební fit-out &amp; předání na klíč</h3>
-						</div>
-						<div class="grid gap__1 op__8 font__size__default leading__relaxed">
-							<p>
-								Koordinace stavby je disciplína, kde rozhoduje přesnost na dny. Náš projektový manažer řídí všechny profese: stavební úpravy, SDK příčky, skleněné stěny, vzduchotechniku, silnoproudé i slaboproudé rozvody a pokládku podlah. Všechny profese na sebe navazují v přesném taktu bez prostojů.
-							</p>
-							<p>
-								Finální fází je montáž nábytku, zapojení technologií, důkladné akustické doladění a hloubkový úklid. Předáváme vám prostor připravený k okamžitému užívání. Naší garancí a poprodejním servisem spolupráce teprve začíná.
-							</p>
-						</div>
-						<?php if (!empty($storyImages[3])): ?>
-							<figure class="solution-step__figure grid gap__05 inner-t__05">
-								<div class="aspect__16/9 img__radius relative no__overflow" data-reveal-image>
-									<?= snippet('atoms/Image', [
-										'img'      => $storyImages[3],
-										'css'      => 'aspect__16/9 img__radius',
-										'parallax' => 1
-									]) ?>
-								</div>
-								<figcaption class="font__size__small op__5">Finální předání zrealizovaného interiéru připraveného k okamžitému provozu</figcaption>
-							</figure>
-						<?php endif ?>
-					</article>
-				</div>
+				<?php endif ?>
 		</div>
 
 		

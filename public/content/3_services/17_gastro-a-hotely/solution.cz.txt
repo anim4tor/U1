@@ -1,0 +1,70 @@
+Title: Restaurace, bistra a kavárny
+
+----
+
+Category: Obory a prostory
+
+----
+
+Excerpt: <p>Restaurace, bistra a kavárny. Prostory pro hosty i pro tým, který se o ně stará.</p>
+
+----
+
+Intro: <p>Host vnímá atmosféru, obsluha potřebuje prostor, ve kterém může dobře pracovat. U restaurace, bistra nebo kavárny proto řešíme podobu interiéru společně s uspořádáním stolů, pohybem lidí a návazností na provozní zázemí.</p>
+
+----
+
+Details: 
+
+----
+
+Storyheading: Jak v této oblasti postupujeme
+
+----
+
+Storysteps:
+
+- 
+  title: "Nejdřív provoz, potom vzhled"
+  anchor: ""
+  text: "<p>Co se bude vydávat, kolik hostů přijde ve špičce a kudy půjde obsluha. Rychlý oběd chce jiné uspořádání než večerní restaurace.</p>"
+- 
+  title: "Navazujeme na gastro technologii"
+  anchor: ""
+  text: "<p>Podklady od gastro projektanta řídí bar, výdej, rozvody i obklady. V Táckárně na brněnské Tuřance jsme na ně navázali obklady, místy na tácy, úložnými prostory a regály.</p>"
+- 
+  title: "Detaily navrhujeme na provoz"
+  anchor: ""
+  text: "<p>Čalounění, hrany pultů a podlaha dostávají zabrat každý den. Atypické prvky zajišťujeme s ověřenými truhláři a dalšími dodavateli.</p>"
+- 
+  title: "Umíme navázat na cizí koncept"
+  anchor: ""
+  text: "<p>Pro restauraci Evropa v Praze jsme podle konceptu Atelieru Dimense dopracovali technické řešení, zajistili truhlářské prvky a koordinovali profese. Táckárnu jsme realizovali podle návrhu Studia acht.</p>"
+
+----
+
+Workmodel: Interiér na klíč, fit-out i samostatná dodávka
+
+----
+
+Location: Celá Česká republika
+
+----
+
+Cover: - file://ZqducxnPf5grLsZq
+
+----
+
+Hero: [{"content":{"text":"Restaurace, bistra a kavárny","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-17_gastro-a-hotely","isHidden":false,"type":"heading"},{"content":{"image":["file://ZqducxnPf5grLsZq"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-17_gastro-a-hotely","isHidden":false,"type":"cover"},{"content":{"text":"Restaurace, bistra a kavárny. Prostory pro hosty i pro tým, který se o ně stará.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-17_gastro-a-hotely","isHidden":false,"type":"text"}]
+
+----
+
+Meta-title: Restaurace, bistra a kavárny
+
+----
+
+Meta-description: Restaurace, bistra a kavárny. Prostory pro hosty i pro tým, který se o ně stará.
+
+----
+
+Uuid: wGXw0qZrg4BYpx6y

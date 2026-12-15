@@ -1,0 +1,70 @@
+Title: Hotely a ubytování
+
+----
+
+Category: Obory a prostory
+
+----
+
+Excerpt: <p>Hotelové interiéry, lobby, recepce a společné prostory. Zázemí pro hosty i každodenní provoz.</p>
+
+----
+
+Intro: <p>Hotelový interiér tvoří řada odlišných míst. Recepce musí být přehledná, lobby nabídnout prostor k čekání i setkání a pokoj pohodlí při odpočinku. Společně určíme, které části potřebujete řešit a jak mají zapadnout do charakteru vašeho ubytování.</p>
+
+----
+
+Details: 
+
+----
+
+Storyheading: Jak v této oblasti postupujeme
+
+----
+
+Storysteps:
+
+- 
+  title: "Domluvíme se, co se bude měnit a kdy"
+  anchor: ""
+  text: "<p>Bar, lobby, recepce nebo jiná část. Hotel obvykle běží dál, takže harmonogram prací, zásobování a hlučné činnosti skládáme podle jeho provozu.</p>"
+- 
+  title: "Držíme se návrhu"
+  anchor: ""
+  text: "<p>Když máte architekta, převezmeme je a dopracujeme to, co chybí pro stavbu.</p>"
+- 
+  title: "Hlídáme profese a detail"
+  anchor: ""
+  text: "<p>V brněnském hotelu Marriott jsme postavili nový bar podle návrhu externího studia: stavební práce, koordinaci dodavatelů i provedení detailů, v termínu sladěném s chodem hotelu.</p>"
+- 
+  title: "Vybavení volíme podle zátěže"
+  anchor: ""
+  text: "<p>Sezení, stoly a povrchy ve společných prostorech musí vydržet stálý pohyb hostů a běžný úklid.</p>"
+
+----
+
+Workmodel: Interiér na klíč, fit-out i samostatná dodávka
+
+----
+
+Location: Celá Česká republika
+
+----
+
+Cover: - file://o4LQL3kLQUr3nig7
+
+----
+
+Hero: [{"content":{"text":"Hotely a ubytování","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-18_hotely-a-ubytovani","isHidden":false,"type":"heading"},{"content":{"image":["file://o4LQL3kLQUr3nig7"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-18_hotely-a-ubytovani","isHidden":false,"type":"cover"},{"content":{"text":"Hotelové interiéry, lobby, recepce a společné prostory. Zázemí pro hosty i každodenní provoz.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-18_hotely-a-ubytovani","isHidden":false,"type":"text"}]
+
+----
+
+Meta-title: Hotely a ubytování
+
+----
+
+Meta-description: Hotelové interiéry, lobby, recepce a společné prostory. Zázemí pro hosty i každodenní provoz.
+
+----
+
+Uuid: ftmWoCHPCzuMvSsk

@@ -1,0 +1,70 @@
+Title: Showroomy a obchodní prostory
+
+----
+
+Category: Obory a prostory
+
+----
+
+Excerpt: <p>Showroomy, vzorkovny a obchodní prostory. Místo pro vaše výrobky i setkávání se zákazníky.</p>
+
+----
+
+Intro: <p>Ve showroomu má návštěvník rychle pochopit, co nabízíte, a mít prostor si výrobek prohlédnout nebo vyzkoušet. Interiér proto stavíme kolem vašeho sortimentu, způsobu prezentace a toho, jak se zákazníkem pracuje váš tým.</p>
+
+----
+
+Details: 
+
+----
+
+Storyheading: Jak v této oblasti postupujeme
+
+----
+
+Storysteps:
+
+- 
+  title: "Začínáme u vašeho výrobku"
+  anchor: ""
+  text: "<p>Co má zákazník uvidět jako první, na co si potřebuje sáhnout a kde s ním budete jednat.</p>"
+- 
+  title: "Podle sortimentu navrhneme vystavení"
+  anchor: ""
+  text: "<p>Věšáky, police, figuríny nebo funkční ukázky potřebují vlastní rozměry, nosnost a světlo. Pro DEVU, výrobce ochranných oděvů ve Frýdku-Místku, vzniklo zázemí podle návrhu UYO architekti, kde oblečení pro hasiče uvidíte hned vedle míst pro jednání.</p>"
+- 
+  title: "Prostor patří ke značce"
+  anchor: ""
+  text: "<p>Recepce a čekací místo řeknou, kam zákazník přišel.</p>"
+- 
+  title: "Někdy je výrobkem sám interiér"
+  anchor: ""
+  text: "<p>LIKO-S jsme v Budapešti navrhli a postavili kanceláře, které zároveň předvádějí jejich příčky a stěny.</p>"
+
+----
+
+Workmodel: Interiér na klíč, fit-out i samostatná dodávka
+
+----
+
+Location: Celá Česká republika
+
+----
+
+Cover: - file://UAmuURfNnlr7rb5c
+
+----
+
+Hero: [{"content":{"text":"Showroomy a obchodní prostory","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-19_showroomy-a-obchodni-prostory","isHidden":false,"type":"heading"},{"content":{"image":["file://UAmuURfNnlr7rb5c"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-19_showroomy-a-obchodni-prostory","isHidden":false,"type":"cover"},{"content":{"text":"Showroomy, vzorkovny a obchodní prostory. Místo pro vaše výrobky i setkávání se zákazníky.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-19_showroomy-a-obchodni-prostory","isHidden":false,"type":"text"}]
+
+----
+
+Meta-title: Showroomy a obchodní prostory
+
+----
+
+Meta-description: Showroomy, vzorkovny a obchodní prostory. Místo pro vaše výrobky i setkávání se zákazníky.
+
+----
+
+Uuid: QgbPYe3QIKc0sqEX

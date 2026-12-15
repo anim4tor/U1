@@ -65,6 +65,7 @@ tabs:
               - Celý projekt
               - Stavba a technika
               - Nábytek a vybavení
+              - Obory a prostory
 
           workModel:
             label: Model spolupráce
@@ -108,7 +109,84 @@ tabs:
                 type: textarea
                 width: 1/2
 
-  # 3. REALIZACE & GALERIE
+  # 3. PŘÍBĚH ZAKÁZKY & ROLE TÝMU
+  # ----------------------------------------
+  story:
+    label: Příběh & Postup
+    icon: list-numbers
+    columns:
+      - width: 1/1
+        fields:
+          storyInfo:
+            type: info
+            theme: info
+            text: |
+              **Příběh realizace / Krok za krokem**
+              Konkrétní postup zakázky nebo oborové sekce zobrazené v detailu služby (včetně volitelných fotografií a kotev pro odkazy).
+          storyHeading:
+            label: Nadpis příběhu (volitelný)
+            type: text
+            placeholder: "např. Fit-out krok za krokem: Táckárna Con Gusto"
+          storyIntro:
+            label: Úvodní odstavec příběhu
+            type: writer
+          storySteps:
+            label: Jednotlivé kroky / sekce
+            type: structure
+            columns:
+              title:
+                width: 1/2
+              anchor:
+                width: 1/4
+              image:
+                width: 1/4
+            fields:
+              title:
+                label: Nadpis kroku / sekce
+                type: text
+                width: 2/3
+              anchor:
+                label: Kotva ID (volitelné, např. navrh-a-stavba)
+                type: text
+                width: 1/3
+              text:
+                label: Text kroku
+                type: writer
+              image:
+                label: Fotografie kroku (volitelné)
+                type: files
+                max: 1
+                multiple: false
+                image:
+                  cover: true
+                  ratio: 16/9
+                width: 1/2
+              caption:
+                label: Popisek fotografie (volitelné)
+                type: text
+                width: 1/2
+
+          teamHeadline:
+            type: headline
+            label: Kdo se stará o váš projekt (volitelné)
+          teamHeading:
+            label: Nadpis sekce rolí týmu
+            type: text
+            placeholder: "Kdo se stará o váš projekt"
+          teamRoles:
+            label: Role v týmu projektu
+            type: structure
+            fields:
+              role:
+                label: Název role
+                type: text
+                width: 1/3
+              text:
+                label: Popis odpovědnosti
+                type: textarea
+                width: 2/3
+
+  # 4. REALIZACE & GALERIE
   # ----------------------------------------
   projects:
     label: Realizace & Galerie

@@ -29,29 +29,36 @@ $categoryStructure = [
         'air-conditioning'
     ],
     'Nábytek a vybavení' => [
-        'interior-tailoring',
         'furniture',
+        'interior-tailoring',
         'equipment'
+    ],
+    'Obory a prostory' => [
+        'kancelare-a-korporace',
+        'zdravotnicka-zarizeni',
+        'gastro-a-hotely',
+        'hotely-a-ubytovani',
+        'showroomy-a-obchodni-prostory'
     ]
 ];
 
 // Fallback názvy a popisy služeb
 $defaultData = [
     'offices' => [
-        'title' => 'Kanceláře na klíč',
-        'desc'  => 'Navrhneme, postavíme a vybavíme vaše kanceláře. Za celý projekt odpovídáme my.'
+        'title' => 'Interiér na klíč',
+        'desc'  => 'Jeden partner od prvního návrhu po předání. Za návrh, stavbu i nábytek odpovídáme my.'
     ],
     'interior-design' => [
-        'title' => 'Návrh interiérů',
-        'desc'  => 'Navrhneme, jak bude vaše kancelář uspořádaná a jak bude vypadat.'
+        'title' => 'Návrh interiéru',
+        'desc'  => 'Navrhneme, jak bude váš interiér uspořádaný a jak bude vypadat.'
     ],
     'project-management' => [
         'title' => 'Projektové řízení',
         'desc'  => 'Koordinujeme práci profesí, které váš interiér staví a vybavují.'
     ],
     'fit-out' => [
-        'title' => 'Fit-out a stavební úpravy',
-        'desc'  => 'Postavíme nové kanceláře nebo přestavíme stávající. Pracujeme podle vlastního i externího návrhu.'
+        'title' => 'Fit-out a refit',
+        'desc'  => 'Stavba, úpravy a technické práce podle našeho návrhu i podle návrhu vašeho architekta.'
     ],
     'realizace-pro-architekty' => [
         'title' => 'Realizace pro architekty',
@@ -82,12 +89,12 @@ $defaultData = [
         'desc'  => 'Vzduchotechniku a chlazení zajišťujeme v rámci realizace interiéru podle projektu.'
     ],
     'interior-tailoring' => [
-        'title' => 'Nábytek Only1, Only2 a atypy na míru',
-        'desc'  => 'Nábytek na míru pro konkrétní prostor, od pracovních míst po recepci.'
+        'title' => 'Nábytek na míru a atypy',
+        'desc'  => 'Atypický nábytek na míru pro konkrétní prostor, od pracovních míst po recepci.'
     ],
     'furniture' => [
-        'title' => 'Kancelářský nábytek',
-        'desc'  => 'Dodáváme kancelářský nábytek, atypy na míru s ověřenými truhláři a vlastní nábytkové řady Only1 a Only2.'
+        'title' => 'Nábytek a vybavení',
+        'desc'  => 'Typový nábytek, vybavení na míru a montáž podle domluvy.'
     ],
     'equipment' => [
         'title' => 'Vybavení interiérů',

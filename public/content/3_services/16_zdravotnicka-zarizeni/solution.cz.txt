@@ -1,0 +1,70 @@
+Title: Ordinace a kliniky
+
+----
+
+Category: Obory a prostory
+
+----
+
+Excerpt: <p>Ordinace, kliniky a jejich zázemí. Interiér pro každodenní práci týmu i pohodlí pacientů.</p>
+
+----
+
+Intro: <p>Ve zdravotnickém interiéru se potkávají dvě potřeby: soustředěná práce personálu a srozumitelné prostředí pro pacienty. Recepce, čekárna i samotná ordinace na sebe mají přirozeně navazovat. Pomůžeme vám sladit jejich podobu s každodenním provozem zařízení.</p>
+
+----
+
+Details: 
+
+----
+
+Storyheading: Jak v této oblasti postupujeme
+
+----
+
+Storysteps:
+
+- 
+  title: "Začínáme cestou pacienta"
+  anchor: ""
+  text: "<p>Kde se ohlásí, kde čeká, kdy potřebuje soukromí. A stejně tak, kudy se během dne pohybuje personál a co musí mít po ruce.</p>"
+- 
+  title: "Odborné vybavení řešíme dřív než nábytek"
+  anchor: ""
+  text: "<p>Křesla, přístroje a jejich přívody určují, kudy povedou rozvody. Podklady si vyžádáme od vašich projektantů a dodavatelů techniky, aby se nic nebouralo podruhé.</p>"
+- 
+  title: "Materiály vybíráme podle úklidu"
+  anchor: ""
+  text: "<p>Povrchy a podlahy musí snést časté čištění. Hygienické požadavky vašeho provozu potvrzujete vy nebo váš projektant a my podle nich vybíráme.</p>"
+- 
+  title: "Rozsah si řekneme na začátku"
+  anchor: ""
+  text: "<p>U ortodontické kliniky Ortho Dent v brněnské Vlněně jsme podle návrhu HUA HUA Architects dodali nábytek, elektromontáže a podlahy.</p>"
+
+----
+
+Workmodel: Interiér na klíč, fit-out i samostatná dodávka
+
+----
+
+Location: Celá Česká republika
+
+----
+
+Cover: - file://iztXrTQMlvlN4jME
+
+----
+
+Hero: [{"content":{"text":"Ordinace a kliniky","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-16_zdravotnicka-zarizeni","isHidden":false,"type":"heading"},{"content":{"image":["file://iztXrTQMlvlN4jME"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-16_zdravotnicka-zarizeni","isHidden":false,"type":"cover"},{"content":{"text":"Ordinace, kliniky a jejich zázemí. Interiér pro každodenní práci týmu i pohodlí pacientů.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-16_zdravotnicka-zarizeni","isHidden":false,"type":"text"}]
+
+----
+
+Meta-title: Ordinace a kliniky
+
+----
+
+Meta-description: Ordinace, kliniky a jejich zázemí. Interiér pro každodenní práci týmu i pohodlí pacientů.
+
+----
+
+Uuid: oJwIqMZznZAdlozG
