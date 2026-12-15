@@ -3,7 +3,6 @@ Title: Clubco
 ----
 
 Hero: [{"content":{"text":"Clubco","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-clubco","isHidden":false,"type":"heading"},{"content":{"image":["file://YDVMwuBEMMs6VqgB"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-clubco","isHidden":false,"type":"cover"},{"content":{"text":"(2024)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-clubco","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://YDVMwuBEMMs6VqgB
@@ -11,43 +10,33 @@ Cover: - file://YDVMwuBEMMs6VqgB
 ----
 
 Intro: <p>Významný developer, společnost CTP Invest, spol. s r.o. vybudovala v Ostravě – v budově IQ – další coworkingový prostor Clubco.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Významný developer, společnost CTP Invest, spol. s r.o. vybudovala v Ostravě – v budově IQ – další coworkingový prostor Clubco. U1 do moderního interiéru nabitého technologiemi dodávala interiér a spolupracovala na jeho technickém řešení. Celková plocha interiéru 1512 m2 je tvořena cowork zónami, kancelářemi, jednacími místnostmi, eventovým prostorem a barem – vše s originálním designem od Vos design / studia Acht a technickým řešením od U1.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Centrum celého prostoru tvoří nábytkově vytvořené jednací místnosti s recepcí a rafinovaně umístěnými osobními úložnými boxy. Na tuto zónu navazuje eventový prostor, který plynule přechází do cowork a café zóny s barem. V klidovější části interiéru jsou umístěny otevřené jednací prostory, telefonní budky, samoobslužné kuchyňky a samostatné kanceláře.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Vizuálně je interiér koncipován jako industriální ale velmi přívětivý a pozitivní prostor s přiznanými technologiemi budovy v kombinaci s výraznými akcenty v podobě barevných povrchů, doplněný o výraznou parketovou masivní podlahu eventové zóny a jejího přednáškového pódia. Mobiliář i vestavný nábytek je velmi puristický s vysokým důrazem na čistotu provedení v celku i detailech. Interiérová zeleň kontrastující s oranžovou barevností je v prostoru umístěna volně i jako součást například osobních boxů.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Významný developer, společnost CTP Invest, spol. s r.o. vybudovala v Ostravě – v budově IQ – další coworkingový prostor Clubco. U1 do moderního interiéru nabitého technologiemi dodávala interiér a spolupracovala na jeho technickém řešení. Celková plocha interiéru 1512 m2 je tvořena cowork zónami, kancelářemi, jednacími místnostmi, eventovým prostorem a barem – vše s originálním designem od Vos design / studia Acht a technickým řešením od U1.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Centrum celého prostoru tvoří nábytkově vytvořené jednací místnosti s recepcí a rafinovaně umístěnými osobními úložnými boxy. Na tuto zónu navazuje eventový prostor, který plynule přechází do cowork a café zóny s barem. V klidovější části interiéru jsou umístěny otevřené jednací prostory, telefonní budky, samoobslužné kuchyňky a samostatné kanceláře.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Vizuálně je interiér koncipován jako industriální ale velmi přívětivý a pozitivní prostor s přiznanými technologiemi budovy v kombinaci s výraznými akcenty v podobě barevných povrchů, doplněný o výraznou parketovou masivní podlahu eventové zóny a jejího přednáškového pódia. Mobiliář i vestavný nábytek je velmi puristický s vysokým důrazem na čistotu provedení v celku i detailech. Interiérová zeleň kontrastující s oranžovou barevností je v prostoru umístěna volně i jako součást například osobních boxů.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
 ----
 
 Client: CTP Invest, spol. s.r.o.
-
 ----
 
 Date: 2024-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: Kanceláře
-
+Space: Openspace, Fokus zóny, Meeting roomy, Kanceláře, Kuchyně
 ----
 
 Industry: 
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Nábytek a vybavení, Nábytek na míru
 ----
 
 Gallery:
@@ -61,7 +50,6 @@ Meta-title: Clubco, realizace
 ----
 
 Meta-description: Významný developer, společnost CTP Invest, spol. s r.o. vybudovala v Ostravě – v budově IQ – další coworkingový prostor Clubco.
-
 ----
 
 Uuid: h59CYDHL9X5hHcAN

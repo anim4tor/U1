@@ -42,16 +42,13 @@ Place: Brno
 
 ----
 
-Industry: 
-
+Industry: Služby
 ----
 
-Solutions: 
-
+Solutions: Interiér na klíč, Nábytek a vybavení, Podlahy a krytiny, Povrchy a materiály
 ----
 
 Space: Kanceláře, Recepce, Meeting roomy
-
 ----
 
 Production: 

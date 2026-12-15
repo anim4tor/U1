@@ -3,7 +3,6 @@ Title: Hotel Marriott Bar
 ----
 
 Hero: [{"content":{"text":"Hotel Marriott Bar","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-hotel-marriott-bar","isHidden":false,"type":"heading"},{"content":{"image":["file://5LPK8ZNeXF7FYj7T"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-hotel-marriott-bar","isHidden":false,"type":"cover"},{"content":{"text":"(2024)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-hotel-marriott-bar","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://5LPK8ZNeXF7FYj7T
@@ -11,43 +10,33 @@ Cover: - file://5LPK8ZNeXF7FYj7T
 ----
 
 Intro: <p>Interiér navržený externím studiem jsme proměnili v realitu. Postarali jsme se o kompletní stavební realizaci nového hotelového baru v brněnském Marriottu – včetně koordinace dodavatelů, precizního provedení detailů a dodržení náročného harmonogramu provozu hotelu.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Interiér navržený externím studiem jsme proměnili v realitu. Postarali jsme se o kompletní stavební realizaci nového hotelového baru v brněnském Marriottu – včetně koordinace dodavatelů, precizního provedení detailů a dodržení náročného harmonogramu provozu hotelu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Vznikl prostor, ve kterém se stačí usadit a odpočinout si po náročném dni v centru města.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Vznikl prostor, ve kterém se stačí usadit a odpočinout si po náročném dni v centru města.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"}]
 ----
 
 Client: Marriott Hotels & Resorts
-
 ----
 
 Date: 2024-01-01
-
 ----
 
 Place: Brno
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: Gastro hotely
-
+Space: Bar
 ----
 
 Industry: Pohostinství
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Projektové řízení, Povrchy a materiály, Elektroinstalace a osvětlení, Vzduchotechnika a chlazení
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: Hotel Marriott Bar, realizace
 
 Meta-description: Interiér navržený externím studiem jsme proměnili v realitu. Postarali jsme se o kompletní stavební realizaci nového hotelového baru v brněnském Marriottu – včetně koordinace dodavatelů, precizního provedení detailů a dodržení náročného harmonogramu provozu hotelu.
 
+----
+
+Production: Práce na úpravách/vybavení, Elektromontážní práce, AC/DC, strukturovaná kabeláž, regulace, CCTV, AV, Vzduchotechnika, klimatizace, vytápění, Povrchy a materiály
 ----
 
 Uuid: e91OO9XY6F2yEQZI

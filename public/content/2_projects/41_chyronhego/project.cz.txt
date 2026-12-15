@@ -3,7 +3,6 @@ Title: CHYRONHEGO
 ----
 
 Hero: [{"content":{"text":"CHYRONHEGO","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-chyronhego","isHidden":false,"type":"heading"},{"content":{"image":["file://RtDo37cU95lW5xE8"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-chyronhego","isHidden":false,"type":"cover"},{"content":{"text":"(2021)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-chyronhego","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://RtDo37cU95lW5xE8
@@ -11,43 +10,33 @@ Cover: - file://RtDo37cU95lW5xE8
 ----
 
 Intro: <p>Chyron Corporation, d říve ChyronHego Corporation je společnost, která se specializuje na tvorbu přenosov é grafiky, přehrávání a vizualizaci dat v reáln é m čase pro živou televizi, zprávy, počasí a sportovní produkci.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Chyron Corporation, dříve ChyronHego Corporation je společnost, která se specializuje na tvorbu přenosové grafiky, přehrávání a vizualizaci dat v reálném čase pro živou televizi, zprávy, počasí a sportovní produkci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Rozšíření kanceláří pro společnost ChyronHego koncepčně, funkčně i vizuálně navazuje na naši realizaci interiéru z roku 2015. Rozšíření je výsledkem návrhu, který respektuje a rozvíjí původní koncepci interiéru a zároveň přináší nové funkční i vizuální prvky do pracovního prostředí společnosti.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Chyron Corporation, dříve ChyronHego Corporation je společnost, která se specializuje na tvorbu přenosové grafiky, přehrávání a vizualizaci dat v reálném čase pro živou televizi, zprávy, počasí a sportovní produkci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Rozšíření kanceláří pro společnost ChyronHego koncepčně, funkčně i vizuálně navazuje na naši realizaci interiéru z roku 2015. Rozšíření je výsledkem návrhu, který respektuje a rozvíjí původní koncepci interiéru a zároveň přináší nové funkční i vizuální prvky do pracovního prostředí společnosti.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: ChyronHego Czech s.r.o.
-
 ----
 
 Date: 2021-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: Kanceláře
-
+Space: Meeting roomy, Kanceláře
 ----
 
 Industry: Informační technologie
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Fit-out a refit, Nábytek a vybavení, Příčky a prosklené stěny, Podlahy a krytiny, Povrchy a materiály
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: CHYRONHEGO, realizace
 
 Meta-description: Chyron Corporation, d říve ChyronHego Corporation je společnost, která se specializuje na tvorbu přenosov é grafiky, přehrávání a vizualizaci dat v reáln é m čase pro živou televizi, zprávy, počasí a sportovní produkci.
 
+----
+
+Production: Příčky – skleněné nebo standardní, Podlahy – zvýšené podlahy a krytiny, Povrchy a materiály
 ----
 
 Uuid: FpqDnlrzICHfOKcd

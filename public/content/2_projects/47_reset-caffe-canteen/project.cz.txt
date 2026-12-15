@@ -3,7 +3,6 @@ Title: RE.SET CAFFÉ & CANTEEN
 ----
 
 Hero: [{"content":{"text":"RE.SET CAFFÉ & CANTEEN","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-reset-caffe-canteen","isHidden":false,"type":"heading"},{"content":{"image":["file://0LnUVCEY7FMEYAeR"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-reset-caffe-canteen","isHidden":false,"type":"cover"},{"content":{"text":"(2021)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-reset-caffe-canteen","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://0LnUVCEY7FMEYAeR
@@ -11,43 +10,33 @@ Cover: - file://0LnUVCEY7FMEYAeR
 ----
 
 Intro: <p>Kavá rna s kant ýnou v brně nsk é m are álu Nová Zbrojovka.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Kavárna s kantýnou v brněnském areálu Nová Zbrojovka.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Zvláštní roli v prostoru hrají všudypřítomná zrcadla. Nejenže opticky zvětšují prostor a přidávají mu na hloubce, ale také interaktivně zapojují návštěvníky do hry s prostorovou definicí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Kavárna s kantýnou v brněnském areálu Nová Zbrojovka.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Zvláštní roli v prostoru hrají všudypřítomná zrcadla. Nejenže opticky zvětšují prostor a přidávají mu na hloubce, ale také interaktivně zapojují návštěvníky do hry s prostorovou definicí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: re.SET caffé & canteen
-
 ----
 
 Date: 2021-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: 
-
+Space: Kuchyně
 ----
 
 Industry: Obchod
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Stropy a akustické podhledy, Podlahy a krytiny, Povrchy a materiály, Elektroinstalace a osvětlení, Vzduchotechnika a chlazení
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: RE.SET CAFFÉ & CANTEEN, realizace
 
 Meta-description: Kavá rna s kant ýnou v brně nsk é m are álu Nová Zbrojovka.
 
+----
+
+Production: Povrchy a materiály, Podlahy – zvýšené podlahy a krytiny, Stropy, Vzduchotechnika, klimatizace, vytápění, Elektromontážní práce, AC/DC, strukturovaná kabeláž, regulace, CCTV, AV
 ----
 
 Uuid: WwMhS4opInEhVLJ4

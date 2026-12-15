@@ -3,7 +3,6 @@ Title: Konica Minolta - terasa
 ----
 
 Hero: [{"content":{"text":"Konica Minolta - terasa","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-konica-minolta-terasa","isHidden":false,"type":"heading"},{"content":{"image":["file://pgWLZI9Fs3aKm6DJ"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-konica-minolta-terasa","isHidden":false,"type":"cover"},{"content":{"text":"(2019)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-konica-minolta-terasa","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://pgWLZI9Fs3aKm6DJ
@@ -11,43 +10,33 @@ Cover: - file://pgWLZI9Fs3aKm6DJ
 ----
 
 Intro: <p>Projekt navazuje na předchozí realizaci interiéru. Terasa je rozdělena na funkční zóny, které jsou propojeny výraznou hmotou v centrální části. Ihned při vstup na terasu se nachází jídelní část, která funkčně navazuje na jídelnu v interiéru.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Projekt navazuje na předchozí realizaci interiéru. Terasa je rozdělena na funkční zóny, které jsou propojeny výraznou hmotou v centrální části. Ihned při vstup na terasu se nachází jídelní část, která funkčně navazuje na jídelnu v interiéru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Na protilehlé straně se nachází „zasedací místnosti“. Intimitu zde budou zajišťovat vzrostlé traviny. K protažení jsou na terase umístěny cvičící konstrukce a samozřejmě nesmí chybět venkovní gril.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Na protilehlé straně se nachází „zasedací místnosti“. Intimitu zde budou zajišťovat vzrostlé traviny. K protažení jsou na terase umístěny cvičící konstrukce a samozřejmě nesmí chybět venkovní gril.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"}]
 ----
 
 Client: Konica Minolta
-
 ----
 
 Date: 2019-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
 Space: 
-
 ----
 
 Industry: 
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Nábytek a vybavení, Podlahy a krytiny, Povrchy a materiály
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: Konica Minolta - terasa, realizace
 
 Meta-description: Projekt navazuje na předchozí realizaci interiéru. Terasa je rozdělena na funkční zóny, které jsou propojeny výraznou hmotou v centrální části. Ihned při vstup na terasu se nachází jídelní část, která funkčně navazuje na jídelnu v interiéru.
 
+----
+
+Production: Práce na úpravách/vybavení, Podlahy – zvýšené podlahy a krytiny
 ----
 
 Uuid: Xi2sQ41rcvpZBuby

@@ -39,8 +39,12 @@ $similarProjects = $similarProjects ?? $page->siblings()->listed()->not($page)->
 						<div class="flex wrap gap__05">
 							<?php foreach ($solutions as $sol): ?>
 								<?php 
+								$solSlug = Str::slug($sol);
+								$solAliases = [
+									'nabytek-na-miru' => 'services/interior-tailoring',
+								];
 								$solPage = site()->index()->filterBy('intendedTemplate', 'solution')->filterBy('title', $sol)->first() 
-									?? site()->find('services/' . Str::slug($sol)) 
+									?? site()->find($solAliases[$solSlug] ?? ('services/' . $solSlug)) 
 									?? page($sol);
 								?>
 								<?php if ($solPage): ?>

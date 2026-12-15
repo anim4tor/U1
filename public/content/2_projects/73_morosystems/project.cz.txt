@@ -3,7 +3,6 @@ Title: Moro Systems
 ----
 
 Hero: [{"content":{"text":"Moro Systems","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-morosystems","isHidden":false,"type":"heading"},{"content":{"image":["file://brCIeaBGEv0Ju2kC"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-morosystems","isHidden":false,"type":"cover"},{"content":{"text":"(2016)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-morosystems","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://brCIeaBGEv0Ju2kC
@@ -11,43 +10,33 @@ Cover: - file://brCIeaBGEv0Ju2kC
 ----
 
 Intro: <p>Společnost, která vznikla v roce 2006, se zaměřuje na vývoj software na míru svým klientům. Spojuje nejschopnější a nejtalentovanější jednotlivce v oblasti IT do jednotlivých týmů se zacílením na rozvoj jeho potenciálu.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Společnost, která vznikla v roce 2006, se zaměřuje na vývoj software na míru svým klientům. Spojuje nejschopnější a nejtalentovanější jednotlivce v oblasti IT do jednotlivých týmů se zacílením na rozvoj jeho potenciálu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Zadáním bylo vytvořit netradiční kanceláře pro 50 IT vývojářů s různými požadavky a očekáváními od svého nového pracovního prostředí. Finální výsledek vychází z návrhu U1, který reflektuje budovu sídla společnosti s celoprosklennou fasádou, nádherným výhledem a volným vstupem do Tyršova sadu. Právě park plný zeleně dodává interiéru příjemnou a tolik potřebnou klidnou atmosférou.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"I v interiéru se objevují přírodní motivy ve formě atypického obkladu a dubových pracovních ploch stolů Only 1. Kanceláře disponují potřebným množstvím potkávacích zón k formálnímu jednání i uvolněným telekonferencím s kolegy z jiných kanceláří i klienty z různých zemí světa.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Zadáním bylo vytvořit netradiční kanceláře pro 50 IT vývojářů s různými požadavky a očekáváními od svého nového pracovního prostředí. Finální výsledek vychází z návrhu U1, který reflektuje budovu sídla společnosti s celoprosklennou fasádou, nádherným výhledem a volným vstupem do Tyršova sadu. Právě park plný zeleně dodává interiéru příjemnou a tolik potřebnou klidnou atmosférou.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"I v interiéru se objevují přírodní motivy ve formě atypického obkladu a dubových pracovních ploch stolů Only 1. Kanceláře disponují potřebným množstvím potkávacích zón k formálnímu jednání i uvolněným telekonferencím s kolegy z jiných kanceláří i klienty z různých zemí světa.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: Morosystems
-
 ----
 
 Date: 2016-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
 Space: 
-
 ----
 
 Industry: Informační technologie
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Nábytek na míru, Příčky a prosklené stěny
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: Moro Systems, realizace
 
 Meta-description: Společnost, která vznikla v roce 2006, se zaměřuje na vývoj software na míru svým klientům. Spojuje nejschopnější a nejtalentovanější jednotlivce v oblasti IT do jednotlivých týmů se zacílením na rozvoj jeho potenciálu.
 
+----
+
+Production: Only 1, Příčky – skleněné nebo standardní
 ----
 
 Uuid: 3Yqo7IBTxPzzSTMy

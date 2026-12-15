@@ -3,51 +3,40 @@ Title: SIEMENS
 ----
 
 Hero: [{"content":{"text":"SIEMENS","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-siemens","isHidden":false,"type":"heading"},{"content":{"image":["file://TQ177RgO4Ths69wR"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-siemens","isHidden":false,"type":"cover"},{"content":{"text":"(2020)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-siemens","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://TQ177RgO4Ths69wR
 
 ----
 
-Intro: <p>Siemens patří mezi největší technologick é firmy v Česk é republice a již více než 130 let je nedílnou součástí česk é ho průmyslu a zárukou inovativních technologií . Se sv ými více než 13 tisíci zaměstnanci se řadí mezi největší zaměstnavatele v Česku.</p>
-
+Intro: <p>Siemens patří mezi největší technologick é firmy v Česk é republice a již více než 130 let je nedílnou součástí česk é ho průmyslu a zárukou inovativních technologií. Se sv ými více než 13 tisíci zaměstnanci se řadí mezi největší zaměstnavatele v Česku.</p>
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Siemens patří mezi největší technologické firmy v České republice a již více než 130 let je nedílnou součástí českého průmyslu a zárukou inovativních technologií. Se svými více než 13 tisíci zaměstnanci se řadí mezi největší zaměstnavatele v Česku.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Při přesunu kanceláří společnosti Siemens do nově zrekonstruovaných prostor na ulici Škrobárenská v Brně byl kladen důraz na promyšlenou organizaci pracovního prostředí. Hlavním cílem bylo zajistit, aby jednotlivé týmy rozdělené do tří podlaží budovy měly snadný a rychlý přístup k všem společným místnostem pro efektivní spolupráci a komunikaci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Siemens patří mezi největší technologické firmy v České republice a již více než 130 let je nedílnou součástí českého průmyslu a zárukou inovativních technologií. Se svými více než 13 tisíci zaměstnanci se řadí mezi největší zaměstnavatele v Česku.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Při přesunu kanceláří společnosti Siemens do nově zrekonstruovaných prostor na ulici Škrobárenská v Brně byl kladen důraz na promyšlenou organizaci pracovního prostředí. Hlavním cílem bylo zajistit, aby jednotlivé týmy rozdělené do tří podlaží budovy měly snadný a rychlý přístup k všem společným místnostem pro efektivní spolupráci a komunikaci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: Siemens
-
 ----
 
 Date: 2020-01-01
-
 ----
 
-Place: Průmysl
-
+Place: 
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: Kanceláře
-
+Space: Meeting roomy, Kanceláře
 ----
 
 Industry: Průmysl
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Příčky a prosklené stěny, Podlahy a krytiny, Povrchy a materiály
 ----
 
 Gallery:
@@ -60,8 +49,11 @@ Meta-title: SIEMENS, realizace
 
 ----
 
-Meta-description: Siemens patří mezi největší technologick é firmy v Česk é republice a již více než 130 let je nedílnou součástí česk é ho průmyslu a zárukou inovativních technologií . Se sv ými více než 13 tisíci zaměstnanci se řadí mezi největší zaměstnavatele v Česku.
+Meta-description: Siemens patří mezi největší technologick é firmy v Česk é republice a již více než 130 let je nedílnou součástí česk é ho průmyslu a zárukou inovativních technologií. Se sv ými více než 13 tisíci zaměstnanci se řadí mezi největší zaměstnavatele v Česku.
 
+----
+
+Production: Příčky – skleněné nebo standardní, Povrchy a materiály, Podlahy – zvýšené podlahy a krytiny
 ----
 
 Uuid: pwsGL46MtFUSsl0h

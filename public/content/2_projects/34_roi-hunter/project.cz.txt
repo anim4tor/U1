@@ -3,7 +3,6 @@ Title: ROI HUNTER
 ----
 
 Hero: [{"content":{"text":"ROI HUNTER","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-roi-hunter","isHidden":false,"type":"heading"},{"content":{"image":["file://jg8TNZHPeq34GDUY"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-roi-hunter","isHidden":false,"type":"cover"},{"content":{"text":"(2022)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-roi-hunter","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://jg8TNZHPeq34GDUY
@@ -11,43 +10,33 @@ Cover: - file://jg8TNZHPeq34GDUY
 ----
 
 Intro: <p>Pro společ nost ROI Hunter specializující se na efektivní marketing na soci ální ch s ítích a optimalizaci z marketingových kampaní jsme vytvoř ili interi é r v brně nsk é m office parku Vln ě na. Cílem bylo navrhnout prostor, který je zároveň hravý, barevný a věrně reprezentuje energii a identitu společnosti.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Pro společnost ROI Hunter specializující se na efektivní marketing na sociálních sítích a optimalizaci z marketingových kampaní jsme vytvořili interiér v brněnském office parku Vlněna. Cílem bylo navrhnout prostor, který je zároveň hravý, barevný a věrně reprezentuje energii a identitu společnosti.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Fotografie: Jan Kuděj","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Jméno realizace: ROI HUNTER","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Město realizace: Brno","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Autor: Ing. arch. Monika Kubíková","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Investor: ROI Hunter a.s.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-7","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Pro společnost ROI Hunter specializující se na efektivní marketing na sociálních sítích a optimalizaci z marketingových kampaní jsme vytvořili interiér v brněnském office parku Vlněna. Cílem bylo navrhnout prostor, který je zároveň hravý, barevný a věrně reprezentuje energii a identitu společnosti.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Jméno realizace: ROI HUNTER","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Město realizace: Brno","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Autor: Ing. arch. Monika Kubíková","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-4","isHidden":false,"type":"heading"},{"content":{"text":"Investor: ROI Hunter a.s.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"}]
 ----
 
 Client: ROI Hunter a.s.
-
 ----
 
 Date: 2022-01-01
-
 ----
 
 Place: Brno
-
 ----
 
 Size: 
-
 ----
 
 Photo: Jan Kuděj
-
 ----
 
-Space: Kanceláře
-
+Space: Kanceláře, Kuchyně
 ----
 
 Industry: Informační technologie
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Fit-out a refit, Nábytek a vybavení, Příčky a prosklené stěny, Stropy a akustické podhledy, Podlahy a krytiny, Povrchy a materiály
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: ROI HUNTER, realizace
 
 Meta-description: Pro společ nost ROI Hunter specializující se na efektivní marketing na soci ální ch s ítích a optimalizaci z marketingových kampaní jsme vytvoř ili interi é r v brně nsk é m office parku Vln ě na. Cílem bylo navrhnout prostor, který je zároveň hravý, barevný a věrně reprezentuje energii a identitu společnosti.
 
+----
+
+Production: Stropy, Povrchy a materiály, Podlahy – zvýšené podlahy a krytiny, Příčky – skleněné nebo standardní
 ----
 
 Uuid: H96LDm3jcsfqeUun

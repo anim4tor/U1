@@ -3,7 +3,6 @@ Title: Atlas Copco
 ----
 
 Hero: [{"content":{"text":"Atlas Copco","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-atlas-copco","isHidden":false,"type":"heading"},{"content":{"image":["file://zGRn8CoolW1q1yjl"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-atlas-copco","isHidden":false,"type":"cover"},{"content":{"text":"(2023)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-atlas-copco","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://zGRn8CoolW1q1yjl
@@ -11,43 +10,33 @@ Cover: - file://zGRn8CoolW1q1yjl
 ----
 
 Intro: <p>Atlas Copco je švédská průmyslová společnost zaměřená na výrobu a distribuci průmyslových strojů a vybavení – kompresory, vzduchotechniku, obráběcí a stavební stroje, generátory, čerpadla, elektrická nářadí, montážní systémy apod.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Atlas Copco je švédská průmyslová společnost zaměřená na výrobu a distribuci průmyslových strojů a vybavení – kompresory, vzduchotechniku, obráběcí a stavební stroje, generátory, čerpadla, elektrická nářadí, montážní systémy apod.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"V prestižním Spielberk Office Center jsme revitalizovali interiér brněnské pobočky Atlas Copco, představitele značek jako Edwards a Leybold. Rozsáhlá rekonstrukce zahrnující tři patra reflektuje spojení, identitu i hodnoty firmy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Srdcem každého podlaží je multifunkční místnost s kuchyňkou, jídelnou, posezením a pódiem, poskytující prostor pro setkávání, odpočinek a firemní akce.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Nový interiér brněnské pobočky Atlas Copco je odrazem inovace, eleganci a funkčnost moderního pracovní prostředí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Fotografie: Jan Kuděj","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Jméno realizace: Atlas Copco","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-7","isHidden":false,"type":"text"},{"content":{"text":"Město realizace: Brno","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"},{"content":{"text":"Autor: Filip Drápal","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-9","isHidden":false,"type":"text"},{"content":{"text":"Investor: Atlas Copco Services s.r.o.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-10","isHidden":false,"type":"text"},{"content":{"text":"Rok realizace: 2023","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-11","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"V prestižním Spielberk Office Center jsme revitalizovali interiér brněnské pobočky Atlas Copco, představitele značek jako Edwards a Leybold. Rozsáhlá rekonstrukce zahrnující tři patra reflektuje spojení, identitu i hodnoty firmy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Srdcem každého podlaží je multifunkční místnost s kuchyňkou, jídelnou, posezením a pódiem, poskytující prostor pro setkávání, odpočinek a firemní akce.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Nový interiér brněnské pobočky Atlas Copco je odrazem inovace, eleganci a funkčnost moderního pracovní prostředí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Jméno realizace: Atlas Copco","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Město realizace: Brno","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Autor: Filip Drápal","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-6","isHidden":false,"type":"heading"},{"content":{"text":"Investor: Atlas Copco Services s.r.o.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-7","isHidden":false,"type":"text"},{"content":{"text":"Rok realizace: 2023","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"}]
 ----
 
 Client: Atlas Copco
-
 ----
 
 Date: 2023-01-01
-
 ----
 
 Place: Brno
-
 ----
 
 Size: 
-
 ----
 
 Photo: Jan Kuděj
-
 ----
 
-Space: Kanceláře
-
+Space: Openspace, Meeting roomy, Kanceláře, Kuchyně
 ----
 
 Industry: Průmysl
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Stropy a akustické podhledy, Podlahy a krytiny, Povrchy a materiály
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: Atlas Copco, realizace
 
 Meta-description: Atlas Copco je švédská průmyslová společnost zaměřená na výrobu a distribuci průmyslových strojů a vybavení – kompresory, vzduchotechniku, obráběcí a stavební stroje, generátory, čerpadla, elektrická nářadí, montážní systémy apod.
 
+----
+
+Production: Podlahy – zvýšené podlahy a krytiny, Povrchy a materiály, Stropy
 ----
 
 Uuid: Ow7agDaJ6efG213J

@@ -62,9 +62,9 @@ foreach ($blocks as $block):
         <?php 
 
     else:
-        // Fallback: If content appears before any heading, start a group automatically
+        // Fallback: If content appears before any heading, start a full 3-div group matching the closing tags
         if (!$inGroup):
-            echo '<div class="grid gap__1 inner-r__5">';
+            echo '<div class="grid__4 gap__2" data-scroll><div class="span__2"></div><div class="grid gap__2 span__2"><div class="grid gap__1 inner-r__5">';
             $inGroup = true;
         endif;
         ?>

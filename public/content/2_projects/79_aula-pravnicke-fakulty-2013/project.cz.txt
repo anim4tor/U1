@@ -3,7 +3,6 @@ Title: Aula Právnické fakulty
 ----
 
 Hero: [{"content":{"text":"Aula Právnické fakulty","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-aula-pravnicke-fakulty-2013","isHidden":false,"type":"heading"},{"content":{"image":["file://d2EbvIMgp64HWrKr"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-aula-pravnicke-fakulty-2013","isHidden":false,"type":"cover"},{"content":{"text":"(2013)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-aula-pravnicke-fakulty-2013","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://d2EbvIMgp64HWrKr
@@ -11,43 +10,33 @@ Cover: - file://d2EbvIMgp64HWrKr
 ----
 
 Intro: <p>Rekonstrukce v režimu chráněné památky. Ve spolupráci s univerzitou a architektonickou kanceláří TIPRO projekt se podařilo vytvořit interiér v původním vzhledu, ale za použití moderních technologií a materiálů.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Rekonstrukce v režimu chráněné památky. Ve spolupráci s univerzitou a architektonickou kanceláří TIPRO projekt se podařilo vytvořit interiér v původním vzhledu, ale za použití moderních technologií a materiálů.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Rekonstrukce auly Právnické fakulty Masarykovy univerzity představuje specifickou zakázku našeho portfolia. Naším úkolem byly stavební úpravy, pokládka nového koberce, repase krycích lišt koberců, větracích mříží a ostatních kovových prvků, konzervace původní malby a stratigrafické průzkumy. Zajistili jsme také repliky dřevěných obkladů, dveří, sklopného sezení, volného sezení, kůru pro varhany a obložení.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Rekonstrukce auly Právnické fakulty Masarykovy univerzity představuje specifickou zakázku našeho portfolia. Naším úkolem byly stavební úpravy, pokládka nového koberce, repase krycích lišt koberců, větracích mříží a ostatních kovových prvků, konzervace původní malby a stratigrafické průzkumy. Zajistili jsme také repliky dřevěných obkladů, dveří, sklopného sezení, volného sezení, kůru pro varhany a obložení.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"}]
 ----
 
 Client: Masarykova univerzita
-
 ----
 
 Date: 2013-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
 Space: 
-
 ----
 
 Industry: 
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Projektové řízení, Podlahy a krytiny, Povrchy a materiály
 ----
 
 Gallery:
@@ -66,6 +55,9 @@ Meta-title: Aula Právnické fakulty, realizace
 
 Meta-description: Rekonstrukce v režimu chráněné památky. Ve spolupráci s univerzitou a architektonickou kanceláří TIPRO projekt se podařilo vytvořit interiér v původním vzhledu, ale za použití moderních technologií a materiálů.
 
+----
+
+Production: Povrchy a materiály, Podlahy – zvýšené podlahy a krytiny
 ----
 
 Uuid: uStsNP8czR6SFYIE

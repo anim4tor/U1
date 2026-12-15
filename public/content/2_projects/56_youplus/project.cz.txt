@@ -3,7 +3,6 @@ Title: Youplus
 ----
 
 Hero: [{"content":{"text":"Youplus","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-youplus","isHidden":false,"type":"heading"},{"content":{"image":["file://E0JhWOAWt7DsUcFf"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-youplus","isHidden":false,"type":"cover"},{"content":{"text":"(2019)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-youplus","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://E0JhWOAWt7DsUcFf
@@ -11,43 +10,33 @@ Cover: - file://E0JhWOAWt7DsUcFf
 ----
 
 Intro: <p>Centrální spojovací a komunikační prvek interiéru tvoří lounge zóna – společenský prostor kumulující funkce uvítací zóny, kavárny, jídelny, neformálního meeting i relax prostoru.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Centrální spojovací a komunikační prvek interiéru tvoří lounge zóna – společenský prostor kumulující funkce uvítací zóny, kavárny, jídelny, neformálního meeting i relax prostoru. Kanceláře a variabilní jednací / školící místnost jsou na centrální zónu přímo navázány, a jsou od něj a od sebe navzájem odděleny tak, aby byl celý interiér propojen pomocí průhledů přes prosklené příčky, ale zároveň bylo vytvořeno dostatek soukromí pomocí oddělení plnými příčkami.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Vizuálně je interiér řešen jako čistý, světlý prostor, oživený dřevěnou podlahou vybíhající z centrálního prostoru i do kanceláří a jednací místnosti, a také barevností sezení a designem svítidel v lounge zóně. Dominantním, ale v duchu celé koncepce stále čistým a jemným prvkem interiéru, jsou fototapety s motivem švýcarské vysokohorské krajiny, které odkazují na původ pojišťovny.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Centrální spojovací a komunikační prvek interiéru tvoří lounge zóna – společenský prostor kumulující funkce uvítací zóny, kavárny, jídelny, neformálního meeting i relax prostoru. Kanceláře a variabilní jednací / školící místnost jsou na centrální zónu přímo navázány, a jsou od něj a od sebe navzájem odděleny tak, aby byl celý interiér propojen pomocí průhledů přes prosklené příčky, ale zároveň bylo vytvořeno dostatek soukromí pomocí oddělení plnými příčkami.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Vizuálně je interiér řešen jako čistý, světlý prostor, oživený dřevěnou podlahou vybíhající z centrálního prostoru i do kanceláří a jednací místnosti, a také barevností sezení a designem svítidel v lounge zóně. Dominantním, ale v duchu celé koncepce stále čistým a jemným prvkem interiéru, jsou fototapety s motivem švýcarské vysokohorské krajiny, které odkazují na původ pojišťovny.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: Youplus
-
 ----
 
 Date: 2019-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: Kanceláře
-
+Space: Kanceláře, Kuchyně
 ----
 
 Industry: 
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Nábytek na míru, Povrchy a materiály
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: Youplus, realizace
 
 Meta-description: Centrální spojovací a komunikační prvek interiéru tvoří lounge zóna – společenský prostor kumulující funkce uvítací zóny, kavárny, jídelny, neformálního meeting i relax prostoru.
 
+----
+
+Production: Only 1, Povrchy a materiály
 ----
 
 Uuid: DOOTF8PanZtkI148

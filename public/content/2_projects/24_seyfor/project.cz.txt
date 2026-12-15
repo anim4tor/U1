@@ -3,7 +3,6 @@ Title: Seyfor
 ----
 
 Hero: [{"content":{"text":"Seyfor","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-seyfor","isHidden":false,"type":"heading"},{"content":{"image":["file://CnAqbVo5UoLvLGSQ"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-seyfor","isHidden":false,"type":"cover"},{"content":{"text":"(2024)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-seyfor","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://CnAqbVo5UoLvLGSQ
@@ -11,43 +10,33 @@ Cover: - file://CnAqbVo5UoLvLGSQ
 ----
 
 Intro: <p>S potěšením představujeme nově zrealizovaný návrh kancelářských prostor pro společnost Seyfor, který se nachází v moderním administrativním komplexu Orchard v Ostravě. Tento projekt je dalším krokem v řadě úspěšných interiérových realizací pro tuto dynamickou společnost, která si potrpí na kvalitu a inovaci.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"S potěšením představujeme nově zrealizovaný návrh kancelářských prostor pro společnost Seyfor, který se nachází v moderním administrativním komplexu Orchard v Ostravě. Tento projekt je dalším krokem v řadě úspěšných interiérových realizací pro tuto dynamickou společnost, která si potrpí na kvalitu a inovaci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Nové kanceláře jsou navrženy tak, aby odrážely novou identitu společnosti, která se vyznačuje jasnou a osvěžující barevnou paletou. Dominantní prvky svítivě zelené a fialové vytvářejí energické a inspirativní prostředí, které podporuje kreativitu a týmovou spolupráci. Tyto barvy nejsou pouze stylistickým prvkem, ale také vyjadřují hodnoty a kulturu společnosti Seyfor.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Interiér se může pochlubit jedinečnými detaily, které jsou charakteristické pro předchozí realizace. Dřevěné a pozinkované povrchy, jako je recepce z vlnitého plechu, poskytují prostoru moderní a industriální vzhled. Typový nábytek a osvětlení doplňují celkový design a zajišťují, že každé místo v kanceláři je nejen esteticky příjemné, ale i funkčně efektivní.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Jedním z klíčových aspektů návrhu je důraz na prosvětlení prostoru a pohledové osy. Použití skleněných příček místo tradičních zdí přináší do kancelářských prostor více světla a opticky prostor zvětšují, což pozitivně ovlivňuje pracovní atmosféru. Tato transparentnost navíc podporuje otevřenou komunikaci a spolupráci mezi zaměstnanci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Nově zrealizovaný interiér pro společnost Seyfor v Ostravě je tedy ukázkovým příkladem moderního, funkčního a stylového pracovního prostředí, které splňuje potřeby současného pracovního života. Věříme, že tento projekt přinese společnosti Seyfor nejen estetické, ale také praktické výhody, které podpoří její další rozvoj a úspěch.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Nové kanceláře jsou navrženy tak, aby odrážely novou identitu společnosti, která se vyznačuje jasnou a osvěžující barevnou paletou. Dominantní prvky svítivě zelené a fialové vytvářejí energické a inspirativní prostředí, které podporuje kreativitu a týmovou spolupráci. Tyto barvy nejsou pouze stylistickým prvkem, ale také vyjadřují hodnoty a kulturu společnosti Seyfor.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Interiér se může pochlubit jedinečnými detaily, které jsou charakteristické pro předchozí realizace. Dřevěné a pozinkované povrchy, jako je recepce z vlnitého plechu, poskytují prostoru moderní a industriální vzhled. Typový nábytek a osvětlení doplňují celkový design a zajišťují, že každé místo v kanceláři je nejen esteticky příjemné, ale i funkčně efektivní.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Jedním z klíčových aspektů návrhu je důraz na prosvětlení prostoru a pohledové osy. Použití skleněných příček místo tradičních zdí přináší do kancelářských prostor více světla a opticky prostor zvětšují, což pozitivně ovlivňuje pracovní atmosféru. Tato transparentnost navíc podporuje otevřenou komunikaci a spolupráci mezi zaměstnanci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Nově zrealizovaný interiér pro společnost Seyfor v Ostravě je tedy ukázkovým příkladem moderního, funkčního a stylového pracovního prostředí, které splňuje potřeby současného pracovního života. Věříme, že tento projekt přinese společnosti Seyfor nejen estetické, ale také praktické výhody, které podpoří její další rozvoj a úspěch.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
 ----
 
 Client: Seyfor
-
 ----
 
 Date: 2024-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: Kanceláře
-
+Space: Openspace, Fokus zóny, Meeting roomy, Kanceláře, Kuchyně
 ----
 
 Industry: Informační technologie
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Nábytek na míru, Příčky a prosklené stěny, Stropy a akustické podhledy, Podlahy a krytiny, Povrchy a materiály
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: Seyfor, realizace
 
 Meta-description: S potěšením představujeme nově zrealizovaný návrh kancelářských prostor pro společnost Seyfor, který se nachází v moderním administrativním komplexu Orchard v Ostravě. Tento projekt je dalším krokem v řadě úspěšných interiérových realizací pro tuto dynamickou společnost, která si potrpí na kvalitu a inovaci.
 
+----
+
+Production: Příčky – skleněné nebo standardní, Podlahy – zvýšené podlahy a krytiny, Povrchy a materiály, Stropy, Only 1
 ----
 
 Uuid: gsPFWa6R4JXNe9cr

@@ -3,7 +3,6 @@ Title: DEVA
 ----
 
 Hero: [{"content":{"text":"DEVA","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-deva-fm","isHidden":false,"type":"heading"},{"content":{"image":["file://3FCrHnycOoP7reNf"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-deva-fm","isHidden":false,"type":"cover"},{"content":{"text":"(2026)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-deva-fm","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://3FCrHnycOoP7reNf
@@ -11,43 +10,33 @@ Cover: - file://3FCrHnycOoP7reNf
 ----
 
 Intro: <p>Přijdete na první schůzku. Na stole leží hasičská bunda, co přežila 800 °C. A vy víte, že tenhle interiér se prostě nesmí odbýt.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Přijdete na první schůzku. Na stole leží hasičská bunda, co přežila 800 °C. A vy víte, že tenhle interiér se prostě nesmí odbýt.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"DEVA vyvíjí a vyrábí ochranné oděvy pro hasiče, záchranáře, armádu i policii. Jejich „We protect our heroes\" není slogan na zdi. Je to důvod, proč ta firma existuje. A ten důvod musí být cítit i z prostoru, ve kterém funguje.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Když jsme dostali šanci realizovat jejich nové zázemí podle návrhu studia UYO architekti, pravidlo bylo jediné: nic napůl. Žádné kompromisy. Žádné „to stačí\".","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Co jsme řešili","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Surový industriální výraz výroby vedle živé zeleně a čistého designu. Firemní historie hned vedle nejmodernějších technologií. Materiály, které vydrží roky každodenního provozu, ne jen focení na den otevřených dveří.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Recepce, lobby, hlavní zasedačka, zázemí. Akustika, technika, orientace v prostoru, provozní logika. Každý detail musel dávat smysl. Ne vypadat dobře. Fungovat.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-7","isHidden":false,"type":"text"},{"content":{"text":"Návštěvník pochopí, kam přišel, dřív, než si vůbec sedne. Nic mu nemusíte vysvětlovat. Prostor mluví za vás.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"},{"content":{"text":"Výsledek","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-9","isHidden":false,"type":"text"},{"content":{"text":"Realizovat zázemí pro firmu, která chrání ty, kdo denně běží tam, odkud ostatní utíkají? To není zakázka. To je odpovědnost, které si nesmírně vážíme.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-10","isHidden":false,"type":"text"},{"content":{"text":"Tým U1","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-11","isHidden":false,"type":"text"},{"content":{"text":"Realizaci vedl tým U1 space design.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-12","isHidden":false,"type":"text"},{"content":{"text":"František Novák – koordinace, návrh alternativ k typovému nábytku a řešení veškerých kovových prvků od konstrukcí až po detaily jako ramínka","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-13","isHidden":false,"type":"text"},{"content":{"text":"Petr Dohnal – obchodní vedení projektu","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-14","isHidden":false,"type":"text"},{"content":{"text":"Petr Černin – business support, rozpočty a objednávky","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-15","isHidden":false,"type":"text"},{"content":{"text":"Tomáš Helán – vedení realizace přímo na stavbě","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-16","isHidden":false,"type":"text"},{"content":{"text":"Děkujeme DEVA za důvěru a studiu UYO architekti za skvělou spolupráci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-17","isHidden":false,"type":"text"},{"content":{"text":"Fotografie: Ing. arch. Václav Novák","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-18","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"DEVA vyvíjí a vyrábí ochranné oděvy pro hasiče, záchranáře, armádu i policii. Jejich „We protect our heroes\" není slogan na zdi. Je to důvod, proč ta firma existuje. A ten důvod musí být cítit i z prostoru, ve kterém funguje.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Když jsme dostali šanci realizovat jejich nové zázemí podle návrhu studia UYO architekti, pravidlo bylo jediné: nic napůl. Žádné kompromisy. Žádné „to stačí\".","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Co jsme řešili","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-3","isHidden":false,"type":"heading"},{"content":{"text":"Surový industriální výraz výroby vedle živé zeleně a čistého designu. Firemní historie hned vedle nejmodernějších technologií. Materiály, které vydrží roky každodenního provozu, ne jen focení na den otevřených dveří.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Recepce, lobby, hlavní zasedačka, zázemí. Akustika, technika, orientace v prostoru, provozní logika. Každý detail musel dávat smysl. Ne vypadat dobře. Fungovat.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Návštěvník pochopí, kam přišel, dřív, než si vůbec sedne. Nic mu nemusíte vysvětlovat. Prostor mluví za vás.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Výsledek","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-7","isHidden":false,"type":"heading"},{"content":{"text":"Realizovat zázemí pro firmu, která chrání ty, kdo denně běží tam, odkud ostatní utíkají? To není zakázka. To je odpovědnost, které si nesmírně vážíme.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"},{"content":{"text":"Tým U1","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-9","isHidden":false,"type":"heading"},{"content":{"text":"Realizaci vedl tým U1 space design.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-10","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p>František Novák – koordinace, návrh alternativ k typovému nábytku a řešení veškerých kovových prvků od konstrukcí až po detaily jako ramínka</p></li><li><p>Petr Dohnal – obchodní vedení projektu</p></li><li><p>Petr Černin – business support, rozpočty a objednávky</p></li><li><p>Tomáš Helán – vedení realizace přímo na stavbě</p></li></ul>","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-l-11","isHidden":false,"type":"list"},{"content":{"text":"Děkujeme DEVA za důvěru a studiu UYO architekti za skvělou spolupráci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-12","isHidden":false,"type":"text"}]
 ----
 
 Client: DEVA
-
 ----
 
 Date: 2026-01-01
-
 ----
 
 Place: Frýdek-Místek
-
 ----
 
 Size: 
-
 ----
 
 Photo: Ing. arch. Václav Novák
-
 ----
 
-Space: Kancelare recepce showroomy
-
+Space: Openspace, Fokus zóny, Meeting roomy, Showroomy, Společné prostory, Recepce
 ----
 
 Industry: Průmysl
-
 ----
 
 Solutions: Interiér na klíč
-
 ----
 
 Gallery:
@@ -66,6 +55,9 @@ Meta-title: DEVA, realizace
 
 Meta-description: Přijdete na první schůzku. Na stole leží hasičská bunda, co přežila 800 °C. A vy víte, že tenhle interiér se prostě nesmí odbýt.
 
+----
+
+Team: František Novák
 ----
 
 Uuid: P6FQqcS3WRLgMkHg

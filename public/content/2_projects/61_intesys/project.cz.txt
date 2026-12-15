@@ -3,7 +3,6 @@ Title: Intesys
 ----
 
 Hero: [{"content":{"text":"Intesys","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-intesys","isHidden":false,"type":"heading"},{"content":{"image":["file://zZl3iYfI51qxM8YF"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-intesys","isHidden":false,"type":"cover"},{"content":{"text":"(2019)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-intesys","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://zZl3iYfI51qxM8YF
@@ -11,43 +10,33 @@ Cover: - file://zZl3iYfI51qxM8YF
 ----
 
 Intro: <p>Dle návrhu Arch. Martina Herzána se nám podařilo vytvořit v novém sídle společnosti příjemné pracovní prostředí pro zaměstnance a současně i reprezentativní zasedací místnosti pro klienty a obchodní partnery.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Dle návrhu Arch. Martina Herzána se nám podařilo vytvořit v novém sídle společnosti příjemné pracovní prostředí pro zaměstnance a současně i reprezentativní zasedací místnosti pro klienty a obchodní partnery.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Přírodní dekor dřeva v kombinaci s bílou je doplněn barevnými prvky ve formě paravánů a dalších doplňků a společně tak tvoří příjemný a vzdušný vzhled kanceláří. Koncepčně se vymyká pouze kancelář ředitele společnosti, kterou tvoří solitérní prvky z dubové dýhy v kombinaci s lesklou bílou. Součástí interiéru je rovněž relax zóna, kde je možno užít si aktivního a pasivního odpočinku.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Přírodní dekor dřeva v kombinaci s bílou je doplněn barevnými prvky ve formě paravánů a dalších doplňků a společně tak tvoří příjemný a vzdušný vzhled kanceláří. Koncepčně se vymyká pouze kancelář ředitele společnosti, kterou tvoří solitérní prvky z dubové dýhy v kombinaci s lesklou bílou. Součástí interiéru je rovněž relax zóna, kde je možno užít si aktivního a pasivního odpočinku.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"}]
 ----
 
 Client: Intesys s.r.o.
-
 ----
 
 Date: 2019-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: Kanceláře
-
+Space: Meeting roomy, Kanceláře, Kuchyně
 ----
 
 Industry: Informační technologie
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Nábytek na míru, Podlahy a krytiny, Povrchy a materiály
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: Intesys, realizace
 
 Meta-description: Dle návrhu Arch. Martina Herzána se nám podařilo vytvořit v novém sídle společnosti příjemné pracovní prostředí pro zaměstnance a současně i reprezentativní zasedací místnosti pro klienty a obchodní partnery.
 
+----
+
+Production: Podlahy – zvýšené podlahy a krytiny
 ----
 
 Uuid: LPs4CKhtgqlTxXCU

@@ -3,7 +3,6 @@ Title: Seyfor - Trimaran
 ----
 
 Hero: [{"content":{"text":"Seyfor - Trimaran","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-seyfor-trimaran","isHidden":false,"type":"heading"},{"content":{"image":["file://Kd8Ez63BvDQ389Ih"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-seyfor-trimaran","isHidden":false,"type":"cover"},{"content":{"text":"(2025)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-seyfor-trimaran","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://Kd8Ez63BvDQ389Ih
@@ -11,43 +10,33 @@ Cover: - file://Kd8Ez63BvDQ389Ih
 ----
 
 Intro: <p>Nový interiér společnosti Seyfor: Moderní a funkční propojení kancelářských prostor</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Nový interiér společnosti Seyfor: Moderní a funkční propojení kancelářských prostor","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Naše společnost měla tu čest podílet se na realizaci komplexního návrhu a jeho následné realizace pro společnost Seyfor a její pražskou sekci sídlící v ikonické budově Triamaran na Pankráci. Cílem projektu bylo nejen propojit dvě kancelářské sekce, ale také oživit prostor, který byl původně velmi neutrální, a tím poskytnout pracovnímu prostředí nový, moderní a inspirativní vzhled.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Vstupní část budovy, která zahrnuje recepci a loby, prošla výraznou transformací. Původní prostor byl rozčleněn a obohacen o moderní, multifunkční zónu, která je určena pro setkávání, stravování, hotdesk a neformální schůzky. Tato zóna má sloužit nejen jako místo pro pracovní interakce, ale i jako odpočinková oblast, která podporuje kreativitu a týmovou spolupráci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Tento projekt pro Seyfor je příkladem toho, jak může správně navržený interiér výrazně ovlivnit nejen estetiku kancelářského prostoru, ale i každodenní pracovní procesy. Propojení pracovních sekcí, inovativní design recepce, vylepšení chodeb a živé coworkingové prostory přinášejí zaměstnancům nový zážitek z pracovního prostředí, který podporuje jejich kreativitu, produktivitu a celkovou pohodu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Naše společnost měla tu čest podílet se na realizaci komplexního návrhu a jeho následné realizace pro společnost Seyfor a její pražskou sekci sídlící v ikonické budově Triamaran na Pankráci. Cílem projektu bylo nejen propojit dvě kancelářské sekce, ale také oživit prostor, který byl původně velmi neutrální, a tím poskytnout pracovnímu prostředí nový, moderní a inspirativní vzhled.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Vstupní část budovy, která zahrnuje recepci a loby, prošla výraznou transformací. Původní prostor byl rozčleněn a obohacen o moderní, multifunkční zónu, která je určena pro setkávání, stravování, hotdesk a neformální schůzky. Tato zóna má sloužit nejen jako místo pro pracovní interakce, ale i jako odpočinková oblast, která podporuje kreativitu a týmovou spolupráci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Tento projekt pro Seyfor je příkladem toho, jak může správně navržený interiér výrazně ovlivnit nejen estetiku kancelářského prostoru, ale i každodenní pracovní procesy. Propojení pracovních sekcí, inovativní design recepce, vylepšení chodeb a živé coworkingové prostory přinášejí zaměstnancům nový zážitek z pracovního prostředí, který podporuje jejich kreativitu, produktivitu a celkovou pohodu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
 ----
 
 Client: Seyfor
-
 ----
 
 Date: 2025-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
 Space: Kanceláře
-
 ----
 
 Industry: Informační technologie
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Fit-out a refit, Stropy a akustické podhledy, Podlahy a krytiny, Povrchy a materiály
 ----
 
 Gallery:
@@ -66,6 +55,9 @@ Meta-title: Seyfor - Trimaran, realizace
 
 Meta-description: Nový interiér společnosti Seyfor: Moderní a funkční propojení kancelářských prostor
 
+----
+
+Production: Stropy, Podlahy – zvýšené podlahy a krytiny
 ----
 
 Uuid: n3wwpgGeLgZtqAsQ

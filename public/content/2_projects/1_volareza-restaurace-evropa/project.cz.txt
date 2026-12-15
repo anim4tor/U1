@@ -42,8 +42,7 @@ Place: Praha 10 - Vršovice
 
 ----
 
-Size: 500m2
-
+Size: 500 m²
 ----
 
 Architect: 
@@ -66,16 +65,14 @@ Custominfo:
 
 ----
 
-Space: Kuchyně, Bar, Lobby
-
+Space: Kuchyně, Bar, Lobby, Gastro
 ----
 
 Industry: Pohostinství
 
 ----
 
-Solutions: services/offices, services/interior-design, services/project-management, services/fit-out, services/interior-tailoring
-
+Solutions: Interiér na klíč, Návrh interiéru, Projektové řízení, Fit-out a refit, Nábytek na míru
 ----
 
 Production: 

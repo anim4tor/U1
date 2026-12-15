@@ -58,8 +58,7 @@ Custominfo:
 
 ----
 
-Space: Kanceláře, Openspace, Lobby, Kuchyně
-
+Space: Kanceláře, Openspace, Lobby, Kuchyně, Recepce
 ----
 
 Industry: Finance
@@ -67,7 +66,6 @@ Industry: Finance
 ----
 
 Solutions: Interiér na klíč, Fit-out a refit, Návrh interiéru, Nábytek a vybavení
-
 ----
 
 Production: 

@@ -3,51 +3,40 @@ Title: STRV
 ----
 
 Hero: [{"content":{"text":"STRV","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-strv","isHidden":false,"type":"heading"},{"content":{"image":["file://TT5kRqHL9Xg5Xdod"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-strv","isHidden":false,"type":"cover"},{"content":{"text":"(2023)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-strv","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://TT5kRqHL9Xg5Xdod
 
 ----
 
-Intro: <p>Pro dynamickou a kreativní společnost STRV v brně nsk é m Vlně na Office Parku jsme navrhli kanceláře s důrazem na inovaci a každodenní možnost soci ální interakce. Jednotlivé zóny plynule př ech ází jedna do druh é , vytváří vzdušn é a hrav é otevřené prostředí s přirozeným osvětlením.</p>
-
+Intro: <p>Pro dynamickou a kreativní společnost STRV v brně nsk é m Vlně na Office Parku jsme navrhli kanceláře s důrazem na inovaci a každodenní možnost soci ální interakce. Jednotlivé zóny plynule př ech ází jedna do druh é, vytváří vzdušn é a hrav é otevřené prostředí s přirozeným osvětlením.</p>
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Pro dynamickou a kreativní společnost STRV v brněnském Vlněna Office Parku jsme navrhli kanceláře s důrazem na inovaci a každodenní možnost sociální interakce. Jednotlivé zóny plynule přechází jedna do druhé, vytváří vzdušné a hravé otevřené prostředí s přirozeným osvětlením.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Hlavní orientace prostoru směrem k centru Brna se odráží v uspořádání kuchyně a unikátního barového stolu, který spojuje interiér s vnějším prostředím.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Pro dynamickou a kreativní společnost STRV v brněnském Vlněna Office Parku jsme navrhli kanceláře s důrazem na inovaci a každodenní možnost sociální interakce. Jednotlivé zóny plynule přechází jedna do druhé, vytváří vzdušné a hravé otevřené prostředí s přirozeným osvětlením.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Hlavní orientace prostoru směrem k centru Brna se odráží v uspořádání kuchyně a unikátního barového stolu, který spojuje interiér s vnějším prostředím.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: STRV
-
 ----
 
 Date: 2023-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: Kanceláře
-
+Space: Meeting roomy, Kanceláře, Kuchyně
 ----
 
 Industry: Informační technologie
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Příčky a prosklené stěny, Podlahy a krytiny, Povrchy a materiály, Elektroinstalace a osvětlení
 ----
 
 Gallery:
@@ -60,8 +49,11 @@ Meta-title: STRV, realizace
 
 ----
 
-Meta-description: Pro dynamickou a kreativní společnost STRV v brně nsk é m Vlně na Office Parku jsme navrhli kanceláře s důrazem na inovaci a každodenní možnost soci ální interakce. Jednotlivé zóny plynule př ech ází jedna do druh é , vytváří vzdušn é a hrav é otevřené prostředí s přirozeným osvětlením.
+Meta-description: Pro dynamickou a kreativní společnost STRV v brně nsk é m Vlně na Office Parku jsme navrhli kanceláře s důrazem na inovaci a každodenní možnost soci ální interakce. Jednotlivé zóny plynule př ech ází jedna do druh é, vytváří vzdušn é a hrav é otevřené prostředí s přirozeným osvětlením.
 
+----
+
+Production: Práce na úpravách/vybavení, Příčky – skleněné nebo standardní, Podlahy – zvýšené podlahy a krytiny, Elektromontážní práce, AC/DC, strukturovaná kabeláž, regulace, CCTV, AV
 ----
 
 Uuid: OhYykbgVU0WISbCB

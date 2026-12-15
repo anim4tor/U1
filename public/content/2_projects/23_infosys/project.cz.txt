@@ -3,7 +3,6 @@ Title: Infosys
 ----
 
 Hero: [{"content":{"text":"Infosys","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-infosys","isHidden":false,"type":"heading"},{"content":{"image":["file://yZPf1UBGGd6cj7Zn"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-infosys","isHidden":false,"type":"cover"},{"content":{"text":"(2024)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-infosys","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://yZPf1UBGGd6cj7Zn
@@ -11,43 +10,33 @@ Cover: - file://yZPf1UBGGd6cj7Zn
 ----
 
 Intro: <p>Cílem redesignu společných prostor firmy Infosys bylo vytvořit příjemný a moderní interiér, který nejen splňuje praktické potřeby zaměstnanců, ale také podporuje kreativitu, spolupráci a odpočinek. Nový design sjednocuje styl kuchyněk, herních místností a lounge zón tak, aby přirozeně zapadl do celkového konceptu ostatních prostor, které zůstavají beze změny.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Cílem redesignu společných prostor firmy Infosys bylo vytvořit příjemný a moderní interiér, který nejen splňuje praktické potřeby zaměstnanců, ale také podporuje kreativitu, spolupráci a odpočinek. Nový design sjednocuje styl kuchyněk, herních místností a lounge zón tak, aby přirozeně zapadl do celkového konceptu ostatních prostor, které zůstavají beze změny.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
-
+Details: 
 ----
 
 Client: Infosys
-
 ----
 
 Date: 2024-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: 
-
+Space: Kuchyně, Dětský koutek, Společné prostory
 ----
 
 Industry: Informační technologie
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: Infosys, realizace
 
 Meta-description: Cílem redesignu společných prostor firmy Infosys bylo vytvořit příjemný a moderní interiér, který nejen splňuje praktické potřeby zaměstnanců, ale také podporuje kreativitu, spolupráci a odpočinek. Nový design sjednocuje styl kuchyněk, herních místností a lounge zón tak, aby přirozeně zapadl do celkového konceptu ostatních prostor, které zůstavají beze změny.
 
+----
+
+Production: Práce na úpravách/vybavení
 ----
 
 Uuid: ZSLAWGjDqC4v72bn

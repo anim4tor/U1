@@ -3,7 +3,6 @@ Title: Gardner Denver
 ----
 
 Hero: [{"content":{"text":"Gardner Denver","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-gardner-denver-2","isHidden":false,"type":"heading"},{"content":{"image":["file://zcCvLqxTGHpjJZBA"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-gardner-denver-2","isHidden":false,"type":"cover"},{"content":{"text":"(2018)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-gardner-denver-2","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://zcCvLqxTGHpjJZBA
@@ -11,43 +10,33 @@ Cover: - file://zcCvLqxTGHpjJZBA
 ----
 
 Intro: <p>Navrhli jsme a vybavili dvě patra firmy Gardner Denver v Brně. Moderně vybavená recepce s pohodlnou sedačkou je napojena na koridor, který má na svých stěnách zajímavé černobílé grafické malby a motivační hesla. Chodbu jsme řešili i prakticky, upravili tak, aby se jednoduše lidé z různých oddělení dostali ke svým kolegům na druhé straně patra.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Navrhli jsme a vybavili dvě patra firmy Gardner Denver v Brně. Moderně vybavená recepce s pohodlnou sedačkou je napojena na koridor, který má na svých stěnách zajímavé černobílé grafické malby a motivační hesla. Chodbu jsme řešili i prakticky, upravili tak, aby se jednoduše lidé z různých oddělení dostali ke svým kolegům na druhé straně patra.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Zároveň jsme přenesli klíčové tiskové centrum, které je teď snadno dostupné a blízké všem týmům. Kdo bude čekat v řadě, v mezičase se může posadit do kompaktního boxu a promluvit si s kolegy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Celkově jsme dali do prostor více soft zón pro neformální setkávání a zákoutí mimo pracovní plochy. Právě ty mají více sblížit i zaměstnance napříč týmy, kteří v nich můžou probírat i zásadní věci s kávou v ruce.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Zároveň jsme přenesli klíčové tiskové centrum, které je teď snadno dostupné a blízké všem týmům. Kdo bude čekat v řadě, v mezičase se může posadit do kompaktního boxu a promluvit si s kolegy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Celkově jsme dali do prostor více soft zón pro neformální setkávání a zákoutí mimo pracovní plochy. Právě ty mají více sblížit i zaměstnance napříč týmy, kteří v nich můžou probírat i zásadní věci s kávou v ruce.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: Gardner Denver
-
 ----
 
 Date: 2018-01-01
-
 ----
 
-Place: Průmysl
-
+Place: 
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: Kanceláře
-
+Space: Meeting roomy, Kanceláře
 ----
 
 Industry: Průmysl
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Příčky a prosklené stěny, Podlahy a krytiny, Povrchy a materiály
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: Gardner Denver, realizace
 
 Meta-description: Navrhli jsme a vybavili dvě patra firmy Gardner Denver v Brně. Moderně vybavená recepce s pohodlnou sedačkou je napojena na koridor, který má na svých stěnách zajímavé černobílé grafické malby a motivační hesla. Chodbu jsme řešili i prakticky, upravili tak, aby se jednoduše lidé z různých oddělení dostali ke svým kolegům na druhé straně patra.
 
+----
+
+Production: Příčky – skleněné nebo standardní, Podlahy – zvýšené podlahy a krytiny
 ----
 
 Uuid: sx6F88SMJrMz6Fdo

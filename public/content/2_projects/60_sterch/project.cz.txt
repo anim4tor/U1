@@ -3,7 +3,6 @@ Title: Sterch
 ----
 
 Hero: [{"content":{"text":"Sterch","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-sterch","isHidden":false,"type":"heading"},{"content":{"image":["file://BKZnVpTbFrBXrCLg"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-sterch","isHidden":false,"type":"cover"},{"content":{"text":"(2019)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-sterch","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://BKZnVpTbFrBXrCLg
@@ -11,43 +10,33 @@ Cover: - file://BKZnVpTbFrBXrCLg
 ----
 
 Intro: <p>U1 zajistila kompletní návrh a následnou realizaci interiérů nového sídla společnosti Sterch. Propojení administrativní budovy s výrobní částí přímo nabádalo k podpoření industriálního vzhledu interiéru.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"U1 zajistila kompletní návrh a následnou realizaci interiérů nového sídla společnosti Sterch. Propojení administrativní budovy s výrobní částí přímo nabádalo k podpoření industriálního vzhledu interiéru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Nosné prvky, jakými jsou betonové podlahy v kombinaci s přiznanou infrastrukturou včetně antracitového stropu, kontrastují s dubovým dekorem pracovních stolů a recepčního pultu. Protikladem k tomuto vkusnému průmyslovému designu je jemně zvolené soliterní sofa a křesla v pastelových barvách.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Nosné prvky, jakými jsou betonové podlahy v kombinaci s přiznanou infrastrukturou včetně antracitového stropu, kontrastují s dubovým dekorem pracovních stolů a recepčního pultu. Protikladem k tomuto vkusnému průmyslovému designu je jemně zvolené soliterní sofa a křesla v pastelových barvách.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"}]
 ----
 
 Client: STERCH – INTERNATIONAL s.r.o.
-
 ----
 
 Date: 2019-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: Kanceláře
-
+Space: Meeting roomy, Kanceláře, Kuchyně
 ----
 
 Industry: 
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Projektové řízení, Příčky a prosklené stěny, Podlahy a krytiny, Povrchy a materiály
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: Sterch, realizace
 
 Meta-description: U1 zajistila kompletní návrh a následnou realizaci interiérů nového sídla společnosti Sterch. Propojení administrativní budovy s výrobní částí přímo nabádalo k podpoření industriálního vzhledu interiéru.
 
+----
+
+Production: Příčky – skleněné nebo standardní, Povrchy a materiály, Podlahy – zvýšené podlahy a krytiny
 ----
 
 Uuid: pNjZFeGbAr7Ho2BW

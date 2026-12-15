@@ -3,7 +3,6 @@ Title: Portiva
 ----
 
 Hero: [{"content":{"text":"Portiva","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-portiva","isHidden":false,"type":"heading"},{"content":{"image":["file://ofr20LFAXioaK9fu"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-portiva","isHidden":false,"type":"cover"},{"content":{"text":"(2022)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-portiva","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://ofr20LFAXioaK9fu
@@ -11,43 +10,33 @@ Cover: - file://ofr20LFAXioaK9fu
 ----
 
 Intro: <p>Portiva je česká investiční skupina zastřešující zejm é na aktiva a majetkov é podíly svých akcionářů.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Portiva je česká investiční skupina zastřešující zejména aktiva a majetkové podíly svých akcionářů.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Nadčasová elegance a komfort s důrazem na reprezentativní vzhled.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Interiér byl navržen architektonickým studiem Perspektiv, konkrétně autorkami Barborou Babockou, Markétou Michálkovou a Terezou Houdkovou. Realizace a dodání interiérového vybavení proběhly pod naším vedením.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Fotografie: Jan Kuděj","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Portiva je česká investiční skupina zastřešující zejména aktiva a majetkové podíly svých akcionářů.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Nadčasová elegance a komfort s důrazem na reprezentativní vzhled.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Interiér byl navržen architektonickým studiem Perspektiv, konkrétně autorkami Barborou Babockou, Markétou Michálkovou a Terezou Houdkovou. Realizace a dodání interiérového vybavení proběhly pod naším vedením.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
 ----
 
 Client: Portiva a.s.
-
 ----
 
 Date: 2022-01-01
-
 ----
 
-Place: Finance
-
+Place: 
 ----
 
 Size: 
-
 ----
 
 Photo: Jan Kuděj
-
 ----
 
 Space: 
-
 ----
 
 Industry: Finance
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Fit-out a refit, Nábytek a vybavení, Nábytek na míru, Projektové řízení, Příčky a prosklené stěny, Podlahy a krytiny, Povrchy a materiály
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: Portiva, realizace
 
 Meta-description: Portiva je česká investiční skupina zastřešující zejm é na aktiva a majetkov é podíly svých akcionářů.
 
+----
+
+Production: Příčky – skleněné nebo standardní, Podlahy – zvýšené podlahy a krytiny, Povrchy a materiály, Only 1
 ----
 
 Uuid: SDoEo4egohTtB6qy

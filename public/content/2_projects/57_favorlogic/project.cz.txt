@@ -3,7 +3,6 @@ Title: Favorlogic
 ----
 
 Hero: [{"content":{"text":"Favorlogic","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-favorlogic","isHidden":false,"type":"heading"},{"content":{"image":["file://jaNUbugWwA4CziYk"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-favorlogic","isHidden":false,"type":"cover"},{"content":{"text":"(2019)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-favorlogic","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://jaNUbugWwA4CziYk
@@ -11,43 +10,33 @@ Cover: - file://jaNUbugWwA4CziYk
 ----
 
 Intro: <p>Prostor nových kanceláří vznikl, poměrně netradičně, z bývalé autodílny. Kanceláře jsou členěny do tří základních zón - dvě pracovní zóny, umístěné u fasád budovy na úrovni ulice a dvora a celek jednacích, telefonních a rozhovorových místností, který pracoviště prostorově i akusticky je odděluje.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Prostor nových kanceláří vznikl, poměrně netradičně, z bývalé autodílny. Kanceláře jsou členěny do tří základních zón - dvě pracovní zóny, umístěné u fasád budovy na úrovni ulice a dvora a celek jednacích, telefonních a rozhovorových místností, který pracoviště prostorově i akusticky je odděluje.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Stavební část interiéru byla dle návrhu U1 kompletně zrekonstruována, nábytková část je zcela nová. Interiér je koncipován jako transparentně technický prostor s přiznanými konstrukcemi i technologiemi (zde je zachována určitá návaznost na minulé využívání prostor). Do tohoto prostředí jsou umístěny výrazné dřevěné prvky z kartáčované, borové překližky a barevné, zejména čalouněné prvky tak, aby výsledný pocit z interiéru byl nejen industriální ale i velmi přívětivý.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Prostředí pracovišť je, až na barevné paravany, pojato neutrálně, velmi výrazně jsou naopak řešeny \"dřevěné boxy\" a do nich vestavěné místnosti a funkční prvky. Významným vizuálním prvkem interiéru je také původní, odhalený, betonový strop nasvícený atypicky řešenými svítidly s akustickými, plstěnými kryty a také koberce v okrových valérech.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Stavební část interiéru byla dle návrhu U1 kompletně zrekonstruována, nábytková část je zcela nová. Interiér je koncipován jako transparentně technický prostor s přiznanými konstrukcemi i technologiemi (zde je zachována určitá návaznost na minulé využívání prostor). Do tohoto prostředí jsou umístěny výrazné dřevěné prvky z kartáčované, borové překližky a barevné, zejména čalouněné prvky tak, aby výsledný pocit z interiéru byl nejen industriální ale i velmi přívětivý.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Prostředí pracovišť je, až na barevné paravany, pojato neutrálně, velmi výrazně jsou naopak řešeny \"dřevěné boxy\" a do nich vestavěné místnosti a funkční prvky. Významným vizuálním prvkem interiéru je také původní, odhalený, betonový strop nasvícený atypicky řešenými svítidly s akustickými, plstěnými kryty a také koberce v okrových valérech.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: Favorlogic
-
 ----
 
 Date: 2019-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: Kanceláře
-
+Space: Openspace, Fokus zóny, Meeting roomy, Kanceláře, Kuchyně
 ----
 
 Industry: Informační technologie
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Fit-out a refit
 ----
 
 Gallery:
@@ -61,7 +50,6 @@ Meta-title: Favorlogic, realizace
 ----
 
 Meta-description: Prostor nových kanceláří vznikl, poměrně netradičně, z bývalé autodílny. Kanceláře jsou členěny do tří základních zón - dvě pracovní zóny, umístěné u fasád budovy na úrovni ulice a dvora a celek jednacích, telefonních a rozhovorových místností, který pracoviště prostorově i akusticky je odděluje.
-
 ----
 
 Uuid: 9yf52OpBUJNphnnx

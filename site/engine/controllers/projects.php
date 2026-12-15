@@ -83,7 +83,7 @@ return function ($page, $kirby, $site) {
     );
 
     $clients = $extractTags(
-        $allProjects->pluck('client', ',', true)
+        $allProjects->pluck('client', null, true)
     );
 
     $productions = $extractTags(
@@ -150,8 +150,8 @@ return function ($page, $kirby, $site) {
     // Filter projects by client if active
     if (!empty($filterClientSlugs)) {
         $projects = $projects->filter(function($p) use ($filterClientSlugs) {
-            $projClients = array_map([Str::class, 'slug'], $p->client()->split(','));
-            return !empty(array_intersect($filterClientSlugs, $projClients));
+            $clientSlug = Str::slug(trim((string)$p->client()->value()));
+            return $clientSlug !== '' && in_array($clientSlug, $filterClientSlugs, true);
         });
     }
 
@@ -238,8 +238,8 @@ return function ($page, $kirby, $site) {
 
             // Client multiselect
             if (!empty($filterClientSlugs)) {
-                $projClients = $parent ? array_map([Str::class, 'slug'], $parent->client()->split(',')) : [];
-                if (empty(array_intersect($filterClientSlugs, $projClients))) {
+                $clientSlug = $parent ? Str::slug(trim((string)$parent->client()->value())) : '';
+                if ($clientSlug === '' || !in_array($clientSlug, $filterClientSlugs, true)) {
                     return false;
                 }
             }

@@ -11,43 +11,33 @@ Cover:
 ----
 
 Intro: <p>Přáním klienta bylo najít vhodný prostor pro růst společnosti v rámci Brna, kompletně jej zmodernizovat a vytvořit tak atraktivní prostředí pro práci.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Přáním klienta bylo najít vhodný prostor pro růst společnosti v rámci Brna, kompletně jej zmodernizovat a vytvořit tak atraktivní prostředí pro práci. Společně se nám podařilo najít dispozičně ideální prostory v rámci administrativní budovy spol. ABBAS na ulici Edisonova v Brně. Ve 3.NP vznikly kanceláře a potkávací zóna s jídelnou. Ve 4.NP pak sídlí management pobočky a jsou zde rovněž zasedací místnosti.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Původně technický vzhled interiéru se nám, za použití obkladů z překližky a mechových stěn, podařilo proměnit v oázu s příjemným přírodním vzhledem. Kanceláře vybavené stolovým systémem ONLY1 nyní díky svým doplňkům nabízí všem uživatelům pohodlí pro práci a díky čalouněným paravánům i akustický komfort.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Přáním klienta bylo najít vhodný prostor pro růst společnosti v rámci Brna, kompletně jej zmodernizovat a vytvořit tak atraktivní prostředí pro práci. Společně se nám podařilo najít dispozičně ideální prostory v rámci administrativní budovy spol. ABBAS na ulici Edisonova v Brně. Ve 3.NP vznikly kanceláře a potkávací zóna s jídelnou. Ve 4.NP pak sídlí management pobočky a jsou zde rovněž zasedací místnosti.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Původně technický vzhled interiéru se nám, za použití obkladů z překližky a mechových stěn, podařilo proměnit v oázu s příjemným přírodním vzhledem. Kanceláře vybavené stolovým systémem ONLY1 nyní díky svým doplňkům nabízí všem uživatelům pohodlí pro práci a díky čalouněným paravánům i akustický komfort.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: Evektor
-
 ----
 
 Date: 
-
 ----
 
 Place: Brno
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
 Space: Kanceláře
-
 ----
 
 Industry: 
-
 ----
 
 Solutions: Interiér na klíč
-
 ----
 
 Gallery:
@@ -60,7 +50,6 @@ Meta-title: Evektor, realizace
 ----
 
 Meta-description: Přáním klienta bylo najít vhodný prostor pro růst společnosti v rámci Brna, kompletně jej zmodernizovat a vytvořit tak atraktivní prostředí pro práci.
-
 ----
 
 Uuid: HGd1D6iGiaGleTAx

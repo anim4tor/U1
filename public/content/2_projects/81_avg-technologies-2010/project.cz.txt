@@ -3,51 +3,40 @@ Title: AVG Technologies
 ----
 
 Hero: [{"content":{"text":"AVG Technologies","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-avg-technologies-2010","isHidden":false,"type":"heading"},{"content":{"image":["file://p7x6hI9KiVWcfNPh"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-avg-technologies-2010","isHidden":false,"type":"cover"},{"content":{"text":"(2010)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-avg-technologies-2010","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://p7x6hI9KiVWcfNPh
 
 ----
 
-Intro: <p>Společnost AVG Technologies vyvíjí antivirový software a další bezpečnostní řešení. Článek o naší realizaci si můžete přečíst na severu iDNES .</p>
-
+Intro: <p>Společnost AVG Technologies vyvíjí antivirový software a další bezpečnostní řešení. Článek o naší realizaci si můžete přečíst na severu iDNES.</p>
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Společnost AVG Technologies vyvíjí antivirový software a další bezpečnostní řešení. Článek o naší realizaci si můžete přečíst na severu iDNES.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Chtěli byste si v práci na chvíli odběhnout na pláž, do zahrady, nabrat síly u kulečníku nebo upustit páru u boxovacího pytle? Všechna tato přání jsme splnili ve společnosti AVG Technologies v Brně. Do výzkumného centra pro 400 zaměstnanců jsme navrhli a dodali soft zóny sloužící k odreagování i inspiraci. Jedinečný interiér navrhl architekt Jan Kyzlink.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Chtěli byste si v práci na chvíli odběhnout na pláž, do zahrady, nabrat síly u kulečníku nebo upustit páru u boxovacího pytle? Všechna tato přání jsme splnili ve společnosti AVG Technologies v Brně. Do výzkumného centra pro 400 zaměstnanců jsme navrhli a dodali soft zóny sloužící k odreagování i inspiraci. Jedinečný interiér navrhl architekt Jan Kyzlink.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"}]
 ----
 
 Client: AVG
-
 ----
 
 Date: 2010-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: Kanceláře
-
+Space: Fokus zóny
 ----
 
 Industry: Informační technologie
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení
 ----
 
 Gallery:
@@ -60,8 +49,7 @@ Meta-title: AVG Technologies, realizace
 
 ----
 
-Meta-description: Společnost AVG Technologies vyvíjí antivirový software a další bezpečnostní řešení. Článek o naší realizaci si můžete přečíst na severu iDNES .
-
+Meta-description: Společnost AVG Technologies vyvíjí antivirový software a další bezpečnostní řešení. Článek o naší realizaci si můžete přečíst na severu iDNES.
 ----
 
 Uuid: jKvgrX9yR5sXJ5CJ

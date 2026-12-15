@@ -3,7 +3,6 @@ Title: Trade FIDES
 ----
 
 Hero: [{"content":{"text":"Trade FIDES","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-trade-fides","isHidden":false,"type":"heading"},{"content":{"image":["file://yDeUd2On1TmYx0qj"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-trade-fides","isHidden":false,"type":"cover"},{"content":{"text":"(2023)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-trade-fides","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://yDeUd2On1TmYx0qj
@@ -11,43 +10,33 @@ Cover: - file://yDeUd2On1TmYx0qj
 ----
 
 Intro: <p>Trade FIDES, a.s. je přední dodavatel komplexních integrovaných bezpečnostních systémů v České republice i zahraničí.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Trade FIDES, a.s. je přední dodavatel komplexních integrovaných bezpečnostních systémů v České republice i zahraničí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Navrhli jsme a realizovali jak interiér, tak exteriér „Dvorních objektů“ – původní autodílna, sklady a archivy prošly rekonverzí na kombinovaný výrobní, skladovací a kancelářský prostor.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Interiér byl navržen s důrazem na kulturu a pohodlí pracovního prostředí, jak v kancelářích, tak ve výrobně a skladu. Vizuální styl kombinuje estetiku přiznaných konstrukcí a technologií s neutrálním nábytkem a lokálními barevnými akcenty. Dvě patra budovy tak nabízí vizuálně odlišné styly interiéru s jednotnou filozofií.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Fotografie: Jan Kuděj","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Navrhli jsme a realizovali jak interiér, tak exteriér „Dvorních objektů“ – původní autodílna, sklady a archivy prošly rekonverzí na kombinovaný výrobní, skladovací a kancelářský prostor.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Interiér byl navržen s důrazem na kulturu a pohodlí pracovního prostředí, jak v kancelářích, tak ve výrobně a skladu. Vizuální styl kombinuje estetiku přiznaných konstrukcí a technologií s neutrálním nábytkem a lokálními barevnými akcenty. Dvě patra budovy tak nabízí vizuálně odlišné styly interiéru s jednotnou filozofií.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: Trade FIDES, a.s.
-
 ----
 
 Date: 2023-01-01
-
 ----
 
-Place: Průmysl
-
+Place: 
 ----
 
 Size: 
-
 ----
 
 Photo: Jan Kuděj
-
 ----
 
-Space: Kanceláře
-
+Space: Kanceláře, Kuchyně
 ----
 
 Industry: Průmysl
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Podlahy a krytiny, Povrchy a materiály
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: Trade FIDES, realizace
 
 Meta-description: Trade FIDES, a.s. je přední dodavatel komplexních integrovaných bezpečnostních systémů v České republice i zahraničí.
 
+----
+
+Production: Podlahy – zvýšené podlahy a krytiny, Povrchy a materiály
 ----
 
 Uuid: xiQcyW4fbUr1UjCz

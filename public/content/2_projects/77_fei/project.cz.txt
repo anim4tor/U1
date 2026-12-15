@@ -3,7 +3,6 @@ Title: FEI
 ----
 
 Hero: [{"content":{"text":"FEI","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-fei","isHidden":false,"type":"heading"},{"content":{"image":["file://q4VGD8BUuZ9GGWLX"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-fei","isHidden":false,"type":"cover"},{"content":{"text":"(2014)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-fei","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://q4VGD8BUuZ9GGWLX
@@ -11,43 +10,33 @@ Cover: - file://q4VGD8BUuZ9GGWLX
 ----
 
 Intro: <p>Přední světový výrobce elektronových mikroskopů se v polovině roku 2014 přesunul na novou adresu. V lokalitě Černovických teras v Brně tak otevřel největší technologickou budovu, která byla v daném roce v Česku postavena.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Přední světový výrobce elektronových mikroskopů se v polovině roku 2014 přesunul na novou adresu. V lokalitě Černovických teras v Brně tak otevřel největší technologickou budovu, která byla v daném roce v Česku postavena.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Práci pro společnost FEI považujeme za unikátní. Podíleli jsme se už na přípravné fázi, tedy kvantifikaci procesů investora s projekcí, a následně i na samotné realizaci interiéru. Tvorbě návrhu předcházelo důkladné nastudování filozofie společnosti, její workflow, potřeb zaměstnanců i možný výhled pro rozvoj IT trendů. Interiéru budovy jsme vtiskli trvalý design. Tento úkol byl ryze týmovým a projektově řízeným standardem U1.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Výsledkem je 500 technicky vybroušených kancelářských pracovních míst, k tomu 30 vybavených zasedacích místností, 20 kuchyněk a copycentra se skvělými akustickými parametry. Dále různé typy soft zón k interakcím a touch-down práci. Přišli jsme se zbrusu novým minimalistickým konceptem vstupních prostor a velkokapacitní jídelnou s otevřenou galerií.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"„Ve firmě trávíme velkou část našeho života. Návrh pracovních i společných prostor, barevné řešení, výběr vybavení a nábytku byl pro nás při stavbě nového technologického centra klíčový. Do celého procesu jsme zapojili naše zaměstnance, aby mohli vyjádřit své vlastní představy. V U1 jsme našli zkušené profesionály, kteří nám nabídli jak odbornou znalost a zkušenost, tak i ochotu naslouchat a diskutovat naše potřeby. U1 byla klíčová pro výslednou atmosféru interiéru a jeho skloubení s architekturou. Jsme rádi, že se dnes ve firmě dobře cítí naprostá většina pracovníků. U1 má na tomto úspěchu lví podíl.“Jiří Očadlík, FEI Czech Republic s.r.o.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Práci pro společnost FEI považujeme za unikátní. Podíleli jsme se už na přípravné fázi, tedy kvantifikaci procesů investora s projekcí, a následně i na samotné realizaci interiéru. Tvorbě návrhu předcházelo důkladné nastudování filozofie společnosti, její workflow, potřeb zaměstnanců i možný výhled pro rozvoj IT trendů. Interiéru budovy jsme vtiskli trvalý design. Tento úkol byl ryze týmovým a projektově řízeným standardem U1.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Výsledkem je 500 technicky vybroušených kancelářských pracovních míst, k tomu 30 vybavených zasedacích místností, 20 kuchyněk a copycentra se skvělými akustickými parametry. Dále různé typy soft zón k interakcím a touch-down práci. Přišli jsme se zbrusu novým minimalistickým konceptem vstupních prostor a velkokapacitní jídelnou s otevřenou galerií.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"„Ve firmě trávíme velkou část našeho života. Návrh pracovních i společných prostor, barevné řešení, výběr vybavení a nábytku byl pro nás při stavbě nového technologického centra klíčový. Do celého procesu jsme zapojili naše zaměstnance, aby mohli vyjádřit své vlastní představy. V U1 jsme našli zkušené profesionály, kteří nám nabídli jak odbornou znalost a zkušenost, tak i ochotu naslouchat a diskutovat naše potřeby. U1 byla klíčová pro výslednou atmosféru interiéru a jeho skloubení s architekturou. Jsme rádi, že se dnes ve firmě dobře cítí naprostá většina pracovníků. U1 má na tomto úspěchu lví podíl.“Jiří Očadlík, FEI Czech Republic s.r.o.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
 ----
 
 Client: FEI
-
 ----
 
 Date: 2014-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: Kanceláře
-
+Space: Openspace, Meeting roomy, Kanceláře, Kuchyně
 ----
 
 Industry: Informační technologie
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Projektové řízení
 ----
 
 Gallery:
@@ -61,7 +50,6 @@ Meta-title: FEI, realizace
 ----
 
 Meta-description: Přední světový výrobce elektronových mikroskopů se v polovině roku 2014 přesunul na novou adresu. V lokalitě Černovických teras v Brně tak otevřel největší technologickou budovu, která byla v daném roce v Česku postavena.
-
 ----
 
 Uuid: HEKg1OpW08zVLXQF

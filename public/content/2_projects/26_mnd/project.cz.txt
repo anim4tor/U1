@@ -3,7 +3,6 @@ Title: MND
 ----
 
 Hero: [{"content":{"text":"MND","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-mnd","isHidden":false,"type":"heading"},{"content":{"image":["file://dZXR9dm0IfCrbvtE"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-mnd","isHidden":false,"type":"cover"},{"content":{"text":"(2023)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-mnd","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://dZXR9dm0IfCrbvtE
@@ -11,43 +10,33 @@ Cover: - file://dZXR9dm0IfCrbvtE
 ----
 
 Intro: <p>Naší další nedávno zrealizovanou rekonstrukcí prostoru kanceláří je call centrum v Kolíně pro prestižního klienta - společnost MND a.s..</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Naší další nedávno zrealizovanou rekonstrukcí prostoru kanceláří je call centrum v Kolíně pro prestižního klienta - společnost MND a.s.. Ta se specializuje na široké spektrum energetických a těžebních aktivit, včetně těžby ropy, těžby a skladování plynu, výroby energie z obnovitelných zdrojů, vrtných prací v Evropě, prodeje energie koncovým zákazníkům a obchodování na energetických burzách.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"MND a.s. se pyšní bohatým portfoliem služeb v oblasti energetiky a těžby, a to nejen v České republice, ale i v Evropě. S pevným závazkem k inovacím a udržitelnosti se stala předním hráčem na trhu, nabízejícím komplexní a efektivní řešení pro své klienty.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Naše nedávná rekonstrukce prostoru pro MND a.s. nese s sebou prvky designu a funkčnosti, které podporují firemní identitu a prostředí pro efektivní pracovní procesy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Centrální hala, ozdobená zavěšenými kytkami, vytváří přívětivé a inspirativní prostředí pro setkávání a spolupráci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Naší další nedávno zrealizovanou rekonstrukcí prostoru kanceláří je call centrum v Kolíně pro prestižního klienta - společnost MND a.s.. Ta se specializuje na široké spektrum energetických a těžebních aktivit, včetně těžby ropy, těžby a skladování plynu, výroby energie z obnovitelných zdrojů, vrtných prací v Evropě, prodeje energie koncovým zákazníkům a obchodování na energetických burzách.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"MND a.s. se pyšní bohatým portfoliem služeb v oblasti energetiky a těžby, a to nejen v České republice, ale i v Evropě. S pevným závazkem k inovacím a udržitelnosti se stala předním hráčem na trhu, nabízejícím komplexní a efektivní řešení pro své klienty.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Naše nedávná rekonstrukce prostoru pro MND a.s. nese s sebou prvky designu a funkčnosti, které podporují firemní identitu a prostředí pro efektivní pracovní procesy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Centrální hala, ozdobená zavěšenými kytkami, vytváří přívětivé a inspirativní prostředí pro setkávání a spolupráci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
 ----
 
 Client: MND Energie a.s.
-
 ----
 
 Date: 2023-01-01
-
 ----
 
-Place: Průmysl
-
+Place: 
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
-Space: Kanceláře
-
+Space: Openspace, Meeting roomy, Kanceláře, Kuchyně
 ----
 
 Industry: Průmysl
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Nábytek na míru, Příčky a prosklené stěny, Stropy a akustické podhledy, Povrchy a materiály, Elektroinstalace a osvětlení
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: MND, realizace
 
 Meta-description: Naší další nedávno zrealizovanou rekonstrukcí prostoru kanceláří je call centrum v Kolíně pro prestižního klienta - společnost MND a.s..
 
+----
+
+Production: Povrchy a materiály, Stropy, Příčky – skleněné nebo standardní, Elektromontážní práce, AC/DC, strukturovaná kabeláž, regulace, CCTV, AV
 ----
 
 Uuid: MDa6f7dlEt0XzgoL

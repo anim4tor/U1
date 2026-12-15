@@ -3,7 +3,6 @@ Title: Forum Nová Karolina
 ----
 
 Hero: [{"content":{"text":"Forum Nová Karolina","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-forum-nova-karolina","isHidden":false,"type":"heading"},{"content":{"image":["file://oHqUbq7HBEdVnN26"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-forum-nova-karolina","isHidden":false,"type":"cover"},{"content":{"text":"(2011)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-forum-nova-karolina","isHidden":false,"type":"text"}]
-
 ----
 
 Cover: - file://oHqUbq7HBEdVnN26
@@ -11,43 +10,33 @@ Cover: - file://oHqUbq7HBEdVnN26
 ----
 
 Intro: <p>Obchodní a zábavní centrum FORUM NOVÁ KAROLINA OSTRAVA zahrnuje celkem 58 000 m2 pronajímatelných prostor, z čehož 80 % tvoří maloobchodní jednotky. Je dobře intergrováno do urbanistické struktury městské zástavby Nová Karolina.</p>
-
 ----
 
-Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Obchodní a zábavní centrum FORUM NOVÁ KAROLINA OSTRAVA zahrnuje celkem 58 000 m2 pronajímatelných prostor, z čehož 80 % tvoří maloobchodní jednotky. Je dobře intergrováno do urbanistické struktury městské zástavby Nová Karolina.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"V obchodním a zábavním centru FORUM NOVÁ KAROLINA OSTRAVA jsme měli na starosti komplexní realizaci interiéru Panda baru, foodcourtu a Wintergarden. Projekt se vyznačuje složitými technologickými postupy a nároky na luxusními materiály. Jako odborníci a dodavatelé fit-outu jsme zvládli komplexní úkoly – zajistili technické řešení velmi náročného zadání (mohutné světelné baldachýny včetně statiky, dodávku kamenných i dřevěných podlah, vestavného i volného mobiliáře). Výsledkem byl bezchybný průběh i finální efekt v souladu s přáním klienta.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
-
+Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"V obchodním a zábavním centru FORUM NOVÁ KAROLINA OSTRAVA jsme měli na starosti komplexní realizaci interiéru Panda baru, foodcourtu a Wintergarden. Projekt se vyznačuje složitými technologickými postupy a nároky na luxusními materiály. Jako odborníci a dodavatelé fit-outu jsme zvládli komplexní úkoly – zajistili technické řešení velmi náročného zadání (mohutné světelné baldachýny včetně statiky, dodávku kamenných i dřevěných podlah, vestavného i volného mobiliáře). Výsledkem byl bezchybný průběh i finální efekt v souladu s přáním klienta.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"}]
 ----
 
 Client: Reico (Česká spořitelna)
-
 ----
 
 Date: 2011-01-01
-
 ----
 
 Place: 
-
 ----
 
 Size: 
-
 ----
 
 Photo: 
-
 ----
 
 Space: 
-
 ----
 
 Industry: Obchod
-
 ----
 
-Solutions: Interiér na klíč
-
+Solutions: Interiér na klíč, Návrh interiéru, Fit-out a refit, Nábytek a vybavení, Nábytek na míru, Stropy a akustické podhledy, Podlahy a krytiny, Povrchy a materiály, Elektroinstalace a osvětlení, Vzduchotechnika a chlazení
 ----
 
 Gallery:
@@ -62,6 +51,9 @@ Meta-title: Forum Nová Karolina, realizace
 
 Meta-description: Obchodní a zábavní centrum FORUM NOVÁ KAROLINA OSTRAVA zahrnuje celkem 58 000 m2 pronajímatelných prostor, z čehož 80 % tvoří maloobchodní jednotky. Je dobře intergrováno do urbanistické struktury městské zástavby Nová Karolina.
 
+----
+
+Production: Elektromontážní práce, AC/DC, strukturovaná kabeláž, regulace, CCTV, AV, Podlahy – zvýšené podlahy a krytiny, Vzduchotechnika, klimatizace, vytápění, Stropy
 ----
 
 Uuid: 724O4eGmeZY6Mofg
