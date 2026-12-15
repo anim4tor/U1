@@ -81,11 +81,10 @@ Relatedprojects:
 
 ----
 
-Cover: - evropa1008dse3948-2.webp
-
+Cover: - file://yHpeSG6zoN6DRZ4w
 ----
 
-Hero: [{"content":{"text":"Nábytek na míru","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-q9s5p8pn","isHidden":false,"type":"heading"},{"content":{"image":["evropa1008dse3948-2.webp"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-niramipq","isHidden":false,"type":"cover"},{"content":{"text":"Nábytek na míru pro konkrétní prostor, od pracovních míst po recepci.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-bqoxiu93","isHidden":false,"type":"text"}]
+Hero: [{"content":{"text":"Nábytek na míru","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-q9s5p8pn","isHidden":false,"type":"heading"},{"content":{"image":["file://yHpeSG6zoN6DRZ4w"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-niramipq","isHidden":false,"type":"cover"},{"content":{"text":"Nábytek na míru pro konkrétní prostor, od pracovních míst po recepci.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"block-bqoxiu93","isHidden":false,"type":"text"}]
 
 ----
 

@@ -6,7 +6,7 @@ Slug: projects
 
 ----
 
-Hero: [{"content":{"text":"Realizace","level":"h1","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"a09bb2ad-e5fe-48e9-996d-051def04a923","isHidden":false,"type":"heading"},{"content":{"image":["file://Dn6nshwm063gLT6A"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"c5a368cd-21df-4ef3-a704-8625238371df","isHidden":false,"type":"cover"},{"content":{"text":"Prohlédněte si hotové interiéry a konkrétní práci, kterou jsme na nich odvedli.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"aa81822b-6901-4d41-9c10-6295e501edd5","isHidden":false,"type":"text"}]
+Hero: [{"content":{"text":"Realizace","level":"h1","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"a09bb2ad-e5fe-48e9-996d-051def04a923","isHidden":false,"type":"heading"},{"content":{"image":["file://vYJn1nX7YlTKSkkM"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"c5a368cd-21df-4ef3-a704-8625238371df","isHidden":false,"type":"cover"},{"content":{"text":"Prohlédněte si hotové interiéry a konkrétní práci, kterou jsme na nich odvedli.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"aa81822b-6901-4d41-9c10-6295e501edd5","isHidden":false,"type":"text"}]
 
 ----
 
@@ -90,8 +90,7 @@ Specials: [{"content":{"text":"<p>Speciality</p>","mod":"l","face":"","case":"",
 
 ----
 
-Cover: 
-
+Cover: - file://vYJn1nX7YlTKSkkM
 ----
 
 Intro: 

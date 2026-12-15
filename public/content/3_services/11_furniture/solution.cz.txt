@@ -177,11 +177,10 @@ Sidebarmode: scope
 
 ----
 
-Cover: - file://B3qzowr055hl3ljC
-
+Cover: - file://LQRSHvi18Yf6lsHP
 ----
 
-Hero: [{"content":{"text":"Nábytek a vybavení","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-11_furniture","isHidden":false,"type":"heading"},{"content":{"image":["file://B3qzowr055hl3ljC"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-11_furniture","isHidden":false,"type":"cover"},{"content":{"text":"Podle vašeho návrhu dodáme typový nábytek, nábytek na míru i dekorace. Ověříme rozměry, připravíme nabídku a domluvené vybavení přivezeme, smontujeme a předáme.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-11_furniture","isHidden":false,"type":"text"}]
+Hero: [{"content":{"text":"Nábytek a vybavení","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-11_furniture","isHidden":false,"type":"heading"},{"content":{"image":["file://LQRSHvi18Yf6lsHP"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-11_furniture","isHidden":false,"type":"cover"},{"content":{"text":"Podle vašeho návrhu dodáme typový nábytek, nábytek na míru i dekorace. Ověříme rozměry, připravíme nabídku a domluvené vybavení přivezeme, smontujeme a předáme.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-11_furniture","isHidden":false,"type":"text"}]
 
 ----
 

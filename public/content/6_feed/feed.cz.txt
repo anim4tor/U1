@@ -108,7 +108,7 @@ Gradientto: #db6b57
 
 ----
 
-Cover: - feed_hero.webp
+Cover: - file://O47TbYz2KpNI5aOI
 
 ----
 

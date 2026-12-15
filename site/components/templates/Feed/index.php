@@ -1,7 +1,7 @@
 <?php
-$cover = $page->image('feed_hero.webp') 
-    ?? ((isset($page) && $page->cover()->isNotEmpty()) ? $page->cover()->toFile() : null) 
-    ?? site()->images()->filterBy('name', '*=', 'studio')->first() 
+$cover = ((isset($page) && $page->cover()->isNotEmpty()) ? $page->cover()->toFile() : null)
+    ?? $page->image('feed_hero.webp')
+    ?? site()->images()->filterBy('name', '*=', 'studio')->first()
     ?? site()->images()->first();
 $mediaItems = $page->mediaItems()->isNotEmpty() ? $page->mediaItems()->toStructure() : null;
 $mediaCount = $mediaItems ? $mediaItems->count() : 0;

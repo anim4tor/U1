@@ -6,7 +6,7 @@ Slug: services
 
 ----
 
-Hero: [{"content":{"text":"Služby","level":"h1","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"9aad427c-0306-47d7-8e74-f5361d9935fd","isHidden":false,"type":"heading"},{"content":{"text":"Interiéry řešíme jako celek i po jednotlivých částech. Pracujeme pro kanceláře, ordinace, gastro, hotely i průmysl.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"78fa0991-b3b4-4e20-804d-b8d90471b058","isHidden":false,"type":"text"},{"content":{"image":["file://hpZivlSnzrAGErus"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"34cf3fb4-d010-4e84-b268-7966d81b920a","isHidden":false,"type":"cover"}]
+Hero: [{"content":{"text":"Služby","level":"h1","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"9aad427c-0306-47d7-8e74-f5361d9935fd","isHidden":false,"type":"heading"},{"content":{"text":"Interiéry řešíme jako celek i po jednotlivých částech. Pracujeme pro kanceláře, ordinace, gastro, hotely i průmysl.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"78fa0991-b3b4-4e20-804d-b8d90471b058","isHidden":false,"type":"text"},{"content":{"image":["file://YTxjU0UK6DdqJeKT"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"34cf3fb4-d010-4e84-b268-7966d81b920a","isHidden":false,"type":"cover"}]
 
 ----
 
@@ -151,8 +151,7 @@ Robots-snippet:
 
 ----
 
-Cover: 
-
+Cover: - file://YTxjU0UK6DdqJeKT
 ----
 
 Intro: 

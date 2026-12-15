@@ -183,11 +183,10 @@ Sidebarmode: scope
 
 ----
 
-Cover: - file://B3qzowr055hl3ljC
-
+Cover: - file://3BBt75hu7jL3JMDY
 ----
 
-Hero: [{"content":{"text":"Fit-out a refit","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-4_fit-out","isHidden":false,"type":"heading"},{"content":{"image":["file://B3qzowr055hl3ljC"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-4_fit-out","isHidden":false,"type":"cover"},{"content":{"text":"Fit-out začíná schváleným návrhem, od nás nebo od vašeho architekta. Podle něj dokončíme nový prostor nebo upravíme interiér, který už používáte. Připravíme podklady pro stavbu a zajistíme její průběh až po předání.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-4_fit-out","isHidden":false,"type":"text"}]
+Hero: [{"content":{"text":"Fit-out a refit","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-4_fit-out","isHidden":false,"type":"heading"},{"content":{"image":["file://3BBt75hu7jL3JMDY"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-4_fit-out","isHidden":false,"type":"cover"},{"content":{"text":"Fit-out začíná schváleným návrhem, od nás nebo od vašeho architekta. Podle něj dokončíme nový prostor nebo upravíme interiér, který už používáte. Připravíme podklady pro stavbu a zajistíme její průběh až po předání.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-4_fit-out","isHidden":false,"type":"text"}]
 
 ----
 

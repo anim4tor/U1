@@ -1,0 +1,9 @@
+Alt: Interiér kanceláře od U1
+
+----
+
+Template: image
+
+----
+
+Uuid: urPiu9Ixpl4mmIoK

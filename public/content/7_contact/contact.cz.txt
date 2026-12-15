@@ -2,7 +2,7 @@ Title: Kontakt
 
 ----
 
-Hero: [{"content":{"text":"Proberme váš projekt","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-head-contact-cz","isHidden":false,"type":"heading"},{"content":{"image":["file://Z4ALtoUPLP0eh9Fk"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-cover-contact-cz","isHidden":false,"type":"cover"},{"content":{"text":"Napište nám, co připravujete a s čím vám máme pomoci.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-text-contact-cz","isHidden":false,"type":"text"}]
+Hero: [{"content":{"text":"Proberme váš projekt","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-head-contact-cz","isHidden":false,"type":"heading"},{"content":{"image":["file://urPiu9Ixpl4mmIoK"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-cover-contact-cz","isHidden":false,"type":"cover"},{"content":{"text":"Napište nám, co připravujete a s čím vám máme pomoci.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-text-contact-cz","isHidden":false,"type":"text"}]
 
 ----
 
@@ -130,8 +130,7 @@ Robots-snippet:
 
 ----
 
-Cover: contact_hero.jpg
-
+Cover: - file://urPiu9Ixpl4mmIoK
 ----
 
 Uuid: OnxNo5NPXHwFBup4

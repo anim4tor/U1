@@ -149,11 +149,10 @@ Sidebarmode: scope
 
 ----
 
-Cover: - file://B3qzowr055hl3ljC
-
+Cover: - file://4wE1lUGM2l2iK0Hs
 ----
 
-Hero: [{"content":{"text":"Návrh interiéru","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-2_interior-design","isHidden":false,"type":"heading"},{"content":{"image":["file://B3qzowr055hl3ljC"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-2_interior-design","isHidden":false,"type":"cover"},{"content":{"text":"Navrhneme, jak bude váš interiér uspořádaný a jak bude vypadat.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-2_interior-design","isHidden":false,"type":"text"}]
+Hero: [{"content":{"text":"Návrh interiéru","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-2_interior-design","isHidden":false,"type":"heading"},{"content":{"image":["file://4wE1lUGM2l2iK0Hs"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-2_interior-design","isHidden":false,"type":"cover"},{"content":{"text":"Navrhneme, jak bude váš interiér uspořádaný a jak bude vypadat.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-2_interior-design","isHidden":false,"type":"text"}]
 
 ----
 

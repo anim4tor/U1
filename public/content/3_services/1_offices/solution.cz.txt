@@ -173,11 +173,10 @@ Sidebarmode: scope
 
 ----
 
-Cover: - file://GQ11bD7Ux3WfiTJa
-
+Cover: - file://x6FKUrgdfGR4xTqc
 ----
 
-Hero: [{"content":{"text":"Interiér na klíč","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-1_offices","isHidden":false,"type":"heading"},{"content":{"image":["file://GQ11bD7Ux3WfiTJa"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-1_offices","isHidden":false,"type":"cover"},{"content":{"text":"Návrh, stavbu i vybavení zajistí jeden tým U1 Space Design. Celou zakázkou vás provází obchodní manažer.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-1_offices","isHidden":false,"type":"text"}]
+Hero: [{"content":{"text":"Interiér na klíč","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-1_offices","isHidden":false,"type":"heading"},{"content":{"image":["file://x6FKUrgdfGR4xTqc"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-1_offices","isHidden":false,"type":"cover"},{"content":{"text":"Návrh, stavbu i vybavení zajistí jeden tým U1 Space Design. Celou zakázkou vás provází obchodní manažer.","mod":"l","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-1_offices","isHidden":false,"type":"text"}]
 
 ----
 
