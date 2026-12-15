@@ -57,7 +57,7 @@ $similarProjects = $similarProjects ?? $page->siblings()->listed()->not($page)->
 				?>
 					<div class="project-solutions grid gap__1">
 						<span class="label">Služby v projektu</span>
-						<div class="flex flex__wrap gap__05">
+						<div class="project-solutions__list flex gap__05">
 							<?php foreach ($resolvedSolutions as $item): ?>
 								<?php if ($item['page']): ?>
 									<a href="<?= $item['page']->url() ?>" class="button button--small button--tag" theme="ghost" hover="dark"><?= esc($item['label']) ?></a>

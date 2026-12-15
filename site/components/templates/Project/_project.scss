@@ -128,3 +128,32 @@
   to { opacity: 1; transform: translateY(0); }
 }
 
+/* Project Intro & Solutions Tags Wrapping */
+.project-intro {
+  > div > * {
+    min-width: 0;
+  }
+}
+
+.project-solutions {
+  min-width: 0;
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    white-space: normal;
+
+    .button--tag {
+      max-width: 100%;
+      white-space: normal;
+      height: auto;
+      min-height: 2.15rem;
+      padding: 0.4rem 0.9rem;
+      line-height: 1.25;
+      text-align: left;
+    }
+  }
+}
+
