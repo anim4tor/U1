@@ -3,6 +3,7 @@ Title: ACO Industries
 ----
 
 Hero: [{"content":{"text":"ACO Industries","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-aco-industries","isHidden":false,"type":"heading"},{"content":{"image":["file://jZNI3Gd74lxDcBJ2"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-aco-industries","isHidden":false,"type":"cover"},{"content":{"text":"(2019)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-aco-industries","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://jZNI3Gd74lxDcBJ2
@@ -10,33 +11,43 @@ Cover: - file://jZNI3Gd74lxDcBJ2
 ----
 
 Intro: <p>Cílem nových kanceláří pro vedení společnosti ACO Industries v Sezimově Ústí byla změna stávajícího šedého standardu a vytvoření příjemného prostředí pro zaměstnance s použitím přírodních materiálů v kombinaci s bílou barvou, kterou místy oživuje korporátní červená. Realizace proběhla dle návrhu projekčního studia BOOSPLAN.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Cílem nových kanceláří pro vedení společnosti ACO Industries v Sezimově Ústí byla změna stávajícího šedého standardu a vytvoření příjemného prostředí pro zaměstnance s použitím přírodních materiálů v kombinaci s bílou barvou, kterou místy oživuje korporátní červená. Realizace proběhla dle návrhu projekčního studia BOOSPLAN.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Předmětem dodávky U1 byl typový nábytek ONLY1 a atypické truhlářské prvky u kterých se staly nosným prvkem masivní lamelové předěly skleněných příček, které se propisují rovněž na recepční pult a jsou doplněny dýhovanými deskami stolů v kancelářích ředitelů a jednacích místnostech","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+
 ----
 
 Client: ACO Industries Tábor s.r.o.
+
 ----
 
 Date: 2019-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: Meeting roomy, Kanceláře, Kuchyně
+
 ----
 
 Industry: Průmysl
+
 ----
 
-Solutions: Interiér na klíč, Fit-out a refit, Nábytek na míru, Příčky a prosklené stěny, Povrchy a materiály
+Solutions: offices, fit-out, interior-tailoring, partitions, surfaces
+
 ----
 
 Gallery:
@@ -45,6 +56,7 @@ Gallery:
 - file://PkLqghoQR3dYuPK2
 - file://h3kZgkPWE1qOEZqj
 - file://PmuFMKv6Lk3kf5Ld
+
 ----
 
 Meta-title: ACO Industries, realizace
@@ -52,9 +64,11 @@ Meta-title: ACO Industries, realizace
 ----
 
 Meta-description: Cílem nových kanceláří pro vedení společnosti ACO Industries v Sezimově Ústí byla změna stávajícího šedého standardu a vytvoření příjemného prostředí pro zaměstnance s použitím přírodních materiálů v kombinaci s bílou barvou, kterou místy oživuje korporátní červená. Realizace proběhla dle návrhu projekčního studia BOOSPLAN.
+
 ----
 
 Production: Only 1, Příčky – skleněné nebo standardní, Povrchy a materiály, Atypický nábytek
+
 ----
 
 Uuid: gvLffvUYaU0KGJuC

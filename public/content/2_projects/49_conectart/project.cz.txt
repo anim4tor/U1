@@ -3,6 +3,7 @@ Title: CONECTART
 ----
 
 Hero: [{"content":{"text":"CONECTART","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-conectart","isHidden":false,"type":"heading"},{"content":{"image":["file://ppiSqwrvkvsX8v9E"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-conectart","isHidden":false,"type":"cover"},{"content":{"text":"(2021)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-conectart","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://ppiSqwrvkvsX8v9E
@@ -10,33 +11,43 @@ Cover: - file://ppiSqwrvkvsX8v9E
 ----
 
 Intro: <p>Společnost Conectart, největší provozovatel kontaktní ch center v Česku.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Společnost Conectart, největší provozovatel kontaktních center v Česku.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Prostor další pobočky společnosti Conectart v Praze jsme komplexně navrhli, stavebně připravili, zkoulaudovali a vybavili atypickým i typovým mobiliářem.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Foto Jan Kuděj","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
+
 ----
 
 Client: Conectart a.s.
+
 ----
 
 Date: 2021-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: Openspace, Kuchyně
+
 ----
 
 Industry: Obchod
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Fit-out a refit, Nábytek a vybavení, Nábytek na míru
+Solutions: offices, interior-design, fit-out, furniture, interior-tailoring
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://OmBqxxfDhYhoIZEb
 - file://itWkmyG6ChDDOWmI
 - file://o4FBui4UR617lhfG
+
 ----
 
 Meta-title: CONECTART, realizace
@@ -54,6 +66,7 @@ Meta-title: CONECTART, realizace
 ----
 
 Meta-description: Společnost Conectart, největší provozovatel kontaktní ch center v Česku.
+
 ----
 
 Uuid: Xq37EHlcLaMSWNMP

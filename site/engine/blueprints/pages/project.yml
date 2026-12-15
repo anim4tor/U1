@@ -116,8 +116,9 @@ tabs:
             help: "Vyberte služby, které se v realizaci uplatnily"
             options:
               type: query
-              query: site.index.filterBy("intendedTemplate", "in", ["solution"]).filterBy("isListed", true)
+              query: site.index.filterBy("intendedTemplate", "in", ["solution"]).filterBy("isListed", true).filterBy("category", "!=", "Obory a prostory")
               text: "{{ page.title }}"
+              value: "{{ page.slug }}"
           industry:
             type: tags
             label: Obor podnikání klienta

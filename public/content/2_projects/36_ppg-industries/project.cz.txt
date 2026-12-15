@@ -3,6 +3,7 @@ Title: PPG Industries
 ----
 
 Hero: [{"content":{"text":"PPG Industries","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-ppg-industries","isHidden":false,"type":"heading"},{"content":{"image":["file://mDozyAEv7YgqbRdO"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-ppg-industries","isHidden":false,"type":"cover"},{"content":{"text":"(2022)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-ppg-industries","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://mDozyAEv7YgqbRdO
@@ -10,33 +11,43 @@ Cover: - file://mDozyAEv7YgqbRdO
 ----
 
 Intro: <p>Společ nost PPG Industries s ídlící v centru Brna a je zaměřená na agendu v oblasti účetnictví, personalistiky a IT.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Společnost PPG Industries sídlící v centru Brna a je zaměřená na agendu v oblasti účetnictví, personalistiky a IT.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Pro sídlo sdílených služeb společnosti PPG Industries v centru Brna na Holandské ulici jsme navrhli interiér kanceláří v industriálním stylu. Design reflektuje zaměření společnosti a její korporátní barvy. Výrazným prvkem je využití lakovaného tahokovu v přechodových barvách, který plní funkci jak optické, tak akustické bariéry.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Centrum o přibližně 500 zaměstnancích se specializuje především na účetnictví, personalistiku a IT, poskytujíc podporu pobočkám po celém světě.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Jméno realizace: PPG Industries","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Město realizace: Brno","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-6","isHidden":false,"type":"heading"},{"content":{"text":"Investor: PPG INDUSTRIES CZECH REPUBLIC, s.r.o.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-7","isHidden":false,"type":"text"},{"content":{"text":"Rok realizace: 2022","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-8","isHidden":false,"type":"heading"},{"content":{"text":"Rozsah díla: Industriální atypické prvky","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-9","isHidden":false,"type":"text"}]
+
 ----
 
 Client: PPG INDUSTRIES CZECH REPUBLIC, s.r.o.
+
 ----
 
 Date: 2022-01-01
+
 ----
 
 Place: Brno
+
 ----
 
 Size: 
+
 ----
 
 Photo: Jan Kuděj
+
 ----
 
 Space: Kanceláře
+
 ----
 
 Industry: Informační technologie
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Povrchy a materiály
+Solutions: offices, interior-design, furniture, surfaces
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://AC4DSCmezEWJfAgJ
 - file://NKEiNPxUuAMgSPQ9
 - file://ao18fIocHR5nVAv2
+
 ----
 
 Meta-title: PPG Industries, realizace
@@ -54,9 +66,11 @@ Meta-title: PPG Industries, realizace
 ----
 
 Meta-description: Společ nost PPG Industries s ídlící v centru Brna a je zaměřená na agendu v oblasti účetnictví, personalistiky a IT.
+
 ----
 
 Production: Povrchy a materiály
+
 ----
 
 Uuid: VF7jYC7mffQNT8uP

@@ -30,7 +30,7 @@ Category: Nábytek
 
 ----
 
-Solutions: services/interior-design, services/fit-out
+Solutions: interior-design, fit-out
 
 ----
 

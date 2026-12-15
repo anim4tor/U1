@@ -46,8 +46,12 @@ $resolveLinkUrl = function ($rawUrl) {
 // Související realizace
 $relatedProjects = $page->relatedprojects()->toPages();
 if ($relatedProjects->isEmpty()) {
-    $relatedProjects = site()->index()->filterBy('intendedTemplate', 'project')->filter(function($p) use ($page) {
-        return in_array($page->title()->value(), $p->solutions()->split());
+    $mySlug  = $page->slug();
+    $myId    = $page->id();
+    $myTitle = $page->title()->value();
+    $relatedProjects = site()->index()->filterBy('intendedTemplate', 'project')->filter(function($p) use ($mySlug, $myId, $myTitle) {
+        $vals = $p->solutions()->split();
+        return in_array($mySlug, $vals, true) || in_array($myId, $vals, true) || in_array($myTitle, $vals, true);
     })->limit(3);
 }
 if ($relatedProjects->isEmpty()) {

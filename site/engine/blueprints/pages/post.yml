@@ -69,8 +69,9 @@ tabs:
             label: Související služby
             options:
               type: query
-              query: site.index.filterBy("intendedTemplate", "in", ["solution"]).filterBy("isListed", true)
+              query: site.index.filterBy("intendedTemplate", "in", ["solution"]).filterBy("isListed", true).filterBy("category", "!=", "Obory a prostory")
               text: "{{ page.title }}"
+              value: "{{ page.slug }}"
 
   # 2. ČASTÉ OTÁZKY (FAQ)
   # ----------------------------------------

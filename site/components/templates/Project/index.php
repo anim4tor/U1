@@ -31,26 +31,38 @@ $similarProjects = $similarProjects ?? $page->siblings()->listed()->not($page)->
 			</div>
 
 				<?php 
-				$solutions = $page->solutions()->isNotEmpty() ? $page->solutions()->split() : [];
-				if (!empty($solutions)): 
+				$rawSolutions = $page->solutions()->isNotEmpty() ? $page->solutions()->split() : [];
+				$resolvedSolutions = [];
+				$solAliases = [
+					'nabytek-na-miru' => 'interior-tailoring',
+					'projektovy-management' => 'project-management',
+				];
+				foreach ($rawSolutions as $sol) {
+					$solClean = trim((string)$sol);
+					if ($solClean === '') continue;
+					$solSlug = Str::slug(preg_replace('#^services/#i', '', $solClean));
+					$mappedSlug = $solAliases[$solSlug] ?? $solSlug;
+					$solPage = site()->find('services/' . $mappedSlug)
+						?? page($solClean)
+						?? site()->index()->filterBy('intendedTemplate', 'solution')->filterBy('title', $solClean)->first();
+					$key = $solPage ? $solPage->slug() : $solSlug;
+					if (!isset($resolvedSolutions[$key])) {
+						$resolvedSolutions[$key] = [
+							'page'  => $solPage,
+							'label' => $solPage ? $solPage->title()->value() : $solClean,
+						];
+					}
+				}
+				if (!empty($resolvedSolutions)): 
 				?>
 					<div class="project-solutions grid gap__1">
 						<span class="label">Služby v projektu</span>
-						<div class="flex wrap gap__05">
-							<?php foreach ($solutions as $sol): ?>
-								<?php 
-								$solSlug = Str::slug($sol);
-								$solAliases = [
-									'nabytek-na-miru' => 'services/interior-tailoring',
-								];
-								$solPage = site()->index()->filterBy('intendedTemplate', 'solution')->filterBy('title', $sol)->first() 
-									?? site()->find($solAliases[$solSlug] ?? ('services/' . $solSlug)) 
-									?? page($sol);
-								?>
-								<?php if ($solPage): ?>
-									<a href="<?= $solPage->url() ?>" class="button button--small button--tag" theme="ghost" hover="dark"><?= esc($solPage->title()) ?></a>
+						<div class="flex flex__wrap gap__05">
+							<?php foreach ($resolvedSolutions as $item): ?>
+								<?php if ($item['page']): ?>
+									<a href="<?= $item['page']->url() ?>" class="button button--small button--tag" theme="ghost" hover="dark"><?= esc($item['label']) ?></a>
 								<?php else: ?>
-									<span class="button button--small button--tag op__7"><?= esc($sol) ?></span>
+									<span class="button button--small button--tag op__7"><?= esc($item['label']) ?></span>
 								<?php endif ?>
 							<?php endforeach ?>
 						</div>

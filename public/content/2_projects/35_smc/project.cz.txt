@@ -3,6 +3,7 @@ Title: SMC
 ----
 
 Hero: [{"content":{"text":"SMC","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-smc","isHidden":false,"type":"heading"},{"content":{"image":["file://CdpGV0XXHzR1wBh0"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-smc","isHidden":false,"type":"cover"},{"content":{"text":"(2022)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-smc","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://CdpGV0XXHzR1wBh0
@@ -10,33 +11,43 @@ Cover: - file://CdpGV0XXHzR1wBh0
 ----
 
 Intro: <p>Japonská společnost SMC je globálním lídrem na trhu v oblasti průmyslov é automatizace s pneumatickými a elektrickými syst é my.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Japonská společnost SMC je globálním lídrem na trhu v oblasti průmyslové automatizace s pneumatickými a elektrickými systémy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Pro SMC jsme nejdříve provedli interiérové úpravy v jejich pobočce ve Vyškově a následně jsme pokračovali s rekonstrukcí brněnské pobočky, kde jsme dali novou tvář několika uzavřeným kancelářím, open-space kancelářím a recepci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Identitu a asijský charakter prostoru dotvářejí tapety a akustické obrazy s motivy japonské krajiny.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
+
 ----
 
 Client: SMC Industrial Automation CZ s.r.o.
+
 ----
 
 Date: 2022-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: Jan Kuděj
+
 ----
 
 Space: Openspace, Kanceláře, Kuchyně
+
 ----
 
 Industry: Průmysl
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Fit-out a refit, Nábytek na míru, Projektové řízení, Příčky a prosklené stěny
+Solutions: offices, interior-design, fit-out, interior-tailoring, project-management, partitions
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://TE06oy9ydlzHgv5X
 - file://L29tsHHSU9EpRJKA
 - file://xaG23drXi3E6e7Yt
+
 ----
 
 Meta-title: SMC, realizace
@@ -54,9 +66,11 @@ Meta-title: SMC, realizace
 ----
 
 Meta-description: Japonská společnost SMC je globálním lídrem na trhu v oblasti průmyslov é automatizace s pneumatickými a elektrickými syst é my.
+
 ----
 
 Production: Práce na úpravách/vybavení, Příčky – skleněné nebo standardní, Only 1
+
 ----
 
 Uuid: ccKYH4AJ36PdyhWN

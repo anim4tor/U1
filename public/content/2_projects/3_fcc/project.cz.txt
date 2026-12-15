@@ -11,9 +11,11 @@ Cover: - file://JcPzVnMDGrai9HJJ
 ----
 
 Intro: <p>Pro provozovnu FCC v Brně jsme realizovali kanceláře, recepci a zasedací místnosti. Součástí práce bylo také provozní zázemí a technický design interiéru.</p>
+
 ----
 
 Details: [{"content":{"text":"Rozsah realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"FCC se věnuje odpadovému hospodářství. Při návrhu a realizaci jsme vycházeli z každodenního provozu brněnské provozovny. Řešili jsme prostory pro práci zaměstnanců, přijímání návštěv i společná jednání. Součástí zadání byly také toalety a kuchyňka, které doplňují pracovní a jednací části.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Za U1 Space Design jsme zajistili realizaci interiéru a technický design. Při práci jsme se soustředili na uspořádání jednotlivých místností, orientaci v prostoru a materiály pro každodenní používání. Zázemí pro zaměstnance jsme řešili jako součást stejného interiéru, společně s kancelářemi a prostory pro návštěvníky.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Recepce a zasedací místnosti","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-4","isHidden":false,"type":"heading"},{"content":{"text":"Recepci jsme pojali jako místo prvního kontaktu s návštěvníky. Zasedací místnosti jsme řešili pro běžné porady i větší jednání. Součástí vybavení jsou posuvné příčky od Likos International, které umožňují měnit členění prostoru. Podle aktuální potřeby lze místnosti rozdělit, nebo je naopak propojit.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Takové uspořádání umožňuje využít jednací prostory v různých konfiguracích. Při realizaci jsme vedle proměnlivého členění sledovali i návaznost na ostatní části provozovny. Kanceláře, recepci a zasedací místnosti jsme navrhli s důrazem na srozumitelné uspořádání a střídmý vzhled.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Materiály pro každodenní provoz","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-7","isHidden":false,"type":"heading"},{"content":{"text":"Materiály jsme vybírali s ohledem na dlouhodobou zátěž a běžné používání. Tento požadavek se týkal pracovních prostor i společného zázemí. Volba materiálů tak vycházela z jejich používání při běžné práci, poradách a přijímání návštěv. V návrhu jsme se zaměřili na klidné prostředí a provedení detailů. Jednotlivé části interiéru jsme přitom řešili ve vztahu k jejich konkrétní funkci v provozovně.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"},{"content":{"text":"Tým U1","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-9","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p>Andrea Kališová, obchodní vedení projektu</p></li><li><p>Eva Trs, obchodní podpora</p></li><li><p>Veronika Muzikářová, návrh designu</p></li><li><p>Martin Čuhel, vedení realizace</p></li></ul>","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-l-10","isHidden":false,"type":"list"}]
+
 ----
 
 Before: - file://uk61KYDq1B84GMmV
@@ -41,12 +43,15 @@ Place: Brno
 ----
 
 Industry: Služby
+
 ----
 
-Solutions: Interiér na klíč, Nábytek a vybavení, Podlahy a krytiny, Povrchy a materiály
+Solutions: offices, furniture, flooring, surfaces
+
 ----
 
 Space: Kanceláře, Recepce, Meeting roomy
+
 ----
 
 Production: 

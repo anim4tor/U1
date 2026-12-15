@@ -3,6 +3,7 @@ Title: Kapitol
 ----
 
 Hero: [{"content":{"text":"Kapitol","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-kapitol-1","isHidden":false,"type":"heading"},{"content":{"image":["file://x2YeUQYyCGG3ECL4"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-kapitol-1","isHidden":false,"type":"cover"},{"content":{"text":"(2026)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-kapitol-1","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://x2YeUQYyCGG3ECL4
@@ -10,33 +11,43 @@ Cover: - file://x2YeUQYyCGG3ECL4
 ----
 
 Intro: <p>Nové kanceláře společnosti KAPITOL vznikly v bývalém pivovaru v pražských Holešovicích.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Nové kanceláře společnosti KAPITOL vznikly v bývalém pivovaru v pražských Holešovicích.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Černý strop plný přiznaných technologií. Kov a výrazné struktury původního prostoru. Pod nimi pastelová modrá a zelená, dřevo, oblé tvary nábytku a světlo, které zvýrazňuje jednotlivé detaily.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Společnost KAPITOL hledala v Praze nové kanceláře pro vedení i celý tým. Společně jsme prošli několik adres a pro každou připravili testovací spaceplan. Nakonec zvítězil Holešovický pivovar. Díky lokalitě, historii budovy i atmosféře prostoru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Industriální základ a jemnější identita","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-5","isHidden":false,"type":"heading"},{"content":{"text":"Přiznané rozvody, černý strop a kovové prvky zůstaly důležitou součástí interiéru. Identitu společnosti KAPITOL jsme do prostoru propsali jemněji prostřednictvím pastelových barev, dřevěných obkladů, měkkých textilií a oblých tvarů nábytku.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Na míru vznikl kovový obklad s logem, dýhované obklady i typový a atypický nábytek navržený podle konkrétních potřeb prostoru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-7","isHidden":false,"type":"text"},{"content":{"text":"Dispozice, která využívá každý metr","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-8","isHidden":false,"type":"heading"},{"content":{"text":"Na vstup navazuje lounge a dvě ředitelské kanceláře. Phoneboxy a copy centrum jsou umístěné ve středu dispozice, odkud jsou dobře dostupné ze všech pracovních částí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-9","isHidden":false,"type":"text"},{"content":{"text":"Zasedací místnost se otevírá směrem k lounge. Obě zóny si díky tomu vzájemně propůjčují světlo, vzdušnost a pocit většího prostoru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-10","isHidden":false,"type":"text"},{"content":{"text":"Akustika jako součást návrhu","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-11","isHidden":false,"type":"heading"},{"content":{"text":"Přiznaný strop dává kanceláři charakter, zároveň ale vyžaduje promyšlené řešení hluku. Do interiéru jsme proto doplnili plstěné lamely, koberce, závěsy a čalouněný nábytek, které zlepšují akustický komfort a přirozeně navazují na materiálovou koncepci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-12","isHidden":false,"type":"text"},{"content":{"text":"Návrh a realizace U1 space design","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-13","isHidden":false,"type":"heading"},{"content":{"text":"Projekt jsme provázeli od prvních testovacích dispozic přes návrh interiéru a materiálové řešení až po výrobu atypických prvků, koordinaci dodavatelů a dokončení prostoru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-14","isHidden":false,"type":"text"},{"content":{"text":"Výsledkem je kancelář, ve které se industriální charakter Holešovického pivovaru potkává s identitou společnosti KAPITOL. Syrový základ zůstal zachovaný, interiér ale zároveň působí klidně, příjemně a přirozeně.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-15","isHidden":false,"type":"text"},{"content":{"text":"Tým U1","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-16","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p><strong>Michal Gróf:</strong> projektové vedení a koordinace realizace</p></li><li><p><strong>Veronika Muzikářová:</strong> návrh interiéru, dispozice, materiálové řešení a návrh typového i atypického nábytku</p></li><li><p><strong>Eva Trs:</strong> business support, rozpočty a objednávky</p></li></ul>","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-l-17","isHidden":false,"type":"list"},{"content":{"text":"Děkujeme panu Pobudovi a celému týmu společnosti KAPITOL, a.s. za důvěru, otevřenost a spolupráci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-18","isHidden":false,"type":"text"}]
+
 ----
 
 Client: KAPITOL, a.s.
+
 ----
 
 Date: 2026-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: Jan Kuděj
+
 ----
 
 Space: Openspace, Fokus zóny, Meeting roomy, Recepce, Lobby
+
 ----
 
 Industry: Finance
+
 ----
 
-Solutions: Interiér na klíč
+Solutions: offices
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://tUF4jhEfSvrfvEfk
 - file://f4T753SEFtIzlc0E
 - file://tmSMOprCNmoaQrJK
+
 ----
 
 Meta-title: Kapitol, realizace
@@ -54,9 +66,11 @@ Meta-title: Kapitol, realizace
 ----
 
 Meta-description: Nové kanceláře společnosti KAPITOL vznikly v bývalém pivovaru v pražských Holešovicích.
+
 ----
 
 Team: Michal Gróf, Veronika Muzikářová, Eva Trs
+
 ----
 
 Uuid: ZQ8fqVToyWmPbUDn

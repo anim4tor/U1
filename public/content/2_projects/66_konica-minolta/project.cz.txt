@@ -3,6 +3,7 @@ Title: Konica Minolta
 ----
 
 Hero: [{"content":{"text":"Konica Minolta","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-konica-minolta","isHidden":false,"type":"heading"},{"content":{"image":["file://wa3Fr1nMx3JmLdLY"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-konica-minolta","isHidden":false,"type":"cover"},{"content":{"text":"(2018)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-konica-minolta","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://wa3Fr1nMx3JmLdLY
@@ -10,33 +11,43 @@ Cover: - file://wa3Fr1nMx3JmLdLY
 ----
 
 Intro: <p>Výrazná pestrá grafika odlišuje každou zasedací místnost v patře. Naši designeři barvy volili přesně podle stylu a designu firmy. Stěny během dne odráží paprsky, které tak vytváří zajímavé a pestré prostředí. Uvnitř místností je pohodlný nábytek hodící se pro jakýkoliv typ schůzky.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Výrazná pestrá grafika odlišuje každou zasedací místnost v patře. Naši designeři barvy volili přesně podle stylu a designu firmy. Stěny během dne odráží paprsky, které tak vytváří zajímavé a pestré prostředí. Uvnitř místností je pohodlný nábytek hodící se pro jakýkoliv typ schůzky.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Společné kanceláře jsme vybavili naším praktickým stolovým systémem ONLY 1, který roste s firmou a variabilně se může proměnit podle aktuálních potřeb.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Velký společný prostor dostal hned několik funkcí. Jídelna vybavená barovými židlemi a stoly dostala vysoký strop, který dodává místnosti vzdušnější prostor. I v rušné době oběda se tak i více lidí cítili příjemně. Hned vedle je naopak útulnější prostor s pohodlnými křesílky a stolečky, který slouží k popovídání si s kolegy u kávy. Podobně pro ně jsou i čalouněné boxy. I když nemají dveře jsou výborně akusticky řešené, tak aby bylo zachováno soukromí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
+
 ----
 
 Client: Konica Minolta
+
 ----
 
 Date: 2018-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: Openspace, Meeting roomy, Kanceláře, Kuchyně
+
 ----
 
 Industry: Průmysl
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Nábytek na míru, Příčky a prosklené stěny, Povrchy a materiály, Elektroinstalace a osvětlení
+Solutions: offices, interior-design, furniture, interior-tailoring, partitions, surfaces, electrical
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://3RFeCcwD2M7e55S6
 - file://paRw9PV3I491HHMH
 - file://yAU0gXC2qASjTEIv
+
 ----
 
 Meta-title: Konica Minolta, realizace
@@ -54,9 +66,11 @@ Meta-title: Konica Minolta, realizace
 ----
 
 Meta-description: Výrazná pestrá grafika odlišuje každou zasedací místnost v patře. Naši designeři barvy volili přesně podle stylu a designu firmy. Stěny během dne odráží paprsky, které tak vytváří zajímavé a pestré prostředí. Uvnitř místností je pohodlný nábytek hodící se pro jakýkoliv typ schůzky.
+
 ----
 
 Production: Only 1, Příčky – skleněné nebo standardní, Elektromontážní práce, AC/DC, strukturovaná kabeláž, regulace, CCTV, AV, Povrchy a materiály
+
 ----
 
 Uuid: E5aZFvOKN3LgqA9G

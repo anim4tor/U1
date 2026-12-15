@@ -15,6 +15,7 @@ Intro: <p>Sjednocení, funkčnost a&nbsp;atmosféra, která odráží firemní k
 ----
 
 Details: [{"content":{"text":"Pracovní místa a společné zázemí","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Na ploše přibližně 2 700 m² jsme připravili 275 stálých pracovních míst a 35 sdílených pracovních míst. Celkové uspořádání zahrnuje také 24 zasedacích místností a místností pro soustředění, čtyři kuchyňky a jednu multifunkční místnost. Pracovali jsme s celkem, který vznikl spojením rekonstruovaných prostor s novostavbou.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Pro různé způsoby práce jsme v návrhu využili klasické pracovní stoly i uzavřené místnosti pro soustředění. Ty slouží také pro klidné telefonáty. V kuchyňkách jsme doplnili barové sezení. Součástí vybavení jsou výškově stavitelné stoly a variabilní zasedací místnosti.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"images":["file://jxie6EGazwKUElXv","file://wapFWiJmEwY5WdG9"],"caption":"","ratio":"","crop":"false"},"id":"0c727443-d3a5-4100-bdd4-8959e0ea42cc","isHidden":false,"type":"gallery"},{"content":{"text":"Materiály a barevnost","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-4","isHidden":false,"type":"heading"},{"content":{"text":"Zelenou firemní barvu Directu jsme spojili s terakotou, dřevem a rostlinami. Tato kombinace vychází ze záměru vytvořit neformální pracovní prostředí. Barevnost i materiály navrhl František Novák, který měl na starosti celkový design interiéru. Firemní zelenou jsme začlenili do širší palety použitých povrchů.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Plechovou recepci jsme doplnili terakotovým obkladem. Konkrétní materiálové řešení se tak promítlo také do vstupní části. Při práci jsme řešili podobu společných prostor i pracovních zón, aby jednotlivé části rekonstruovaných a nových prostor navazovaly na celkový návrh.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"images":["file://SBeYBihGax48aB9b","file://nTZLY9vr4ZJcXyPW"],"caption":"","ratio":"","crop":"false"},"id":"618a308c-54d9-43dc-a92b-d68d12e7b7fb","isHidden":false,"type":"gallery"},{"content":{"text":"Repase původních podhledů","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-7","isHidden":false,"type":"heading"},{"content":{"text":"Součástí realizace bylo i opětovné využití původních prvků. Repasovali jsme akustické podhledy a znovu je začlenili do interiéru. Vedle nového vybavení jsme tak pracovali s prvky, které v prostorách již byly. Akustické řešení jsme zahrnuli do návrhu otevřené kanceláře i dalšího pracovního prostředí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"},{"content":{"image":["file://sxCzhcwCFUpUZmFZ"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"9873b16d-2519-42da-a5be-2e4736d5c241","isHidden":false,"type":"image"},{"content":{"text":"Tým U1","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-9","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p>Andrea Kališová, obchodní část projektu a komunikace s klientem</p></li><li><p>František Novák, celkový design, barevnost a materiály</p></li><li><p>Ladislav Chládek, technická a projekční koordinace</p></li><li><p>Romana Kočková, kalkulace a finanční rámec projektu</p></li></ul>","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-l-10","isHidden":false,"type":"list"}]
+
 ----
 
 Before: - file://SBeYBihGax48aB9b
@@ -58,13 +59,15 @@ Custominfo:
 ----
 
 Space: Kanceláře, Openspace, Lobby, Kuchyně, Recepce
+
 ----
 
 Industry: Finance
 
 ----
 
-Solutions: Interiér na klíč, Fit-out a refit, Návrh interiéru, Nábytek a vybavení
+Solutions: offices, fit-out, interior-design, furniture
+
 ----
 
 Production: 

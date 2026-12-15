@@ -3,6 +3,7 @@ Title: INGERSOLL RAND
 ----
 
 Hero: [{"content":{"text":"INGERSOLL RAND","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-ingersoll-rand","isHidden":false,"type":"heading"},{"content":{"image":["file://3VDvTJlqqK7pb7xS"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-ingersoll-rand","isHidden":false,"type":"cover"},{"content":{"text":"(2021)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-ingersoll-rand","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://3VDvTJlqqK7pb7xS
@@ -10,33 +11,43 @@ Cover: - file://3VDvTJlqqK7pb7xS
 ----
 
 Intro: <p>Americká společnost Ingersoll Rand je špičkou v oblasti kompresorů, vakuových pump, dmychadel a další techniky.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Americká společnost Ingersoll Rand je špičkou v oblasti kompresorů, vakuových pump, dmychadel a další techniky.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"V brněnských kancelářích v centru Platinium poskytuje Ingersoll Rand (dříve Gardner Denver) administrativní a finanční služby svým evropským pobočkám.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+
 ----
 
 Client: Gardner Denver CZ + SK, s.r.o.
+
 ----
 
 Date: 2021-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: Openspace, Kanceláře, Kuchyně
+
 ----
 
 Industry: Průmysl
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Nábytek na míru, Příčky a prosklené stěny, Povrchy a materiály
+Solutions: offices, interior-design, furniture, interior-tailoring, partitions, surfaces
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://8FHEQl8qMGorOSEm
 - file://HahprvwLqN4rHIWb
 - file://FfF9oyRHTUVGl53Q
+
 ----
 
 Meta-title: INGERSOLL RAND, realizace
@@ -54,9 +66,11 @@ Meta-title: INGERSOLL RAND, realizace
 ----
 
 Meta-description: Americká společnost Ingersoll Rand je špičkou v oblasti kompresorů, vakuových pump, dmychadel a další techniky.
+
 ----
 
 Production: Only 1, Příčky – skleněné nebo standardní, Povrchy a materiály
+
 ----
 
 Uuid: ixuOhExpY2VlYehC

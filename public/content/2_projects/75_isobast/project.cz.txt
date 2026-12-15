@@ -3,6 +3,7 @@ Title: Isobast
 ----
 
 Hero: [{"content":{"text":"Isobast","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-isobast","isHidden":false,"type":"heading"},{"content":{"image":["file://s9yiHQMDCFiufFa4"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-isobast","isHidden":false,"type":"cover"},{"content":{"text":"(2016)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-isobast","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://s9yiHQMDCFiufFa4
@@ -10,33 +11,43 @@ Cover: - file://s9yiHQMDCFiufFa4
 ----
 
 Intro: <p>Stojící železobetonová monolitická konstrukce a perfekní zadání investora umožnila našemu design-realizačnímu teamu dokončit vyjímečný fit-out.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Stojící železobetonová monolitická konstrukce a perfekní zadání investora umožnila našemu design-realizačnímu teamu dokončit vyjímečný fit-out.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Nábytek Only1, osvětlení XAL, betonové stěny, skleněné příčky, výkonné akustické portfoliio a dřevěné podlahy – to je vybroušený interiér plný funkcí a nápadů v přívětivém kabátu společnosti ISOBAST.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+
 ----
 
 Client: ISOBAST s.r.o.
+
 ----
 
 Date: 2016-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: Openspace, Meeting roomy, Kanceláře, Kuchyně
+
 ----
 
 Industry: Průmysl
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Fit-out a refit, Nábytek a vybavení, Nábytek na míru, Příčky a prosklené stěny, Podlahy a krytiny, Povrchy a materiály
+Solutions: offices, interior-design, fit-out, furniture, interior-tailoring, partitions, flooring, surfaces
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://Yi1SGp4mK4ktGm0e
 - file://3MwwNtW16RYRjCQU
 - file://7XV41pPkyU7t436j
+
 ----
 
 Meta-title: Isobast, realizace
@@ -54,9 +66,11 @@ Meta-title: Isobast, realizace
 ----
 
 Meta-description: Stojící železobetonová monolitická konstrukce a perfekní zadání investora umožnila našemu design-realizačnímu teamu dokončit vyjímečný fit-out.
+
 ----
 
 Production: Příčky – skleněné nebo standardní, Only 1, Podlahy – zvýšené podlahy a krytiny, Povrchy a materiály
+
 ----
 
 Uuid: g22ndbVL6IFi88SO

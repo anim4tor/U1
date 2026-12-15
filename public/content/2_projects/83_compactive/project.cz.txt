@@ -3,6 +3,7 @@ Title: Compactive
 ----
 
 Hero: [{"content":{"text":"Compactive","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-compactive","isHidden":false,"type":"heading"},{"content":{"image":["file://PhSH3CFS4nSWfsbB"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-compactive","isHidden":false,"type":"cover"},{"content":{"text":"(2020)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-compactive","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://PhSH3CFS4nSWfsbB
@@ -10,33 +11,43 @@ Cover: - file://PhSH3CFS4nSWfsbB
 ----
 
 Intro: <p>Nové sídlo společnosti a zároveň vývojově – výrobní centrum vzniklo v jednom z CTBoxů v Brně na Ponāvce. Původní standardizované prostředí těchto prostor bylo proměněno na zcela nové jak z hlediska designu, tak z hlediska funkcí interiéru.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Nové sídlo společnosti a zároveň vývojově – výrobní centrum vzniklo v jednom z CTBoxů v Brně na Ponāvce. Původní standardizované prostředí těchto prostor bylo proměněno na zcela nové jak z hlediska designu, tak z hlediska funkcí interiéru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Kancelářská a reprezentativní část je řešena v industriálním stylu s odkrytým podhledem, přiznanou konstrukcí trapézového stropu, přiznanými technologiemi elektroinstalací, svítidel a klimatizace. Nově je vytvořen i prostor sdílené kanceláře se zvukově oddělenou částí pro vedení společnosti. Vývojové centrum se sdílenou, odpočivnou zónou je umístěno do horního / výrobní a skladovací část do spodního patra původně jednopatrové výrobní a skladovací haly. Design této části interiéru je přirozeně ponechán v industriálním stylu, zásadní pro celý prostor je řešení vestavěného patra – jeho otevřené části světelně (využití přirozeného světla ze světlíků) a komunikačně propojují obě podlaží, dřevěná (OSB) podlaha mění celý prostor na mnohem přívětivější a útulnější.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Jméno realizace: Compactive s.r.o.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Město realizace: Brno","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Autor: Radek Mašinda","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Rok realizace: 2020","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-7","isHidden":false,"type":"heading"},{"content":{"text":"Produkty (U1 interiors): Only 1, Vitra, Petridis, Interface","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"}]
+
 ----
 
 Client: Compactive
+
 ----
 
 Date: 2020-01-01
+
 ----
 
 Place: Brno
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: 
+
 ----
 
 Industry: 
+
 ----
 
-Solutions: Interiér na klíč
+Solutions: offices
+
 ----
 
 Gallery:
@@ -44,6 +55,7 @@ Gallery:
 - file://PhSH3CFS4nSWfsbB
 - file://dT7S2UKkd8HLMdPI
 - file://AvEsC6JqYPq4CyPJ
+
 ----
 
 Meta-title: Compactive, realizace
@@ -51,6 +63,7 @@ Meta-title: Compactive, realizace
 ----
 
 Meta-description: Nové sídlo společnosti a zároveň vývojově – výrobní centrum vzniklo v jednom z CTBoxů v Brně na Ponāvce. Původní standardizované prostředí těchto prostor bylo proměněno na zcela nové jak z hlediska designu, tak z hlediska funkcí interiéru.
+
 ----
 
 Uuid: SPzT8pNkBAjgpv8h

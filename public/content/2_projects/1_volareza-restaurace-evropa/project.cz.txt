@@ -11,9 +11,11 @@ Cover: - file://aLmmfjg8CobVdnq4
 ----
 
 Intro: <p>Pro organizaci Volareza jsme v Praze 10 ve Vršovicích realizovali interiér restaurace Evropa. Podle konceptu ateliéru Dimense jsme zajistili technické řešení, truhlářskou výrobu a koordinaci profesí.</p>
+
 ----
 
 Details: [{"content":{"text":"Realizace podle konceptu ateliéru Dimense","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Zadání zahrnovalo realizaci interiéru restaurace v historickém prostředí. Na ploše 500 m² jsme řešili restauraci, bar, oddělené salonky a hlavní sál. Navázali jsme na koncept ateliéru Dimense a dopracovali jeho technické řešení pro výrobu a provoz. Vedle dodávky nábytku jsme koordinovali jednotlivé profese a jejich návaznosti přímo na stavbě. Pracovali jsme s původním charakterem prostoru i se současnými materiály, které návrh do restaurace přinesl.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Design interiéru za náš tým řešila Tereza Matyášková. Při práci jsme se soustředili na návaznost nových prvků na historický rámec restaurace. Truhlářskou výrobu jsme tak řešili společně s materiály, členěním prostoru a osvětlením.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"image":["file://cMcdvrZecq78ACU6"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"651af0a0-409e-4f7d-874c-975785827440","isHidden":false,"type":"image"},{"content":{"text":"Replika dveří a kazetový podhled","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-4","isHidden":false,"type":"heading"},{"content":{"text":"V Restauraci Evropa v Praze jsme zajistili truhlářské prvky, kazetový podhled a bar z trapézového plechu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Do hlavního sálu jsme dodali nový kazetový podhled. Jeho členění se podílí na vzhledu sálu a současně řeší akustiku i technické rozvody osvětlení. Podhled jsme proto řešili jako součást celého interiéru, včetně jeho technických návazností.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"image":["file://aLmmfjg8CobVdnq4"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"5fc0b2f5-d103-4f7a-8382-c1c9e7f6b560","isHidden":false,"type":"image"},{"content":{"text":"Bar a členění restaurace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-7","isHidden":false,"type":"heading"},{"content":{"text":"Dřevo jsme v restauraci doplnili obkladem baru z trapézového plechu. Dalším prvkem jsou skládací skleněné příčky s potiskem dobových rytin. Umožňují podle potřeby oddělit klidnější části restaurace a měnit členění prostoru. Historický motiv se tak objevuje také na nových skleněných plochách.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"},{"content":{"text":"Projektové řízení a koordinaci na místě zajišťoval Martin Čuhel. Sladili jsme návaznosti profesí v krátkých termínech a propojili výrobu jednotlivých prvků s jejich provedením na stavbě. Obchodní vedení zajišťoval Petr Dohnal, rozpočty a kalkulace Tomáš Loup. Rozsah naší práce zahrnoval interiér restaurace, jeho vybavení a technické dopracování návrhu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-9","isHidden":false,"type":"text"},{"content":{"text":"Tým U1","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-10","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p>Petr Dohnal, obchodní vedení zakázky</p></li><li><p>Tereza Matyášková, design interiéru</p></li><li><p>Martin Čuhel, projektové řízení a koordinace</p></li><li><p>Tomáš Loup, rozpočty a kalkulace</p></li></ul>","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-l-11","isHidden":false,"type":"list"}]
+
 ----
 
 Before: - file://cMcdvrZecq78ACU6
@@ -41,6 +43,7 @@ Place: Praha 10 - Vršovice
 ----
 
 Size: 500 m²
+
 ----
 
 Architect: 
@@ -64,13 +67,15 @@ Custominfo:
 ----
 
 Space: Kuchyně, Bar, Lobby, Gastro
+
 ----
 
 Industry: Pohostinství
 
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Projektové řízení, Fit-out a refit, Nábytek na míru
+Solutions: offices, interior-design, project-management, fit-out, interior-tailoring
+
 ----
 
 Production: 

@@ -11,9 +11,11 @@ Cover: - file://8PCNbP7K5PNFRvSb
 ----
 
 Intro: <p>Pro Plzeňský Prazdroj jsme do jeho pracovních prostor zajistili atypický nábytek, recepci s rozřezaným kegem a podhledy z plechovek. Zajistili jsme také dodávky nábytku a koordinaci profesí podle návrhu externích architektů.</p>
+
 ----
 
 Details: [{"content":{"text":"Realizace podle návrhu externích architektů","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Pracovní prostředí Plzeňského Prazdroje zahrnuje otevřenou kancelář, zasedací místnosti a recepci. V interiéru jsme realizovali prvky navržené externími architekty. Jejich koncept pracuje s jednotlivými značkami skupiny a dává jim vlastní podobu prostřednictvím barev, materiálů a povrchových úprav. Naší úlohou bylo převést tyto prvky do výroby a zajistit jejich dodávku.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Gambrinus, Radegast, Kozel, Birell, Proud i Pilsner mají v návrhu odlišné zastoupení. Při realizaci jsme vycházeli z materiálového a barevného řešení architektů. Jednotlivé značky jsme tak do pracovního prostředí přenesli prostřednictvím konkrétního vybavení a jeho zpracování.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"images":["file://creqNO52NWPVhTi3","file://z2jtqJWcbKrZr89C"],"caption":"","ratio":"","crop":"false"},"id":"756fc99d-17a6-4a0d-8ed4-c6a08cb58651","isHidden":false,"type":"gallery"},{"content":{"text":"Recepce a podhledy z plechovek","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-4","isHidden":false,"type":"heading"},{"content":{"text":"Zajistili jsme atypický nábytek a realizovali recepci, jejíž součástí je rozřezaný keg. Pivovarský motiv se zde promítá přímo do použitého předmětu a konstrukce vybavení. Při technickém dopracování jsme řešili, jak navržený prvek vyrobit a začlenit do recepce.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Další částí realizace byly podhledy z tisíců plechovek, které do interiéru přinášejí další odkaz na pivovarnictví. Spolu s nábytkem a recepcí patří mezi konkrétní prvky, které jsme pro interiér zajistili. Rozsah práce zahrnoval také akustická řešení. Návrh jsme proto řešili nejen z hlediska vzhledu, ale i jako soubor výrobků a konstrukčních detailů pro realizaci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"images":["file://8PCNbP7K5PNFRvSb","file://hpgOya5f3IgpEvw4"],"caption":"","ratio":"","crop":"false"},"id":"14d7a1d7-f19c-4819-8846-bc5747d870d7","isHidden":false,"type":"gallery"},{"content":{"text":"Atypy a koordinace dodávek","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-7","isHidden":false,"type":"heading"},{"content":{"text":"Vedle výroby na míru jsme zajišťovali dodávky nábytku, technickou podporu a koordinaci profesí. S architekty jsme spolupracovali při dopracování konstrukčních detailů, které bylo potřeba pro provedení návrhu upřesnit. Propojili jsme tak architektonické řešení s konkrétními požadavky výroby.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"},{"content":{"text":"Koordinace zahrnovala nábytkové dodávky i návaznosti dalších profesí v interiéru. Naše práce sahala od atypických kusů po jednotlivé detaily recepce a podhledů. Při výrobě i technické přípravě jsme se drželi návrhu, který rozlišuje jednotlivé značky skupiny v rámci společného pracovního prostoru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-9","isHidden":false,"type":"text"}]
+
 ----
 
 Before: - file://Pqd1jcyjqZ1nCHGi
@@ -41,12 +43,15 @@ Place:
 ----
 
 Industry: Výroba
+
 ----
 
-Solutions: Fit-out a refit, Návrh interiéru, Stropy a akustické podhledy, Nábytek na míru
+Solutions: fit-out, interior-design, ceilings, interior-tailoring
+
 ----
 
 Space: Openspace, Meeting roomy, Recepce
+
 ----
 
 Production: 

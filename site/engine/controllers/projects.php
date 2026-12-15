@@ -78,9 +78,47 @@ return function ($page, $kirby, $site) {
         $allImages->pluck('space', ',', true)
     );
 
-    $solutions = $extractTags(
-        $allProjects->pluck('solutions', ',', true)
-    );
+    // Canonical Solution pages lookup (supports slug, services/slug, or Czech title)
+    $solutionPagesByKey = [];
+    $solutionAliases = [
+        'nabytek-na-miru'       => 'interior-tailoring',
+        'projektovy-management' => 'project-management',
+    ];
+    if ($servicesPage = $site->find('services')) {
+        foreach ($servicesPage->children()->listed() as $sp) {
+            if ($sp->category()->value() === 'Obory a prostory') continue;
+            $solutionPagesByKey[$sp->slug()] = $sp;
+            $solutionPagesByKey[$sp->id()] = $sp;
+            $solutionPagesByKey[Str::slug($sp->title()->value())] = $sp;
+        }
+    }
+    $resolveSolutionSlug = function($raw) use ($solutionPagesByKey, $solutionAliases) {
+        $v = trim((string)$raw);
+        if ($v === '') return null;
+        if (isset($solutionPagesByKey[$v])) return $solutionPagesByKey[$v]->slug();
+        $clean = Str::slug(preg_replace('#^services/#i', '', $v));
+        if (isset($solutionAliases[$clean])) $clean = $solutionAliases[$clean];
+        if (isset($solutionPagesByKey[$clean])) return $solutionPagesByKey[$clean]->slug();
+        return $clean !== '' ? $clean : null;
+    };
+
+    $solutionMap = [];
+    foreach ($allProjects as $proj) {
+        foreach ($proj->solutions()->split(',') as $rawSol) {
+            $sSlug = $resolveSolutionSlug($rawSol);
+            if (!$sSlug) continue;
+            if (!isset($solutionMap[$sSlug])) {
+                $solutionMap[$sSlug] = isset($solutionPagesByKey[$sSlug])
+                    ? $solutionPagesByKey[$sSlug]->title()->value()
+                    : trim((string)$rawSol);
+            }
+        }
+    }
+    asort($solutionMap, SORT_NATURAL | SORT_FLAG_CASE);
+    $solutions = [];
+    foreach ($solutionMap as $slug => $text) {
+        $solutions[] = ['text' => $text, 'slug' => $slug];
+    }
 
     $clients = $extractTags(
         $allProjects->pluck('client', null, true)
@@ -163,6 +201,15 @@ return function ($page, $kirby, $site) {
         });
     }
 
+    // Filter projects by solution if active
+    if (!empty($filterSolutionSlugs)) {
+        $resolvedFilterSolSlugs = array_values(array_filter(array_map($resolveSolutionSlug, $filterSolutionSlugs)));
+        $projects = $projects->filter(function($p) use ($resolvedFilterSolSlugs, $resolveSolutionSlug) {
+            $projSols = array_values(array_filter(array_map($resolveSolutionSlug, $p->solutions()->split(','))));
+            return !empty(array_intersect($resolvedFilterSolSlugs, $projSols));
+        });
+    }
+
     // Accent-insensitive normalization helper
     $normalizeText = function($str) {
         return mb_strtolower(Str::ascii(trim((string)$str)));
@@ -177,8 +224,9 @@ return function ($page, $kirby, $site) {
     // 3. Filter ONLY images matching active tags or search
     if ($isFiltered) {
         $normFilterSearch = $normalizeText($filterSearch);
+        $resolvedFilterSolSlugs = array_values(array_filter(array_map($resolveSolutionSlug, $filterSolutionSlugs)));
         $filteredImages = $allImages->filter(function ($image) use (
-            $filterIndustrySlugs, $filterSpaceSlugs, $filterSolutionSlugs, $filterClientSlugs, $filterProductionSlugs, $filterHashSlugs, $filterYearSlugs, $genericSlugs, $filterSearch, $normFilterSearch, $getYear, $normalizeText
+            $filterIndustrySlugs, $filterSpaceSlugs, $resolvedFilterSolSlugs, $filterClientSlugs, $filterProductionSlugs, $filterHashSlugs, $filterYearSlugs, $genericSlugs, $filterSearch, $normFilterSearch, $getYear, $normalizeText, $resolveSolutionSlug, $solutionPagesByKey
         ) {
             $imageIndustries = array_map([Str::class, 'slug'], $image->industry()->split(','));
             $imageSpaces     = array_map([Str::class, 'slug'], $image->space()->split(','));
@@ -187,7 +235,8 @@ return function ($page, $kirby, $site) {
             $parent          = $image->parent();
             $projIndustries  = $parent ? array_map([Str::class, 'slug'], $parent->industry()->split(',')) : [];
             $projSpaces      = $parent ? array_map([Str::class, 'slug'], $parent->space()->split(',')) : [];
-            $projSolutions   = $parent ? array_map([Str::class, 'slug'], $parent->solutions()->split(',')) : [];
+            $projSolutions   = $parent ? array_values(array_filter(array_map($resolveSolutionSlug, $parent->solutions()->split(',')))) : [];
+            $projSolutionTitles = array_map(fn($sl) => isset($solutionPagesByKey[$sl]) ? $solutionPagesByKey[$sl]->title()->value() : $sl, $projSolutions);
             $projProductions = $parent ? array_map([Str::class, 'slug'], $parent->production()->split(',')) : [];
             $projHashes      = $parent ? array_map([Str::class, 'slug'], $parent->hash()->split(',')) : [];
             $projYear        = $getYear($parent);
@@ -201,7 +250,7 @@ return function ($page, $kirby, $site) {
             // Search filter check on image / parent project (accent-insensitive)
             if (!empty($filterSearch)) {
                 $rawHaystack =
-                    ($parent ? $parent->title()->value() . ' ' . $parent->client()->value() . ' ' . $parent->industry()->value() . ' ' . $parent->space()->value() . ' ' . $parent->solutions()->value() . ' ' . $parent->production()->value() . ' ' . $parent->hash()->value() . ' ' . $parent->location()->value() . ' ' . $parent->architect()->value() . ' ' . $parent->intro()->value() . ' ' . ($projYear ?? '') . ' ' : '') .
+                    ($parent ? $parent->title()->value() . ' ' . $parent->client()->value() . ' ' . $parent->industry()->value() . ' ' . $parent->space()->value() . ' ' . implode(' ', $projSolutionTitles) . ' ' . $parent->production()->value() . ' ' . $parent->hash()->value() . ' ' . $parent->location()->value() . ' ' . $parent->architect()->value() . ' ' . $parent->intro()->value() . ' ' . ($projYear ?? '') . ' ' : '') .
                     $image->caption()->value() . ' ' .
                     $image->industry()->value() . ' ' .
                     $image->space()->value() . ' ' .
@@ -222,7 +271,7 @@ return function ($page, $kirby, $site) {
             }
 
             // Solution multiselect
-            if (!empty($filterSolutionSlugs) && empty(array_intersect($filterSolutionSlugs, $allSolutions))) {
+            if (!empty($resolvedFilterSolSlugs) && empty(array_intersect($resolvedFilterSolSlugs, $allSolutions))) {
                 return false;
             }
 

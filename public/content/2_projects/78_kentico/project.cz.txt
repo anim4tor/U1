@@ -3,6 +3,7 @@ Title: Kentico
 ----
 
 Hero: [{"content":{"text":"Kentico","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-kentico","isHidden":false,"type":"heading"},{"content":{"image":["file://qd54ZSbUnrvhCanz"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-kentico","isHidden":false,"type":"cover"},{"content":{"text":"(2013)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-kentico","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://qd54ZSbUnrvhCanz
@@ -10,33 +11,43 @@ Cover: - file://qd54ZSbUnrvhCanz
 ----
 
 Intro: <p>Ryze česká a dnes již nadnárodní softwarová společnost s orientací na webové redakční systémy. Sídlí na ploše 2000 m2 s asi 200 zaměstnanci v administrativní budově Titania v Brně.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Ryze česká a dnes již nadnárodní softwarová společnost s orientací na webové redakční systémy. Sídlí na ploše 2000 m2 s asi 200 zaměstnanci v administrativní budově Titania v Brně.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Na začátku stavby interiéru nás obklopoval železobetonový skelet. Během dvou měsíců jsme dokončili kompletní fit-out ze sádrokartonových příček, atypických konstrukcí, speciálních povrchů, prosklených příček, koberců a designového osvětlení. Ucelený interiér jsme vybavili typovým i atypickým nábytkem a doplnili detailními dekoracemi. Nechybí sleeping boxy, netradiční firemní prádelna, kreativní meetingové a společenské místnosti a hravá zákoutí, včetně dětského koutku. Naše řešení se promítla i do nejmenších detailů, jakými jsou na míru řešené grafické polepy nebo galerie fotografií z pracovního života společnosti. Kentico tak získalo svěží a silnou korporátní identitu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+
 ----
 
 Client: Kentico
+
 ----
 
 Date: 2013-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: Kanceláře, Sleeping boxy, Prádelna, Dětský koutek
+
 ----
 
 Industry: Informační technologie
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Fit-out a refit, Nábytek a vybavení, Projektové řízení, Příčky a prosklené stěny, Podlahy a krytiny, Povrchy a materiály, Vzduchotechnika a chlazení
+Solutions: offices, interior-design, fit-out, furniture, project-management, partitions, flooring, surfaces, air-conditioning
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://52NZcnz3qoCVacMr
 - file://5bIAMT9K8C2XEZSa
 - file://kvH2UoFtBbHqEygA
+
 ----
 
 Meta-title: Kentico, realizace
@@ -54,9 +66,11 @@ Meta-title: Kentico, realizace
 ----
 
 Meta-description: Ryze česká a dnes již nadnárodní softwarová společnost s orientací na webové redakční systémy. Sídlí na ploše 2000 m2 s asi 200 zaměstnanci v administrativní budově Titania v Brně.
+
 ----
 
 Production: Příčky – skleněné nebo standardní, Podlahy – zvýšené podlahy a krytiny, Vzduchotechnika, klimatizace, vytápění
+
 ----
 
 Uuid: v1UPsIk9Hswn3qdn

@@ -3,6 +3,7 @@ Title: Orkán
 ----
 
 Hero: [{"content":{"text":"Orkán","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-orkan","isHidden":false,"type":"heading"},{"content":{"image":["file://WT0jMGT1ykDFWNSo"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-orkan","isHidden":false,"type":"cover"},{"content":{"text":"(2026)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-orkan","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://WT0jMGT1ykDFWNSo
@@ -10,33 +11,43 @@ Cover: - file://WT0jMGT1ykDFWNSo
 ----
 
 Intro: <p>Kanceláře společnosti Orkán vznikly v desátém patře jedné z výškových budov na Šumavské v Brně.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Kanceláře společnosti Orkán vznikly v desátém patře jedné z výškových budov na Šumavské v Brně.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Výrazná modrá, oranžový koberec, světlé dřevo a černé konstrukční prvky. K tomu otevřený výhled na Brno a realizace, na kterou jsme měli pouhé dva týdny.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Dva týdny od realizace k předání","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-4","isHidden":false,"type":"heading"},{"content":{"text":"Krátký termín neměl znamenat provizorní řešení. Během dvou týdnů bylo potřeba sladit výrobu atypického nábytku s typovým vybavením, koordinovat jednotlivé profese, zvládnout montáž a předat hotové kanceláře v podobě, v jaké byly navržené.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Obchod, návrh, projektové vedení, rozpočty i samotná realizace proto běžely souběžně v rámci jednoho týmu. I díky tomu se podařilo kanceláře dokončit a předat v plánovaném termínu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Práce s charakterem budovy","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-7","isHidden":false,"type":"heading"},{"content":{"text":"Černé konstrukční prvky, které jsou součástí budovy, jsme neskrývali. Naopak jsme s nimi pracovali dál a jejich tvar promítli také do polic u barové kuchyňky a části nábytku vyrobeného na míru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"},{"content":{"text":"Společné zázemí dostalo výraznou modrou vycházející z vizuální identity společnosti Orkán. Doplňuje ji oranžový koberec, světlé dřevo a černé prvky, které jednotlivé části interiéru propojují.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-9","isHidden":false,"type":"text"},{"content":{"text":"Typové a atypické řešení v jednom celku","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-10","isHidden":false,"type":"heading"},{"content":{"text":"Pracovní místa jsme vybavili nábytkem Only1. Tam, kde typové řešení nestačilo, jsme ho doplnili prvky vyrobenými na míru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-11","isHidden":false,"type":"text"},{"content":{"text":"Pracovní část, zasedací místnost i společné zázemí díky tomu působí jako jeden celek a zároveň reagují na konkrétní potřeby prostoru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-12","isHidden":false,"type":"text"},{"content":{"text":"Výraznou součástí kanceláří je také jejich poloha. Z desátého patra se interiér otevírá do širokého výhledu na Brno, který prostoru dodává další rozměr.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-13","isHidden":false,"type":"text"},{"content":{"text":"Návrh a realizace U1 space design","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-14","isHidden":false,"type":"heading"},{"content":{"text":"Projekt jsme řešili jako jeden celek od návrhu interiéru a výběru vybavení přes výrobu atypických prvků až po koordinaci realizace a finální předání.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-15","isHidden":false,"type":"text"},{"content":{"text":"Výsledkem jsou kanceláře, které propojují vizuální identitu Orkánu s charakterem samotné budovy a které se podařilo realizovat během dvou týdnů bez kompromisu v návrhu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-16","isHidden":false,"type":"text"},{"content":{"text":"Tým U1","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-17","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p><strong>Andrea Kališová:</strong> obchodní část projektu</p></li><li><p><strong>Veronika Muzikářová:</strong> návrh interiéru</p></li><li><p><strong>Martin Čuhel:</strong> projektové vedení a koordinace realizace</p></li><li><p><strong>Romana Kočková:</strong> business support, rozpočty a objednávky</p></li></ul>","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-l-18","isHidden":false,"type":"list"},{"content":{"text":"Děkujeme celému týmu společnosti Orkán za důvěru a spolupráci, která umožnila zvládnout realizaci v takto krátkém termínu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-19","isHidden":false,"type":"text"}]
+
 ----
 
 Client: ORKÁN plus, s.r.o.
+
 ----
 
 Date: 2026-01-01
+
 ----
 
 Place: Šumavská Tower, Brno
+
 ----
 
 Size: 
+
 ----
 
 Photo: Jan Kudej
+
 ----
 
 Space: Openspace, Fokus zóny, Meeting roomy, Recepce, Lobby
+
 ----
 
 Industry: 
+
 ----
 
-Solutions: Interiér na klíč
+Solutions: offices
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://VGjfMU9ICli7BFUy
 - file://EushK0Jq555SjhJk
 - file://RArmpE3TpShjowhy
+
 ----
 
 Meta-title: Orkán, realizace
@@ -54,9 +66,11 @@ Meta-title: Orkán, realizace
 ----
 
 Meta-description: Kanceláře společnosti Orkán vznikly v desátém patře jedné z výškových budov na Šumavské v Brně.
+
 ----
 
 Team: Andrea Kališová, Veronika Muzikářová, Martin Čuhel, Romana Kočková
+
 ----
 
 Uuid: 3ZbDz8jgCLKyKjU3

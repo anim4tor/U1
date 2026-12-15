@@ -3,6 +3,7 @@ Title: Táckárna, Con Gusto
 ----
 
 Hero: [{"content":{"text":"Táckárna, Con Gusto","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-tackarna-con-gusto","isHidden":false,"type":"heading"},{"content":{"image":["file://hxNeHNh6GtdRDr0t"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-tackarna-con-gusto","isHidden":false,"type":"cover"},{"content":{"text":"(2026)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-tackarna-con-gusto","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://hxNeHNh6GtdRDr0t
@@ -10,33 +11,43 @@ Cover: - file://hxNeHNh6GtdRDr0t
 ----
 
 Intro: <p>Jeden prostor, několik provozů. Od hlavního výdeje přes bistro až po kavárnu.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Jeden prostor, několik provozů. Od hlavního výdeje přes bistro až po kavárnu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"V brněnské Slatině jsme pro Con Gusto Brno realizovali kompletní interiér Táckárny CTP Tuřanka. Jednotlivé části mají rozdílnou funkci i provoz, vizuálně ale tvoří jeden celek.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Světlé dřevo se potkává s několika odstíny zelené, které se opakují na výrazném čtvercovém rastru kolem jednotlivých výdejů. Prostor doplňují velké společné stoly, sezení podél prosklené fasády i klidnější kóje.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Architektonický návrh Studio acht Architects","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-5","isHidden":false,"type":"heading"},{"content":{"text":"Architektonický návrh celého prostoru připravilo Studio acht Architects. Koncept sjednocuje několik různých gastronomických provozů prostřednictvím společného materiálového a barevného jazyka.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Na naší straně na návrh navázal designer František Novák, který jednotlivá řešení průběžně konzultoval s architektkou a převáděl je do technicky proveditelné podoby tak, aby hotový interiér zůstal věrný původní studii.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-7","isHidden":false,"type":"text"},{"content":{"text":"Od studie k funkčnímu provozu","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-8","isHidden":false,"type":"heading"},{"content":{"text":"Součástí dopracování byly například detaily dřevěných obkladů a jejich návazností nebo část gastro ostrůvků. Na podklady gastro projektantů jsme navázali řešením obkladů, míst pro tácy, úložných prostor a kovových regálů pro doplňkový sortiment.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-9","isHidden":false,"type":"text"},{"content":{"text":"Každý prvek musel obstát nejen vizuálně, ale také v každodenním provozu. Návrh, gastro technologie, výroba i montáž proto bylo potřeba řešit jako jeden celek.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-10","isHidden":false,"type":"text"},{"content":{"text":"Kompletní realizace U1 space design","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-11","isHidden":false,"type":"heading"},{"content":{"text":"Naší rolí nebylo pouze technické dopracování detailů. U1 zajišťovalo kompletní realizaci prostoru, koordinaci jednotlivých dodávek, výrobu prvků na míru, montáž i finální dotažení interiéru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-12","isHidden":false,"type":"text"},{"content":{"text":"Právě mezi architektonickou studií a hotovým provozem vzniká řada rozhodnutí, která na výsledných fotografiích nejsou vidět. U Táckárny bylo potřeba propojit architektonický návrh, gastro technologie, výrobní možnosti i každodenní fungování několika provozů v jeden výsledek.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-13","isHidden":false,"type":"text"},{"content":{"text":"Tým U1","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-14","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p><strong>Andrea Kališová:</strong> obchodní část projektu</p></li><li><p><strong>František Novák:</strong> designové a technické dopracování</p></li><li><p><strong>Martin Čuhel:</strong> projektové vedení a koordinace realizace</p></li></ul>","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-l-15","isHidden":false,"type":"list"},{"content":{"text":"Děkujeme týmu Studio acht Architects, týmu Con Gusto Brno, Tomáši Obornému, Monice Piňous Dvořákové a všem, kteří se na projektu podíleli, za spolupráci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-16","isHidden":false,"type":"text"}]
+
 ----
 
 Client: Con Gusto s.r.o.
+
 ----
 
 Date: 2026-01-01
+
 ----
 
 Place: CTP Tuřanka, Brno
+
 ----
 
 Size: 
+
 ----
 
 Photo: Ing. arch. Martina Pitáková
+
 ----
 
 Space: Openspace, Kuchyně, Společné prostory, Bar
+
 ----
 
 Industry: 
+
 ----
 
-Solutions: Interiér na klíč
+Solutions: offices
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://h94yDn9Ec0u5BHBO
 - file://4MG5KX3EVqo0fPuy
 - file://uoXLKZrh9Nsk5n3s
+
 ----
 
 Meta-title: Táckárna, Con Gusto, realizace
@@ -54,9 +66,11 @@ Meta-title: Táckárna, Con Gusto, realizace
 ----
 
 Meta-description: Jeden prostor, několik provozů. Od hlavního výdeje přes bistro až po kavárnu.
+
 ----
 
 Team: Andrea Kališová, František Novák, Martin Čuhel
+
 ----
 
 Uuid: KhkEXOVUFaJiYpPk

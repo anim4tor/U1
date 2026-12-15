@@ -3,6 +3,7 @@ Title: Dekstone přírodní kámen
 ----
 
 Hero: [{"content":{"text":"Dekstone přírodní kámen","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-dekstone-prirodni-kamen","isHidden":false,"type":"heading"},{"content":{"image":["file://117jajnPWAWBKAfJ"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-dekstone-prirodni-kamen","isHidden":false,"type":"cover"},{"content":{"text":"(2022)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-dekstone-prirodni-kamen","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://117jajnPWAWBKAfJ
@@ -10,33 +11,43 @@ Cover: - file://117jajnPWAWBKAfJ
 ----
 
 Intro: <p>Společnost Dekstone přírodní kámen, dováží a distribuuje přírodní kámen z cel é ho svě ta. Kamenn é velkoformátov é dlažby a obklady do interi é ru i exteri é ru, kuchyňsk é desky, parapety, obklady krbů, okrasn é kamenivo atd.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Společnost Dekstone přírodní kámen, dováží a distribuuje přírodní kámen z celého světa. Kamenné velkoformátové dlažby a obklady do interiéru i exteriéru, kuchyňské desky, parapety, obklady krbů, okrasné kamenivo atd.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
+
 ----
 
 Client: Dekstone přírodní kámen s.r.o.
+
 ----
 
 Date: 2022-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: Jan Kuděj
+
 ----
 
 Space: 
+
 ----
 
 Industry: Obchod
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Nábytek na míru, Podlahy a krytiny, Povrchy a materiály, Elektroinstalace a osvětlení
+Solutions: offices, interior-design, furniture, interior-tailoring, flooring, surfaces, electrical
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://MmGJWoCQQ2rWqTIy
 - file://2jxNn9chQmezGp3A
 - file://6jV7uvo0vyduj1Es
+
 ----
 
 Meta-title: Dekstone přírodní kámen, realizace
@@ -54,9 +66,11 @@ Meta-title: Dekstone přírodní kámen, realizace
 ----
 
 Meta-description: Společnost Dekstone přírodní kámen, dováží a distribuuje přírodní kámen z cel é ho svě ta. Kamenn é velkoformátov é dlažby a obklady do interi é ru i exteri é ru, kuchyňsk é desky, parapety, obklady krbů, okrasn é kamenivo atd.
+
 ----
 
 Production: Povrchy a materiály, Podlahy – zvýšené podlahy a krytiny, Elektromontážní práce, AC/DC, strukturovaná kabeláž, regulace, CCTV, AV
+
 ----
 
 Uuid: lZXHmvTVVX8aK5bf

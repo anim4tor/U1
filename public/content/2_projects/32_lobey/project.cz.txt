@@ -3,6 +3,7 @@ Title: LOBEY
 ----
 
 Hero: [{"content":{"text":"LOBEY","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-lobey","isHidden":false,"type":"heading"},{"content":{"image":["file://LEKii5eybCgXm0WI"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-lobey","isHidden":false,"type":"cover"},{"content":{"text":"(2023)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-lobey","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://LEKii5eybCgXm0WI
@@ -10,33 +11,43 @@ Cover: - file://LEKii5eybCgXm0WI
 ----
 
 Intro: <p>LOBEY je česká značka 100% přírodní funkční kosmetiky.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"LOBEY je česká značka 100% přírodní funkční kosmetiky.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Svěží energie a hravá atmosféra.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Interiér prostor v brněnském Spielberk Office Center s nádhernou prostornou terasou a výhledem na město odráží filozofii Lobey včetně rozmanitosti produktů i energii samotných lidí, kteří společnost vytváří.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Celkově Lobey přináší do svých kanceláří svěžest, hravost a pozitivitu, s důrazem na potřeby zaměstnanců a firemní hodnoty, podporující kreativitu, produktivitu a pohodu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Photography: Jan Kuděj","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"}]
+
 ----
 
 Client: LOBEY Laboratories s.r.o.
+
 ----
 
 Date: 2023-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: Kanceláře, Kuchyně
+
 ----
 
 Industry: Průmysl
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Nábytek na míru, Příčky a prosklené stěny, Podlahy a krytiny, Povrchy a materiály, Elektroinstalace a osvětlení
+Solutions: offices, interior-design, furniture, interior-tailoring, partitions, flooring, surfaces, electrical
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://kJCGnw6rjMbtgAos
 - file://dB0gCbxC3Ty1vqKY
 - file://ceMiXEQO8y8rbeHd
+
 ----
 
 Meta-title: LOBEY, realizace
@@ -54,9 +66,11 @@ Meta-title: LOBEY, realizace
 ----
 
 Meta-description: LOBEY je česká značka 100% přírodní funkční kosmetiky.
+
 ----
 
 Production: Only 2, Příčky – skleněné nebo standardní, Podlahy – zvýšené podlahy a krytiny, Elektromontážní práce, AC/DC, strukturovaná kabeláž, regulace, CCTV, AV
+
 ----
 
 Uuid: 6IbDEuBwpbwopSRH

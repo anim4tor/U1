@@ -11,9 +11,11 @@ Cover: - file://zcAJYfbGdhR84qT1
 ----
 
 Intro: <p>Pro Hartmann Rico jsme v jeho firemních prostorách ve dvou etapách modernizovali vstupní halu, recepci, hlavní zasedací místnost a jídelnu.</p>
+
 ----
 
 Details: [{"content":{"text":"Vstupní hala a recepce","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"První etapu jsme věnovali prostorám pro příchod návštěvníků a firemní jednání. Ve vstupní hale a recepci jsme upravili dispoziční řešení a pracovali se světlou barevností a novými materiály. Cílem bylo připravit prostředí pro přijímání obchodních partnerů i další každodenní kontakty.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Vstupní prostory jsme řešili s ohledem na jejich praktickou i reprezentativní funkci. Koncept interiéru pro Hartmann Rico vytvořil Filip Drápal. Určil vizuální směr i materiálové řešení, ze kterých jsme při modernizaci vycházeli. Návrh tak zahrnoval vzhled prostor i jejich uspořádání pro běžné využívání.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"images":["file://tRdyjlV5thqp4XXF","file://TsiKESu1QsILexCl"],"caption":"","ratio":"","crop":"false"},"id":"9778bf3e-8855-4a56-8db0-3c4e944d3b55","isHidden":false,"type":"gallery"},{"content":{"text":"Hlavní zasedací místnost","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-4","isHidden":false,"type":"heading"},{"content":{"text":"Do první etapy patřila také kompletní přestavba hlavní zasedací místnosti. Připravili jsme multifunkční prostor vybavený audiovizuální technikou. Při návrhu jsme se soustředili na akustiku a ergonomii, tedy na podmínky pro jednání i používání samotného vybavení. Zasedací místnost jsme řešili jako samostatnou součást celkové modernizace.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Práce na vstupní hale, recepci a zasedací místnosti spojoval společný vizuální přístup. Každá z těchto částí má odlišnou provozní funkci, od přijetí návštěvníků po firemní jednání. V rámci první etapy jsme proto pracovali s jejich konkrétním využitím i vzájemnou návazností.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"images":["file://zcAJYfbGdhR84qT1","file://xA4f3ime3dnwkGmG"],"caption":"","ratio":"","crop":"false"},"id":"31aa6881-4495-4ad0-a488-73f1ca2d834e","isHidden":false,"type":"gallery"},{"content":{"text":"Zaměstnanecká jídelna","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-7","isHidden":false,"type":"heading"},{"content":{"text":"Druhou etapu jsme zaměřili na stravovací prostory zaměstnanců. Při úpravě jídelny jsme řešili kapacitu a vybírali materiály pro vysokou každodenní zátěž. Vizuální řešení jsme navázali na identitu firmy. Jídelnu jsme pojali také jako místo pro odpočinek a neformální setkávání.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"},{"content":{"text":"Modernizace tak zahrnula zázemí pro zaměstnance i prostory určené návštěvníkům a obchodním partnerům. Rozdělení do dvou etap nám umožnilo věnovat se zvlášť vstupním a jednacím prostorám a následně firemnímu stravování.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-9","isHidden":false,"type":"text"},{"content":{"images":["file://HZ1CIOcsVYDdyXTF","file://xo8oswDyI1uiUCR8"],"caption":"","ratio":"","crop":"false"},"id":"bcced866-e234-41b7-b0f9-9ad406b94e20","isHidden":false,"type":"gallery"},{"content":{"text":"Tým U1","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-10","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p>Andrea Kališová, obchodní část projektu, hlavní partner pro realizaci</p></li><li><p>Filip Drápal, koncept interiéru, vizuální směr a materiály</p></li><li><p>Ladislav Chládek, technická koordinace</p></li><li><p>Romana Kočková, rozpočty, kalkulace a financování</p></li></ul>","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-l-11","isHidden":false,"type":"list"}]
+
 ----
 
 Before: - file://Psf3gmGYvVmA0vnM
@@ -41,12 +43,15 @@ Place:
 ----
 
 Industry: Zdravotnictví
+
 ----
 
-Solutions: Interiér na klíč, Fit-out a refit, Nábytek a vybavení
+Solutions: offices, fit-out, furniture
+
 ----
 
 Space: Recepce, Lobby, Meeting roomy, Kuchyně, Gastro
+
 ----
 
 Production: 

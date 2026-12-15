@@ -3,6 +3,7 @@ Title: Olympia Olomouc
 ----
 
 Hero: [{"content":{"text":"Olympia Olomouc","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-olympia-olomouc","isHidden":false,"type":"heading"},{"content":{"image":["file://JJrCiiKgqfxpq147"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-olympia-olomouc","isHidden":false,"type":"cover"},{"content":{"text":"(2015)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-olympia-olomouc","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://JJrCiiKgqfxpq147
@@ -10,33 +11,43 @@ Cover: - file://JJrCiiKgqfxpq147
 ----
 
 Intro: <p>Zákazníci obchodního centra Olympia Olomouc mají od roku 2004 možnost nakupovat na ploše 32 000 metrů čtverečních v téměř stovce obchodů. Pronajímatelem centra je společnost Centrum Olympia Olomouc, a.s.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Zákazníci obchodního centra Olympia Olomouc mají od roku 2004 možnost nakupovat na ploše 32 000 metrů čtverečních v téměř stovce obchodů. Pronajímatelem centra je společnost Centrum Olympia Olomouc, a.s.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"V roce 2015 Olympia Olomouc prošla transformací a uskutečnila zásadní investice. Spustila provoz nově vybudovaného venkovního hřiště, dětského koutku a modernizovaného food courtu – vše v námi realizovaném fit-outu. Naši designéři v kooperaci s ateliérem K4 vyvinuli kompletní koncept a plány pro tyto prostory. Přeměnili jsme původní food court rustikálního stylu na světlý a vzdušný prostor, který nabízí rozmanité možnosti pro stravování a odpočinek. Projekt se vyznačoval efektivním a rychlým systémem výstavby, jehož návrh pochází od našeho realizačního týmu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+
 ----
 
 Client: Centrum Olympia Olomouc, a.s.
+
 ----
 
 Date: 2015-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: 
+
 ----
 
 Industry: Obchod
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení
+Solutions: offices, interior-design, furniture
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://0DsCtwFqWOtkQ3H6
 - file://ihFZWNvywCDy20a4
 - file://ZWHL7H7P9R0F0Xex
+
 ----
 
 Meta-title: Olympia Olomouc, realizace
@@ -54,6 +66,7 @@ Meta-title: Olympia Olomouc, realizace
 ----
 
 Meta-description: Zákazníci obchodního centra Olympia Olomouc mají od roku 2004 možnost nakupovat na ploše 32 000 metrů čtverečních v téměř stovce obchodů. Pronajímatelem centra je společnost Centrum Olympia Olomouc, a.s.
+
 ----
 
 Uuid: MM3h7s3lSoQfjFh3

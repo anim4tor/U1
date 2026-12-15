@@ -3,6 +3,7 @@ Title: Evala
 ----
 
 Hero: [{"content":{"text":"Evala","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-evala","isHidden":false,"type":"heading"},{"content":{"image":["file://xZ4xovakWiyX4iNV"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-evala","isHidden":false,"type":"cover"},{"content":{"text":"(2024)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-evala","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://xZ4xovakWiyX4iNV
@@ -10,33 +11,43 @@ Cover: - file://xZ4xovakWiyX4iNV
 ----
 
 Intro: <p>Evala je nový účetní software pro účetní kanceláře vyvíjený společností Seyfor. Jejich vizí je přenést účetnictví do 21. století a nabídnout účetním nástroj, který eliminuje nutnost integrace a usnadní každodenní práci. Cílem je, aby jejich software byl rychlý, intuitivní a automatizovaný, čímž šetří čas zákazníkům.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Evala je nový účetní software pro účetní kanceláře vyvíjený společností Seyfor. Jejich vizí je přenést účetnictví do 21. století a nabídnout účetním nástroj, který eliminuje nutnost integrace a usnadní každodenní práci. Cílem je, aby jejich software byl rychlý, intuitivní a automatizovaný, čímž šetří čas zákazníkům.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"V rámci designu prostor nových kanceláří, do kterých se stěhoval tým stojící za Evalou, jsme kladli důraz na moderní, ale zároveň pohodlné a inspirativní prostředí, které podpoří pracovní kulturu zaměřenou na rychlost, efektivitu a inovaci. Tento nový interiér je tak příkladem propojení vizí Evaly a jejího cíle posunout svět účetnictví vpřed.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Zbrusu nový kancelářský prostor nejenže odráží hodnoty společnosti Seyfor, ale také vytváří prostředí podporující kreativitu, spolupráci a pohodu zaměstnanců.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Hlavním cílem při návrhu nového interiéru bylo vytvoření prostředí, které připomíná pohodu domova a klidné prostředí přírody. Proto jsme zvolili koncept, který kombinuje růžové tóny – symbolizující firemní barvy – s bohatou zelení, která vnáší do prostoru atmosféru \"rajské zahrady\". Tento design nejen podporuje kreativní myšlení, ale také poskytuje zaměstnancům pohodlné a inspirativní místo pro práci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Dominantním prvkem interiéru je centrální prostor určený pro setkávání a neformální jednání. Tento prostor je jedinečný díky zavěšené zeleni, která tvoří součást podhledu. Takto konceptualizovaný prostor působí jako \"oáza klidu\" uprostřed dynamického pracovního prostředí, čímž podporuje komunikaci, sdílení nápadů a kreativní spolupráci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Prostor byl doplněn o velkou neformální zasedací místnost, jejíž dominantou je pódiové uspořádání. Toto místo poskytuje flexibilní a inspirativní prostředí pro prezentace, školení nebo týmové brainstormingy. Je navrženo tak, aby podporovalo interakci a otevřenou komunikaci mezi jednotlivými členy týmu i externími návštěvníky.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-7","isHidden":false,"type":"text"},{"content":{"text":"Nový interiér je ukázkou moderního přístupu k designu pracovních prostor, který spojuje estetičnost s funkčností. Vytvoření prostředí, které evokuje přírodní klid a domáckou atmosféru, podporuje týmovou spolupráci a kreativitu. Evala tímto krokem nejenom posiluje svou firemní kulturu, ale také poskytuje svým zaměstnancům ideální podmínky pro úspěšnou práci na inovacích, které mění obor účetnictví.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"}]
+
 ----
 
 Client: Seyfor - Evala
+
 ----
 
 Date: 2024-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: Openspace, Meeting roomy, Kanceláře, Kuchyně
+
 ----
 
 Industry: Informační technologie
+
 ----
 
-Solutions: Interiér na klíč, Fit-out a refit
+Solutions: offices, fit-out
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://6M35EFSgYtCsJpdI
 - file://pxw2BvKuaxU8MwOx
 - file://k5EEtkB73wbc4yb8
+
 ----
 
 Meta-title: Evala, realizace
@@ -54,6 +66,7 @@ Meta-title: Evala, realizace
 ----
 
 Meta-description: Evala je nový účetní software pro účetní kanceláře vyvíjený společností Seyfor. Jejich vizí je přenést účetnictví do 21. století a nabídnout účetním nástroj, který eliminuje nutnost integrace a usnadní každodenní práci. Cílem je, aby jejich software byl rychlý, intuitivní a automatizovaný, čímž šetří čas zákazníkům.
+
 ----
 
 Uuid: LSL2vzlwQNoDhHRc

@@ -3,6 +3,7 @@ Title: J.K. FOOD
 ----
 
 Hero: [{"content":{"text":"J.K. FOOD","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-jk-food","isHidden":false,"type":"heading"},{"content":{"image":["file://ZX4uHkMMbKAkRDmK"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-jk-food","isHidden":false,"type":"cover"},{"content":{"text":"(2017)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-jk-food","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://ZX4uHkMMbKAkRDmK
@@ -10,33 +11,43 @@ Cover: - file://ZX4uHkMMbKAkRDmK
 ----
 
 Intro: <p>J. K. FOOD je česká rodinná firma, která se specializuje na výrobu dehydratovaných potravin, koření, kořenících směsí, sušené zeleniny a hub. Své sídlo má ve Větřkovicích ve Slezsku.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"J. K. FOOD je česká rodinná firma, která se specializuje na výrobu dehydratovaných potravin, koření, kořenících směsí, sušené zeleniny a hub. Své sídlo má ve Větřkovicích ve Slezsku.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"K nově vybudovanému výrobnímu závodu ve Větřkovicích přibyla také administrativní budova se sídlem vedení společnosti. Díky naší práci má třicítka zaměstnanců svá pohodlná kancelářská místa. Trochu odpočinku si můžou dopřát v barevných relax zónách nebo trávit polední pauzu v jídelně. Právě tam jsme volili přírodní vzory a design tak, aby ladil s firemní kulturou a zaměřením společnosti.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Z naší dílny jsou zároveň nové zasedací místnosti pro školení obchodníků. Mimo jiné slouží pro prezentaci produktů klientům a obchodním partnerům. Nový interiér dostaly specializované laboratoře pro vývoj a testování produktů, které firma chce uvést na trh.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
+
 ----
 
 Client: J.K. FOOD
+
 ----
 
 Date: 2017-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: Kanceláře
+
 ----
 
 Industry: Průmysl
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Nábytek na míru, Příčky a prosklené stěny
+Solutions: offices, interior-design, furniture, interior-tailoring, partitions
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://YzRnZAKpLCLNgSJ6
 - file://zRW8vwYiCNS7dwRp
 - file://qL5u7Pa6aPU5IMWS
+
 ----
 
 Meta-title: J.K. FOOD, realizace
@@ -54,9 +66,11 @@ Meta-title: J.K. FOOD, realizace
 ----
 
 Meta-description: J. K. FOOD je česká rodinná firma, která se specializuje na výrobu dehydratovaných potravin, koření, kořenících směsí, sušené zeleniny a hub. Své sídlo má ve Větřkovicích ve Slezsku.
+
 ----
 
 Production: Only 1, Příčky – skleněné nebo standardní
+
 ----
 
 Uuid: RSvWIOiTaYWQ1BjQ

@@ -3,6 +3,7 @@ Title: Kentico
 ----
 
 Hero: [{"content":{"text":"Kentico","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-kentico-2017","isHidden":false,"type":"heading"},{"content":{"image":["file://9qVdN9My78WTMLO4"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-kentico-2017","isHidden":false,"type":"cover"},{"content":{"text":"(2017)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-kentico-2017","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://9qVdN9My78WTMLO4
@@ -10,33 +11,43 @@ Cover: - file://9qVdN9My78WTMLO4
 ----
 
 Intro: <p>Česká IT firma s pobočkami v USA, Austrálii a Velké Británii. Lídr světového trhu komplexních řešení pro online marketing a náš dlouholetý klient.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Česká IT firma s pobočkami v USA, Austrálii a Velké Británii. Lídr světového trhu komplexních řešení pro online marketing a náš dlouholetý klient.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Ve chvíli, kdy se Kentico rozšiřovalo, si firma pro návrh designu interiéru nových prostor opět vybrala U1. Kanceláře pro devadesátku zaměstnanců v budově brněnského Titania jsme přetvořili na pohodlná pracovní místa – díky stolům z naší řady ONLY 1, s nimiž lze pracovní plochu flexibilně přizpůsobovat aktuálním potřebám týmů.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Společné prostory, jídelní kout, relaxační zóny, sleeping a phone boxy pro video konference obklopují mechové stěny. Přírodní vzhled doplňuje dřevěný motiv. Ten nechybí ani v reprezentačních místnostech, do nějž jsme zvolili atypický dřevěný nábytek.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Živost a neotřelost celému prostoru pak dodávají kresby počítačových hrdinů na skleněných příčkách, kteří definují jednotlivé pracovní skupiny, ale i odvážnou firemní identity.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"}]
+
 ----
 
 Client: Kentico
+
 ----
 
 Date: 2017-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: Fokus zóny, Meeting roomy, Kanceláře, Kuchyně, Sleeping boxy
+
 ----
 
 Industry: Informační technologie
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Nábytek na míru, Příčky a prosklené stěny, Podlahy a krytiny, Povrchy a materiály
+Solutions: offices, interior-design, interior-tailoring, partitions, flooring, surfaces
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://kBseAEjnX1c22bH9
 - file://tYNwdtb594a6Fxz2
 - file://oAr0HZCNfrIFfGsr
+
 ----
 
 Meta-title: Kentico, realizace
@@ -54,9 +66,11 @@ Meta-title: Kentico, realizace
 ----
 
 Meta-description: Česká IT firma s pobočkami v USA, Austrálii a Velké Británii. Lídr světového trhu komplexních řešení pro online marketing a náš dlouholetý klient.
+
 ----
 
 Production: Povrchy a materiály, Only 1, Příčky – skleněné nebo standardní, Podlahy – zvýšené podlahy a krytiny
+
 ----
 
 Uuid: 9VxRAg8OBznKtimw

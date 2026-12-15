@@ -3,6 +3,7 @@ Title: Gradior Tech
 ----
 
 Hero: [{"content":{"text":"Gradior Tech","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-gradior-tech","isHidden":false,"type":"heading"},{"content":{"image":["file://uhE2CkgeSn1vMOcT"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-gradior-tech","isHidden":false,"type":"cover"},{"content":{"text":"(2019)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-gradior-tech","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://uhE2CkgeSn1vMOcT
@@ -10,33 +11,43 @@ Cover: - file://uhE2CkgeSn1vMOcT
 ----
 
 Intro: <p>Společnost Gradior Tech je, vzhledem k předmětu svého podnikání, zaměřena na technické řešení pro kreativní prostředí. Podobně tedy znělo i zadání pro návrh jejich interiéru – čistý, technický styl s důrazem na originální detaily. Výsledné řešení interiéru vychází z tohoto zadání, z výrazných firemních barev a moderního konceptu nové budovy.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Společnost Gradior Tech je, vzhledem k předmětu svého podnikání, zaměřena na technické řešení pro kreativní prostředí. Podobně tedy znělo i zadání pro návrh jejich interiéru – čistý, technický styl s důrazem na originální detaily. Výsledné řešení interiéru vychází z tohoto zadání, z výrazných firemních barev a moderního konceptu nové budovy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Žádný navržený prvek zde není navíc. Celý interiér je řešen přísně technicky, jen oblečen do hravého a přívětivého designu s důrazem na detail. Hlavním vizuálním prvkem interiéru jsou kontrasty žluté a černé barvy, které se prolínají celým prostorem. Přívětivé a útulné nastavení dodávají interiéru dřevěné prvky a interiérové rostliny.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+
 ----
 
 Client: Gradior Tech a.s.
+
 ----
 
 Date: 2019-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: Kanceláře
+
 ----
 
 Industry: 
+
 ----
 
-Solutions: Interiér na klíč, Nábytek a vybavení, Nábytek na míru, Povrchy a materiály
+Solutions: offices, furniture, interior-tailoring, surfaces
+
 ----
 
 Gallery:
@@ -46,6 +57,7 @@ Gallery:
 - file://Laa0SjqvEOamecVY
 - file://kfNKFOiVpgvwE3aR
 - file://bRiV8OCy3394zmzh
+
 ----
 
 Meta-title: Gradior Tech, realizace
@@ -53,9 +65,11 @@ Meta-title: Gradior Tech, realizace
 ----
 
 Meta-description: Společnost Gradior Tech je, vzhledem k předmětu svého podnikání, zaměřena na technické řešení pro kreativní prostředí. Podobně tedy znělo i zadání pro návrh jejich interiéru – čistý, technický styl s důrazem na originální detaily. Výsledné řešení interiéru vychází z tohoto zadání, z výrazných firemních barev a moderního konceptu nové budovy.
+
 ----
 
 Production: Only 1, Povrchy a materiály
+
 ----
 
 Uuid: jAgKJAvOUAZCDbo6

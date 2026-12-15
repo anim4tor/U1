@@ -3,6 +3,7 @@ Title: Smurfit Westrock, 1. etapa
 ----
 
 Hero: [{"content":{"text":"Smurfit Westrock, 1. etapa","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-smurfit-westrock-1-etapa","isHidden":false,"type":"heading"},{"content":{"image":["file://hkhEXZkgFRYcy5mi"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-smurfit-westrock-1-etapa","isHidden":false,"type":"cover"},{"content":{"text":"(2024)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-smurfit-westrock-1-etapa","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://hkhEXZkgFRYcy5mi
@@ -10,33 +11,43 @@ Cover: - file://hkhEXZkgFRYcy5mi
 ----
 
 Intro: <p>Společnost Smurfit Kappa se rozhodla rekonstruovat kancelářské prostory své kartonáže ve slezských Žimrovicích, nedaleko Opavy. Zaměstnance i klienty zaujme naše unikátní designové řešení, které využívá prvků spojených s podnikáním společnosti a zachovává původní prvky budovy ze 70. let. První část realizace, která začala na začátku roku 2024, je nyní u konce.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Společnost Smurfit Kappa se rozhodla rekonstruovat kancelářské prostory své kartonáže ve slezských Žimrovicích, nedaleko Opavy. Zaměstnance i klienty zaujme naše unikátní designové řešení, které využívá prvků spojených s podnikáním společnosti a zachovává původní prvky budovy ze 70. let. První část realizace, která začala na začátku roku 2024, je nyní u konce.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Ústředním prvkem designu nových kanceláří jsou papírové dutinky, které Smurfit Kappa používá k navíjení papíru. Využití těchto tubusů pak skvěle slouží nejen akustickému účelu, ale i jako propojení pracovního prostředí s firemní identitou. Firma dutinky sama vyrobila, dodala a jejich použití bylo testováno s týmem obalových designérů.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"V budově jsme zachovali původní prvky ze 70. Let, mezi které patří například nevšedně odhalené betonové nosníky.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Celá budova těží ze svého brutalistního původu maximum. Díky otevření prostoru a jeho propojení s vnějším prostředím kolem papírny a kanceláří jsme ale zmírnili původní důraznou architekturu a umožnili prostoru naplno plnit funkci výkonné kanceláře pro ekonomické a IT oddělení firmy. Přiznané původní prvky dodávají autentičnost a napojení na dlouhou historii budovy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Prvkem který stojí za zmínku je okno, které slouží jako “živý obraz” přímo ve vstupní části prostoru. Každý se tak může podívat na okolní přírodu a hlavně řeku, která papírnu od jejího založení zásobila vodou. Přívodní Weisshuhnův kanál je dnes národní technickou památkou.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Celá kancelář působí otevřeným, světlým dojmem a hojně využívá denního světla a propojení s exteriérem. Zaměstnancům nabídne výhledy, inspiraci, ale i kvalitní pracovní místa díky nábytku Only1 s promyšleným designem.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-7","isHidden":false,"type":"text"}]
+
 ----
 
 Client: Smurfit Kappa
+
 ----
 
 Date: 2024-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: Kanceláře, Kuchyně
+
 ----
 
 Industry: Průmysl
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Nábytek na míru, Stropy a akustické podhledy, Podlahy a krytiny, Povrchy a materiály
+Solutions: offices, interior-design, furniture, interior-tailoring, ceilings, flooring, surfaces
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://AQyIeJ5PSc18sHGS
 - file://ZSmI2I2GSLwLkIQU
 - file://Dozfyl8s4Q3WD6kF
+
 ----
 
 Meta-title: Smurfit Westrock, 1. etapa, realizace
@@ -54,9 +66,11 @@ Meta-title: Smurfit Westrock, 1. etapa, realizace
 ----
 
 Meta-description: Společnost Smurfit Kappa se rozhodla rekonstruovat kancelářské prostory své kartonáže ve slezských Žimrovicích, nedaleko Opavy. Zaměstnance i klienty zaujme naše unikátní designové řešení, které využívá prvků spojených s podnikáním společnosti a zachovává původní prvky budovy ze 70. let. První část realizace, která začala na začátku roku 2024, je nyní u konce.
+
 ----
 
 Production: Only 1, Práce na úpravách/vybavení, Podlahy – zvýšené podlahy a krytiny, Stropy
+
 ----
 
 Uuid: fL3d2ouHL9GUleHb

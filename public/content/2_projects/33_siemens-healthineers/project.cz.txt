@@ -3,6 +3,7 @@ Title: SIEMENS Healthineers
 ----
 
 Hero: [{"content":{"text":"SIEMENS Healthineers","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-siemens-healthineers","isHidden":false,"type":"heading"},{"content":{"image":["file://81z6IkA1Ns0OItuv"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-siemens-healthineers","isHidden":false,"type":"cover"},{"content":{"text":"(2022)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-siemens-healthineers","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://81z6IkA1Ns0OItuv
@@ -10,33 +11,43 @@ Cover: - file://81z6IkA1Ns0OItuv
 ----
 
 Intro: <p>Siemens Healthineers je součástí německého konglomerátu Siemens, vyrábějící zdravotnick é prostředky.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Siemens Healthineers je součástí německého konglomerátu Siemens, vyrábějící zdravotnické prostředky.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Na konci roku 2022 jsme asistovali Siemens Healthineers s přesunem do nového sídla v Technologickém parku v Brně. Vzhledem k povaze podnikání společnosti zaměřené na zdravotnické potřeby bylo klíčové začlenit do kancelářských prostor i rozsáhlé skladovací plochy pro přístroje a pomůcky.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"V přední části budovy jsme do dvou pater umístili uzavřenější kanceláře, za nimiž následují skladovací prostory.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Barevnost interiéru vychází z firemních barev – modré, bílé a oranžové.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Jméno realizace: Siemens Healthineers","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Město realizace: Brno","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-7","isHidden":false,"type":"text"},{"content":{"text":"Autor: Ing. arch. Monika Kubíková","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"},{"content":{"text":"Rok realizace: 2022","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-9","isHidden":false,"type":"text"}]
+
 ----
 
 Client: SIEMENS Healthineers
+
 ----
 
 Date: 2022-01-01
+
 ----
 
 Place: Brno
+
 ----
 
 Size: 
+
 ----
 
 Photo: Jan Kuděj
+
 ----
 
 Space: Meeting roomy, Kanceláře
+
 ----
 
 Industry: Průmysl
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Fit-out a refit, Příčky a prosklené stěny, Stropy a akustické podhledy, Povrchy a materiály
+Solutions: offices, interior-design, fit-out, partitions, ceilings, surfaces
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://55VLg8XVvQck1Tlz
 - file://MBoWUxqFbXwvdk2C
 - file://VEfHozq4cTRB34Is
+
 ----
 
 Meta-title: SIEMENS Healthineers, realizace
@@ -54,9 +66,11 @@ Meta-title: SIEMENS Healthineers, realizace
 ----
 
 Meta-description: Siemens Healthineers je součástí německého konglomerátu Siemens, vyrábějící zdravotnick é prostředky.
+
 ----
 
 Production: Stropy, Příčky – skleněné nebo standardní, Povrchy a materiály
+
 ----
 
 Uuid: U2DFAAyOBSv1wqZH

@@ -3,6 +3,7 @@ Title: SOLITEA BRNO
 ----
 
 Hero: [{"content":{"text":"SOLITEA BRNO","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-solitea-brno","isHidden":false,"type":"heading"},{"content":{"image":["file://9q7RT5UKTv7Zwy59"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-solitea-brno","isHidden":false,"type":"cover"},{"content":{"text":"(2020)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-solitea-brno","isHidden":false,"type":"text"}]
+
 ----
 
 Cover: - file://9q7RT5UKTv7Zwy59
@@ -10,33 +11,43 @@ Cover: - file://9q7RT5UKTv7Zwy59
 ----
 
 Intro: <p>Společnost Solitea, vyvíjí software, který pomáhá živnostníkům, firmám, korporací m a ve řejný m instituc ím lépe zvládat povinnosti spojen é s legislativou a každodenní pracovní agendou.</p>
+
 ----
 
 Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Společnost Solitea, vyvíjí software, který pomáhá živnostníkům, firmám, korporacím a veřejným institucím lépe zvládat povinnosti spojené s legislativou a každodenní pracovní agendou.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Fúze společnosti si vyžádala vytvoření prostor odpovídajících novým požadavkům firmy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Tvarové řešení mobiliáře podtrhuje černá barva ve snaze nerozptylovat uživatele prostoru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
+
 ----
 
 Client: Solitea a.s.
+
 ----
 
 Date: 2020-01-01
+
 ----
 
 Place: 
+
 ----
 
 Size: 
+
 ----
 
 Photo: 
+
 ----
 
 Space: Kanceláře
+
 ----
 
 Industry: Informační technologie
+
 ----
 
-Solutions: Interiér na klíč, Návrh interiéru, Fit-out a refit, Nábytek a vybavení, Nábytek na míru, Příčky a prosklené stěny, Stropy a akustické podhledy, Podlahy a krytiny, Povrchy a materiály
+Solutions: offices, interior-design, fit-out, furniture, interior-tailoring, partitions, ceilings, flooring, surfaces
+
 ----
 
 Gallery:
@@ -47,6 +58,7 @@ Gallery:
 - file://z3OFLLHSkQEd4Bd4
 - file://QE6UqtQlnbQBSoNm
 - file://cWE36EdLApxC6SP4
+
 ----
 
 Meta-title: SOLITEA BRNO, realizace
@@ -54,9 +66,11 @@ Meta-title: SOLITEA BRNO, realizace
 ----
 
 Meta-description: Společnost Solitea, vyvíjí software, který pomáhá živnostníkům, firmám, korporací m a ve řejný m instituc ím lépe zvládat povinnosti spojen é s legislativou a každodenní pracovní agendou.
+
 ----
 
 Production: Only 1, Podlahy – zvýšené podlahy a krytiny, Povrchy a materiály, Stropy, Příčky – skleněné nebo standardní
+
 ----
 
 Uuid: M2AHi2LxCr03Eygh
