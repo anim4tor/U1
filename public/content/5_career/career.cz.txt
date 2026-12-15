@@ -10,7 +10,7 @@ Slug: career
 
 ----
 
-Hero: [{"content":{"text":"Kariéra v U1","level":"h1","mod":"xs","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"b184f43d-31ab-419a-8c6c-0430dbdf4156","isHidden":false,"type":"heading"},{"content":{"text":"U nás se potkává návrh interiéru, stavba a projektové řízení.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"3ff9902c-8a26-481b-b274-80976cc59bcd","isHidden":false,"type":"text"},{"content":{"href":"page://VdrNcpDJpzhLQIxA","target":"false","label":"Volné pozice","counter":["page://VdrNcpDJpzhLQIxA"],"theme":"invert-ghost","hover":"invert","size":"default","icon":"arrow-right","hasreveal":"true","bid":"","attr":"","css":"","node":""},"id":"e74109fd-5569-469b-bc56-18bf9bed5be2","isHidden":true,"type":"button"},{"content":{"image":["file://rKxIYd1om9PSKV7H"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"overlay__bottom","href":"","target":"false","node":""},"id":"5b02c2ca-0422-40b4-b898-9db7469f43ce","isHidden":false,"type":"cover"}]
+Hero: [{"content":{"text":"Kariéra v U1","level":"h1","mod":"xs","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"b184f43d-31ab-419a-8c6c-0430dbdf4156","isHidden":false,"type":"heading"},{"content":{"text":"Navrhujeme, stavíme a vybavujeme kanceláře i další komerční interiéry. Poznejte role lidí, kteří je v U1 připravují a realizují.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"3ff9902c-8a26-481b-b274-80976cc59bcd","isHidden":false,"type":"text"},{"content":{"href":"page://9a41hc2Jz9NaZ0SH","target":"false","label":"Pozice v U1","counter":[],"theme":"invert-ghost","hover":"invert","size":"default","icon":"arrow-right","hasreveal":"true","bid":"","attr":"","css":"","node":""},"id":"e74109fd-5569-469b-bc56-18bf9bed5be2","isHidden":true,"type":"button"},{"content":{"image":["file://rKxIYd1om9PSKV7H"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"overlay__bottom","href":"","target":"false","node":""},"id":"5b02c2ca-0422-40b4-b898-9db7469f43ce","isHidden":false,"type":"cover"}]
 
 ----
 
@@ -102,11 +102,11 @@ Projects:
 
 ----
 
-Positionsheading: Volné pozice
+Positionsheading: Pozice v U1
 
 ----
 
-Positionssubtitle: Vhodnou pozici nevidíte? Pošlete nám životopis na hr@u1.cz.
+Positionssubtitle: Prohlédněte si náplň jednotlivých rolí. O aktuálních možnostech spolupráce vám řekneme na hr@u1.cz.
 
 ----
 
@@ -115,26 +115,26 @@ Positionslist:
 - 
   title: Projektový manažer
   location: Brno · plný úvazek
-  url: /kariera/positions/project-manager
+  url: /career/project-manager
 - 
   title: >
     Rozpočtář stavební části
     interiéru
   location: Brno
   url: >
-    /kariera/positions/rozpoctar-stavebni-casti-interieru
+    /career/rozpoctar-stavebni-casti-interieru
 - 
   title: Obchodní manažer
   location: Brno
-  url: /kariera/positions/obchodni-manazer
+  url: /career/obchodni-manazer
 - 
   title: Kalkulant interiérů
   location: Brno
-  url: /kariera/positions/kalkulant-interieru
+  url: /career/kalkulant-interieru
 - 
   title: Designér
   location: Brno
-  url: /kariera/positions/designer
+  url: /career/designer
 
 ----
 
@@ -312,11 +312,11 @@ Floatingctabuttontext: Mám zájem o pozici
 
 ----
 
-Meta-description: 
+Meta-description: Poznejte práci v U1 Space Design. Projektové řízení, rozpočty, obchod, kalkulace vybavení a design komerčních interiérů v Brně.
 
 ----
 
-Meta-title: 
+Meta-title: Kariéra v architektuře a realizaci 
 
 ----
 
