@@ -7,14 +7,47 @@ columns:
         label: Nadpis sekce
         type: text
         default: Pro koho pracujeme
+        width: 1/2
+      clientsTheme:
+        label: Vzhled pásu
+        type: select
+        default: dark
+        options:
+          dark: Tmavý (černé pozadí, světlá loga)
+          invert: Bílý (světlé pozadí, tmavá loga)
+          light: Teplý světlý (béžové pozadí, tmavá loga)
+        width: 1/2
+      clientsSpeed:
+        label: Rychlost posunu (sekundy na 1 cyklus)
+        type: number
+        default: 44
+        min: 15
+        max: 120
+        step: 1
+        help: Vyšší číslo = pomalejší, klidnější posun (doporučeno 40–50 s).
+        width: 1/2
+      clientsShowPause:
+        label: Ovládání posunu (Play / Pause)
+        type: toggle
+        default: true
+        text:
+          - "Skryto"
+          - "Zobrazit tlačítko pauzy"
+        width: 1/2
+
       clients:
-        label: Seznam klientů
+        label: Seznam klientů (pořadí v carouselu)
         type: structure
         columns:
           logo:
-            width: 1/4
+            label: Logo
+            width: 1/5
           name:
-            width: 3/4
+            label: Klient
+            width: 2/5
+          filterMode:
+            label: Zobrazení loga
+            width: 2/5
         fields:
           name:
             label: Název klienta
@@ -22,7 +55,7 @@ columns:
             required: true
             width: 1/2
           logo:
-            label: Logo klienta
+            label: Logo klienta (SVG / PNG / WebP)
             type: files
             max: 1
             multiple: false
@@ -32,6 +65,15 @@ columns:
               cover: false
               back: white
             width: 1/2
+          filterMode:
+            label: Barevné podání loga v pásu
+            type: select
+            default: auto
+            options:
+              auto: Automaticky (jednobarevné podle pozadí)
+              grayscale: Odstíny šedi (vhodné pro plná/barevná loga na tmavém pozadí)
+              original: Původní barvy bez filtru
+            help: Pokud logo na tmavém pozadí tvoří bílý obdélník, přepněte na „Odstíny šedi“.
   - width: 1/3
     sections:
       logos:
@@ -42,4 +84,3 @@ columns:
         image:
           cover: false
           back: white
-

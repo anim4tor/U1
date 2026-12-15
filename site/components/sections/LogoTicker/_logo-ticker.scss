@@ -1,0 +1,199 @@
+/* ==========================================================================
+   LogoTicker Band (Pro koho pracujeme / Napsali o nás)
+   Inspirováno klientským návrhem v66/homepage-v25, plně integrováno do U1 témat
+   ========================================================================== */
+.logo-ticker-band {
+  position: relative;
+  overflow: hidden;
+  padding-block: calc(2.5 * var(--u, 1.389vw));
+  background: var(--background);
+  color: var(--color);
+
+  &[theme="invert"] {
+    border-top: 1px solid rgba(21, 19, 20, 0.08);
+    border-bottom: 1px solid rgba(21, 19, 20, 0.08);
+  }
+}
+
+.logo-ticker-band__grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: center;
+  gap: var(--gap, calc(2 * var(--u, 1.389vw)));
+}
+
+.logo-ticker-band__head {
+  grid-column: 1 / 4;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.logo-ticker-band__label {
+  opacity: 0.65;
+  white-space: nowrap;
+}
+
+.logo-ticker-band__toggle {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  color: inherit;
+  opacity: 0.6;
+  background: transparent;
+  cursor: pointer;
+  font: 600 0.78rem/1 sans-serif;
+  transition: opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+    border-color: var(--color-acc, #ED1359);
+    background: var(--color-acc, #ED1359);
+    color: #fff;
+    outline: none;
+  }
+}
+
+.logo-ticker-band__viewport {
+  grid-column: 4 / 13;
+  min-width: 0;
+  overflow: hidden;
+  container-type: inline-size;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 2rem, #000 calc(100% - 2rem), transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 2rem, #000 calc(100% - 2rem), transparent);
+}
+
+.logo-ticker-band__track {
+  display: flex;
+  width: max-content;
+  animation: u1LogoTickerLoop var(--ticker-duration, 44s) linear infinite;
+  will-change: transform;
+}
+
+.logo-ticker-band.is-paused .logo-ticker-band__track,
+.logo-ticker-band:has(.logo-ticker-band__toggle[aria-pressed="true"]) .logo-ticker-band__track {
+  animation-play-state: paused;
+}
+
+.logo-ticker-band__group {
+  --logo-gap: clamp(24px, 2.8vw, 52px);
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-around;
+  min-width: 100cqw;
+  box-sizing: border-box;
+  gap: var(--logo-gap);
+  padding-inline: calc(var(--logo-gap) / 2);
+}
+
+.logo-ticker-band__item {
+  flex: none;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    display: block;
+    flex: none;
+    width: clamp(125px, 10.5vw, 160px);
+    height: clamp(50px, 5vw, 70px);
+    object-fit: contain;
+    filter: grayscale(1);
+    opacity: 0.88;
+    transition: opacity 0.25s ease, filter 0.25s ease;
+  }
+
+  img[data-filter="original"] {
+    filter: none;
+    opacity: 1;
+  }
+
+  &:hover img {
+    opacity: 1;
+  }
+}
+
+/* Tmavé pozadí: bílá monochromatická loga + jemný grayscale pro plná loga */
+.logo-ticker-band[theme="dark"] {
+  .logo-ticker-band__label {
+    color: rgba(255, 255, 255, 0.65);
+    opacity: 1;
+  }
+
+  .logo-ticker-band__item img[data-filter="auto"] {
+    filter: brightness(0) invert(1);
+    opacity: 0.9;
+  }
+
+  .logo-ticker-band__item img[data-filter="grayscale"] {
+    filter: grayscale(1) brightness(1.35);
+    opacity: 0.92;
+  }
+
+  .logo-ticker-band__item:hover img {
+    opacity: 1;
+  }
+}
+
+@keyframes u1LogoTickerLoop {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (max-width: 768px) {
+  .logo-ticker-band {
+    padding-block: calc(2 * var(--u, 14px));
+  }
+
+  .logo-ticker-band__grid {
+    gap: 1.25rem;
+  }
+
+  .logo-ticker-band__head,
+  .logo-ticker-band__viewport {
+    grid-column: 1 / -1;
+  }
+
+  .logo-ticker-band__item img {
+    width: clamp(105px, 28vw, 140px);
+    height: clamp(42px, 11vw, 56px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-ticker-band__viewport {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .logo-ticker-band__track {
+    animation: none;
+    width: auto;
+  }
+
+  .logo-ticker-band__group {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    min-width: 0;
+    width: 100%;
+    padding-inline: 0;
+  }
+
+  .logo-ticker-band__group[aria-hidden="true"],
+  .logo-ticker-band__toggle {
+    display: none;
+  }
+}

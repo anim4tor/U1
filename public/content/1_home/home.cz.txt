@@ -391,6 +391,18 @@ Recognitionheading: Napsali o nás
 
 ----
 
+Recognitiontheme: invert
+
+----
+
+Recognitionspeed: 44
+
+----
+
+Recognitionshowpause: true
+
+----
+
 Recognitionlogos:
 
 - file://3VM8ijIBEvTJ4uZJ

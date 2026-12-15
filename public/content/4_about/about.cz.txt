@@ -153,52 +153,75 @@ Clientsheading: Pro koho pracujeme
 
 ----
 
+Clientstheme: dark
+
+----
+
+Clientsspeed: 44
+
+----
+
+Clientsshowpause: true
+
+----
+
 Clients:
 
 - 
   name: Kapitol
   logo:
     - file://moaOyIvHoRhLEvSp
+  filtermode: auto
 - 
   name: Deva FM
   logo:
     - file://iyVu5W1rXi8brvvi
+  filtermode: auto
 - 
   name: FCC
   logo:
     - file://9pNwgTgtfQSCEh1p
+  filtermode: auto
 - 
   name: Hartmann Rico
   logo:
     - file://vaWS9uVgTp02Tku1
+  filtermode: grayscale
 - 
   name: Direct pojišťovna
   logo:
     - file://6oHHdzm9vCig4TvM
+  filtermode: auto
 - 
   name: Volareza
   logo:
     - file://JYrpXdvW5NVDqGR7
+  filtermode: auto
 - 
   name: Plzeňský Prazdroj
   logo:
     - file://pbVppdp7O58ODPXm
+  filtermode: grayscale
 - 
   name: Ortho Dent
   logo:
     - file://ocZjfxVFLBoxuDg8
+  filtermode: auto
 - 
   name: Cosmonde
   logo:
     - file://ARyonFxHAdfFQ3OU
+  filtermode: auto
 - 
   name: CTP
   logo:
     - file://fnCkEk6ichKXqhYd
+  filtermode: grayscale
 - 
   name: Smurfit Westrock
   logo:
     - file://1eO9IlkwVJx7pqvp
+  filtermode: auto
 
 ----
 

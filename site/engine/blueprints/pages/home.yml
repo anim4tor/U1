@@ -326,6 +326,32 @@ tabs:
             label: Titulek sekce
             type: text
             default: Napsali o nás
+            width: 1/2
+          recognitionTheme:
+            label: Vzhled pásu
+            type: select
+            default: invert
+            options:
+              invert: Bílý (světlé pozadí, tmavá loga)
+              light: Teplý světlý (béžové pozadí, tmavá loga)
+              dark: Tmavý (černé pozadí, světlá loga)
+            width: 1/2
+          recognitionSpeed:
+            label: Rychlost posunu (sekundy na 1 cyklus)
+            type: number
+            default: 44
+            min: 15
+            max: 120
+            step: 1
+            width: 1/2
+          recognitionShowPause:
+            label: Ovládání posunu (Play / Pause)
+            type: toggle
+            default: true
+            text:
+              - "Skryto"
+              - "Zobrazit tlačítko pauzy"
+            width: 1/2
           recognitionLogos:
             label: Loga médií v běžícím pásu
             type: files
@@ -333,7 +359,7 @@ tabs:
             size: small
             uploads:
               template: logo
-            help: "Přetažením myší změníte pořadí log v pásu. Podporovány jsou SVG i PNG formáty."
+            help: "Přetažením myší změníte pořadí log v pásu. Podporovány jsou SVG, PNG i WebP formáty."
 
       - width: 1/2
         fields:
