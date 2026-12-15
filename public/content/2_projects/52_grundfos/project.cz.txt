@@ -12,7 +12,7 @@ Cover: - file://5qDvoaSwBic2tLi9
 Intro: <p>Největší výrobce čerpadel na světě se sídlem v Dánsku představuje průkopnická řešení v oblasti vody a klimatu.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Hlavním požadavkem bylo vytvořit kreativní, neformální pracovní a zároveň odpočinkové prostředí navozující uvolněnou a příjemnou atmosféru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Největší výrobce čerpadel na světě se sídlem v Dánsku představuje průkopnická řešení v oblasti vody a klimatu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Hlavním požadavkem bylo vytvořit kreativní, neformální pracovní a zároveň odpočinkové prostředí navozující uvolněnou a příjemnou atmosféru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
 ----
 
 Client: Grundfos Sales Czechia and Slovakia s.r.o.
@@ -54,7 +54,6 @@ Meta-title: GRUNDFOS, realizace
 ----
 
 Meta-description: Největší výrobce čerpadel na světě se sídlem v Dánsku představuje průkopnická řešení v oblasti vody a klimatu.
-
 ----
 
 Production: Povrchy a materiály, Podlahy – zvýšené podlahy a krytiny

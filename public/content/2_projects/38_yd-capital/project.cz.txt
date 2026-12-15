@@ -12,7 +12,7 @@ Cover: - file://7oK6GHpD627hgOPx
 Intro: <p>YD Capital je finanční skupina sdružující ví ce aktivit – finanční poradenství, realitní divize, správu majetku a další.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"YD Capital je finanční skupina sdružující více aktivit – finanční poradenství, realitní divize, správu majetku a další.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Rekonstrukci kancelářského prostoru v brněnském Campus Science Parku jsme provedli od stavebních prací až po dodání mobiliáře.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Společné prostory pro setkávání zaměstnanců jsou koncepčně propojeny dřevěnými podhledy a jednotnou podlahou, jídelna je opticky propojena skleněnou příčkou, díky čemuž není vytržena z celkového návrhu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"YD Capital je finanční skupina sdružující více aktivit – finanční poradenství, realitní divize, správu majetku a další.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Rekonstrukci kancelářského prostoru v brněnském Campus Science Parku jsme provedli od stavebních prací až po dodání mobiliáře.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Společné prostory pro setkávání zaměstnanců jsou koncepčně propojeny dřevěnými podhledy a jednotnou podlahou, jídelna je opticky propojena skleněnou příčkou, díky čemuž není vytržena z celkového návrhu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
 ----
 
 Client: YD Capital
@@ -54,7 +54,6 @@ Meta-title: YD CAPITAL, realizace
 ----
 
 Meta-description: YD Capital je finanční skupina sdružující ví ce aktivit – finanční poradenství, realitní divize, správu majetku a další.
-
 ----
 
 Production: Příčky – skleněné nebo standardní, Podlahy – zvýšené podlahy a krytiny, Stropy

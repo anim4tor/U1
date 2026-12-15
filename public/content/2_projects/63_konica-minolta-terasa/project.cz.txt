@@ -12,7 +12,7 @@ Cover: - file://pgWLZI9Fs3aKm6DJ
 Intro: <p>Projekt navazuje na předchozí realizaci interiéru. Terasa je rozdělena na funkční zóny, které jsou propojeny výraznou hmotou v centrální části. Ihned při vstup na terasu se nachází jídelní část, která funkčně navazuje na jídelnu v interiéru.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Na protilehlé straně se nachází „zasedací místnosti“. Intimitu zde budou zajišťovat vzrostlé traviny. K protažení jsou na terase umístěny cvičící konstrukce a samozřejmě nesmí chybět venkovní gril.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Projekt navazuje na předchozí realizaci interiéru. Terasa je rozdělena na funkční zóny, které jsou propojeny výraznou hmotou v centrální části. Ihned při vstup na terasu se nachází jídelní část, která funkčně navazuje na jídelnu v interiéru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Na protilehlé straně se nachází „zasedací místnosti“. Intimitu zde budou zajišťovat vzrostlé traviny. K protažení jsou na terase umístěny cvičící konstrukce a samozřejmě nesmí chybět venkovní gril.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
 ----
 
 Client: Konica Minolta
@@ -54,7 +54,6 @@ Meta-title: Konica Minolta - terasa, realizace
 ----
 
 Meta-description: Projekt navazuje na předchozí realizaci interiéru. Terasa je rozdělena na funkční zóny, které jsou propojeny výraznou hmotou v centrální části. Ihned při vstup na terasu se nachází jídelní část, která funkčně navazuje na jídelnu v interiéru.
-
 ----
 
 Production: Práce na úpravách/vybavení, Podlahy – zvýšené podlahy a krytiny

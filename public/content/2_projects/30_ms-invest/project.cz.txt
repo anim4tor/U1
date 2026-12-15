@@ -12,7 +12,7 @@ Cover: - file://iHZlweTWfZCXsURV
 Intro: <p>Naším úkolem bylo vytvořit exkluzivní kanceláře ve dvou nejvyšších patrech paláce Trnitá. V realizaci jsme se zaměřili nejen na modern í standardy, ale i design, který odráží hodnoty firmy.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Naším úkolem bylo vytvořit exkluzivní kanceláře ve dvou nejvyšších patrech paláce Trnitá. V realizaci jsme se zaměřili nejen na moderní standardy, ale i design, který odráží hodnoty firmy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Prostory nabízí ohromující výhled na dominanty Brna, hrad Špilberk a katedrálu Petrov. Design jsme navrhli v souladu s logem společnosti s důrazem na profesionalitu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Naším úkolem bylo vytvořit exkluzivní kanceláře ve dvou nejvyšších patrech paláce Trnitá. V realizaci jsme se zaměřili nejen na moderní standardy, ale i design, který odráží hodnoty firmy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Prostory nabízí ohromující výhled na dominanty Brna, hrad Špilberk a katedrálu Petrov. Design jsme navrhli v souladu s logem společnosti s důrazem na profesionalitu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
 ----
 
 Client: MS-INVEST
@@ -54,7 +54,6 @@ Meta-title: MS-INVEST, realizace
 ----
 
 Meta-description: Naším úkolem bylo vytvořit exkluzivní kanceláře ve dvou nejvyšších patrech paláce Trnitá. V realizaci jsme se zaměřili nejen na modern í standardy, ale i design, který odráží hodnoty firmy.
-
 ----
 
 Production: Podlahy – zvýšené podlahy a krytiny, Příčky – skleněné nebo standardní, Povrchy a materiály

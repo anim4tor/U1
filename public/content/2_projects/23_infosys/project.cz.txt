@@ -12,7 +12,7 @@ Cover: - file://yZPf1UBGGd6cj7Zn
 Intro: <p>Cílem redesignu společných prostor firmy Infosys bylo vytvořit příjemný a moderní interiér, který nejen splňuje praktické potřeby zaměstnanců, ale také podporuje kreativitu, spolupráci a odpočinek. Nový design sjednocuje styl kuchyněk, herních místností a lounge zón tak, aby přirozeně zapadl do celkového konceptu ostatních prostor, které zůstavají beze změny.</p>
 ----
 
-Details: 
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Cílem redesignu společných prostor firmy Infosys bylo vytvořit příjemný a moderní interiér, který nejen splňuje praktické potřeby zaměstnanců, ale také podporuje kreativitu, spolupráci a odpočinek. Nový design sjednocuje styl kuchyněk, herních místností a lounge zón tak, aby přirozeně zapadl do celkového konceptu ostatních prostor, které zůstavají beze změny.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: Infosys
@@ -54,7 +54,6 @@ Meta-title: Infosys, realizace
 ----
 
 Meta-description: Cílem redesignu společných prostor firmy Infosys bylo vytvořit příjemný a moderní interiér, který nejen splňuje praktické potřeby zaměstnanců, ale také podporuje kreativitu, spolupráci a odpočinek. Nový design sjednocuje styl kuchyněk, herních místností a lounge zón tak, aby přirozeně zapadl do celkového konceptu ostatních prostor, které zůstavají beze změny.
-
 ----
 
 Production: Práce na úpravách/vybavení

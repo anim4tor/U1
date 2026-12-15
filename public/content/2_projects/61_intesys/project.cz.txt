@@ -12,7 +12,7 @@ Cover: - file://zZl3iYfI51qxM8YF
 Intro: <p>Dle návrhu Arch. Martina Herzána se nám podařilo vytvořit v novém sídle společnosti příjemné pracovní prostředí pro zaměstnance a současně i reprezentativní zasedací místnosti pro klienty a obchodní partnery.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Přírodní dekor dřeva v kombinaci s bílou je doplněn barevnými prvky ve formě paravánů a dalších doplňků a společně tak tvoří příjemný a vzdušný vzhled kanceláří. Koncepčně se vymyká pouze kancelář ředitele společnosti, kterou tvoří solitérní prvky z dubové dýhy v kombinaci s lesklou bílou. Součástí interiéru je rovněž relax zóna, kde je možno užít si aktivního a pasivního odpočinku.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Dle návrhu Arch. Martina Herzána se nám podařilo vytvořit v novém sídle společnosti příjemné pracovní prostředí pro zaměstnance a současně i reprezentativní zasedací místnosti pro klienty a obchodní partnery.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Přírodní dekor dřeva v kombinaci s bílou je doplněn barevnými prvky ve formě paravánů a dalších doplňků a společně tak tvoří příjemný a vzdušný vzhled kanceláří. Koncepčně se vymyká pouze kancelář ředitele společnosti, kterou tvoří solitérní prvky z dubové dýhy v kombinaci s lesklou bílou. Součástí interiéru je rovněž relax zóna, kde je možno užít si aktivního a pasivního odpočinku.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
 ----
 
 Client: Intesys s.r.o.
@@ -53,7 +53,6 @@ Meta-title: Intesys, realizace
 ----
 
 Meta-description: Dle návrhu Arch. Martina Herzána se nám podařilo vytvořit v novém sídle společnosti příjemné pracovní prostředí pro zaměstnance a současně i reprezentativní zasedací místnosti pro klienty a obchodní partnery.
-
 ----
 
 Production: Podlahy – zvýšené podlahy a krytiny

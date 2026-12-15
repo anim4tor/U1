@@ -12,7 +12,7 @@ Cover: - file://yDeUd2On1TmYx0qj
 Intro: <p>Trade FIDES, a.s. je přední dodavatel komplexních integrovaných bezpečnostních systémů v České republice i zahraničí.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Navrhli jsme a realizovali jak interiér, tak exteriér „Dvorních objektů“ – původní autodílna, sklady a archivy prošly rekonverzí na kombinovaný výrobní, skladovací a kancelářský prostor.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Interiér byl navržen s důrazem na kulturu a pohodlí pracovního prostředí, jak v kancelářích, tak ve výrobně a skladu. Vizuální styl kombinuje estetiku přiznaných konstrukcí a technologií s neutrálním nábytkem a lokálními barevnými akcenty. Dvě patra budovy tak nabízí vizuálně odlišné styly interiéru s jednotnou filozofií.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Trade FIDES, a.s. je přední dodavatel komplexních integrovaných bezpečnostních systémů v České republice i zahraničí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Navrhli jsme a realizovali jak interiér, tak exteriér „Dvorních objektů“ – původní autodílna, sklady a archivy prošly rekonverzí na kombinovaný výrobní, skladovací a kancelářský prostor.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Interiér byl navržen s důrazem na kulturu a pohodlí pracovního prostředí, jak v kancelářích, tak ve výrobně a skladu. Vizuální styl kombinuje estetiku přiznaných konstrukcí a technologií s neutrálním nábytkem a lokálními barevnými akcenty. Dvě patra budovy tak nabízí vizuálně odlišné styly interiéru s jednotnou filozofií.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
 ----
 
 Client: Trade FIDES, a.s.
@@ -54,7 +54,6 @@ Meta-title: Trade FIDES, realizace
 ----
 
 Meta-description: Trade FIDES, a.s. je přední dodavatel komplexních integrovaných bezpečnostních systémů v České republice i zahraničí.
-
 ----
 
 Production: Podlahy – zvýšené podlahy a krytiny, Povrchy a materiály

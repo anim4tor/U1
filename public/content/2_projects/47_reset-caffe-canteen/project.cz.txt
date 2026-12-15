@@ -12,7 +12,7 @@ Cover: - file://0LnUVCEY7FMEYAeR
 Intro: <p>Kavá rna s kant ýnou v brně nsk é m are álu Nová Zbrojovka.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Kavárna s kantýnou v brněnském areálu Nová Zbrojovka.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Zvláštní roli v prostoru hrají všudypřítomná zrcadla. Nejenže opticky zvětšují prostor a přidávají mu na hloubce, ale také interaktivně zapojují návštěvníky do hry s prostorovou definicí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Kavárna s kantýnou v brněnském areálu Nová Zbrojovka.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Zvláštní roli v prostoru hrají všudypřítomná zrcadla. Nejenže opticky zvětšují prostor a přidávají mu na hloubce, ale také interaktivně zapojují návštěvníky do hry s prostorovou definicí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
 ----
 
 Client: re.SET caffé & canteen
@@ -54,7 +54,6 @@ Meta-title: RE.SET CAFFÉ & CANTEEN, realizace
 ----
 
 Meta-description: Kavá rna s kant ýnou v brně nsk é m are álu Nová Zbrojovka.
-
 ----
 
 Production: Povrchy a materiály, Podlahy – zvýšené podlahy a krytiny, Stropy, Vzduchotechnika, klimatizace, vytápění, Elektromontážní práce, AC/DC, strukturovaná kabeláž, regulace, CCTV, AV

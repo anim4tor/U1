@@ -12,7 +12,7 @@ Cover: - file://s9yiHQMDCFiufFa4
 Intro: <p>Stojící železobetonová monolitická konstrukce a perfekní zadání investora umožnila našemu design-realizačnímu teamu dokončit vyjímečný fit-out.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Nábytek Only1, osvětlení XAL, betonové stěny, skleněné příčky, výkonné akustické portfoliio a dřevěné podlahy – to je vybroušený interiér plný funkcí a nápadů v přívětivém kabátu společnosti ISOBAST.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Stojící železobetonová monolitická konstrukce a perfekní zadání investora umožnila našemu design-realizačnímu teamu dokončit vyjímečný fit-out.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Nábytek Only1, osvětlení XAL, betonové stěny, skleněné příčky, výkonné akustické portfoliio a dřevěné podlahy – to je vybroušený interiér plný funkcí a nápadů v přívětivém kabátu společnosti ISOBAST.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
 ----
 
 Client: ISOBAST s.r.o.
@@ -54,7 +54,6 @@ Meta-title: Isobast, realizace
 ----
 
 Meta-description: Stojící železobetonová monolitická konstrukce a perfekní zadání investora umožnila našemu design-realizačnímu teamu dokončit vyjímečný fit-out.
-
 ----
 
 Production: Příčky – skleněné nebo standardní, Only 1, Podlahy – zvýšené podlahy a krytiny, Povrchy a materiály

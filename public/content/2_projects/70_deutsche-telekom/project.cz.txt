@@ -12,7 +12,7 @@ Cover: - file://K0mQXSCaikUblzP0
 Intro: <p>Dceřinná společnost své německé matky poskytuje servis v oblasti financí, účetnictví, nákupu a strategie podnikání. Služby nabízí dalším pobočkám nadnárodní firmy Deutsche Telekom, kam patří mimo jiné i T-Mobile.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Větší komfort – tak zněl hlavní požadavek pro úpravu kanceláří padesátky zaměstnanců české pobočky Deutsche Telekom v prostorách brněnského Spielberk Office Centra. Zaměřili jsme se na soft zóny a potkávací místa sloužící nejen pro práci, ale i relax. Diskrétnost prostoru naši designéři dosáhli vysokými sedačkami a specifickou akustickou bariérou – šestiúhelníkovými vločkovými stěnami či atypickými čalouněnými panely.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Dceřinná společnost své německé matky poskytuje servis v oblasti financí, účetnictví, nákupu a strategie podnikání. Služby nabízí dalším pobočkám nadnárodní firmy Deutsche Telekom, kam patří mimo jiné i T-Mobile.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Větší komfort – tak zněl hlavní požadavek pro úpravu kanceláří padesátky zaměstnanců české pobočky Deutsche Telekom v prostorách brněnského Spielberk Office Centra. Zaměřili jsme se na soft zóny a potkávací místa sloužící nejen pro práci, ale i relax. Diskrétnost prostoru naši designéři dosáhli vysokými sedačkami a specifickou akustickou bariérou – šestiúhelníkovými vločkovými stěnami či atypickými čalouněnými panely.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
 ----
 
 Client: Deutsche Telekom
@@ -53,7 +53,6 @@ Meta-title: Deutsche Telekom, realizace
 ----
 
 Meta-description: Dceřinná společnost své německé matky poskytuje servis v oblasti financí, účetnictví, nákupu a strategie podnikání. Služby nabízí dalším pobočkám nadnárodní firmy Deutsche Telekom, kam patří mimo jiné i T-Mobile.
-
 ----
 
 Production: Povrchy a materiály

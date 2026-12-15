@@ -12,7 +12,7 @@ Cover: - file://9q7RT5UKTv7Zwy59
 Intro: <p>Společnost Solitea, vyvíjí software, který pomáhá živnostníkům, firmám, korporací m a ve řejný m instituc ím lépe zvládat povinnosti spojen é s legislativou a každodenní pracovní agendou.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Společnost Solitea, vyvíjí software, který pomáhá živnostníkům, firmám, korporacím a veřejným institucím lépe zvládat povinnosti spojené s legislativou a každodenní pracovní agendou.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Fúze společnosti si vyžádala vytvoření prostor odpovídajících novým požadavkům firmy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Tvarové řešení mobiliáře podtrhuje černá barva ve snaze nerozptylovat uživatele prostoru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Společnost Solitea, vyvíjí software, který pomáhá živnostníkům, firmám, korporacím a veřejným institucím lépe zvládat povinnosti spojené s legislativou a každodenní pracovní agendou.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Fúze společnosti si vyžádala vytvoření prostor odpovídajících novým požadavkům firmy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Tvarové řešení mobiliáře podtrhuje černá barva ve snaze nerozptylovat uživatele prostoru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
 ----
 
 Client: Solitea a.s.
@@ -54,7 +54,6 @@ Meta-title: SOLITEA BRNO, realizace
 ----
 
 Meta-description: Společnost Solitea, vyvíjí software, který pomáhá živnostníkům, firmám, korporací m a ve řejný m instituc ím lépe zvládat povinnosti spojen é s legislativou a každodenní pracovní agendou.
-
 ----
 
 Production: Only 1, Podlahy – zvýšené podlahy a krytiny, Povrchy a materiály, Stropy, Příčky – skleněné nebo standardní

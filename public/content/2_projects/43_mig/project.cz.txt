@@ -12,7 +12,7 @@ Cover: - file://wysrDtBLwc2YPE1T
 Intro: <p>MIG, brně nsk á developersk á, investiční a realitní společnost zabývající se projekty zejm é na rezidenčních, ale i komerčních nemovitostí s vysokou úrovní architektury a designu.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"MIG, brněnská developerská, investiční a realitní společnost zabývající se projekty zejména rezidenčních, ale i komerčních nemovitostí s vysokou úrovní architektury a designu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Řešení interiéru i exteriéru odpovídá nadstandardním nárokům společnosti MIG na architektonickou kvalitu budov, a zároveň se tak stává i vizitkou developera a ztělesněním identity a prestiže společnosti.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Vizuální jazyk, který propojuje jak interiér, tak exteriér, je založen na elegantní hře kontrastů mezi černou a bílou, doplněný o přiznané konstrukční prvky a výraznou dřevěnou texturu, což dodává prostoru charakter a teplotu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"MIG, brněnská developerská, investiční a realitní společnost zabývající se projekty zejména rezidenčních, ale i komerčních nemovitostí s vysokou úrovní architektury a designu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Řešení interiéru i exteriéru odpovídá nadstandardním nárokům společnosti MIG na architektonickou kvalitu budov, a zároveň se tak stává i vizitkou developera a ztělesněním identity a prestiže společnosti.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Vizuální jazyk, který propojuje jak interiér, tak exteriér, je založen na elegantní hře kontrastů mezi černou a bílou, doplněný o přiznané konstrukční prvky a výraznou dřevěnou texturu, což dodává prostoru charakter a teplotu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
 ----
 
 Client: MIG
@@ -54,7 +54,6 @@ Meta-title: MIG, realizace
 ----
 
 Meta-description: MIG, brně nsk á developersk á, investiční a realitní společnost zabývající se projekty zejm é na rezidenčních, ale i komerčních nemovitostí s vysokou úrovní architektury a designu.
-
 ----
 
 Production: Příčky – skleněné nebo standardní, Vzduchotechnika, klimatizace, vytápění

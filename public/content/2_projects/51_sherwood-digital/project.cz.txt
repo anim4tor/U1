@@ -12,7 +12,7 @@ Cover: - file://OHtxHy5s81M82get
 Intro: <p>Digitální agentura zabývající se poskytováním strategických, digitálních konzultací a tvorbou pr é miov ých, digitálních projektů. Sherwood je zároveň pořadatelem největší ch festival ů v ČR, zabývající se managementem um ělců a produkcí kulturních akcí. Je držitelem cen Anděl v kategorii hudební web roku.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Digitální agentura zabývající se poskytováním strategických, digitálních konzultací a tvorbou prémiových, digitálních projektů. Sherwood je zároveň pořadatelem největších festivalů v ČR, zabývající se managementem umělců a produkcí kulturních akcí. Je držitelem cen Anděl v kategorii hudební web roku.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Digitální agentura zabývající se poskytováním strategických, digitálních konzultací a tvorbou prémiových, digitálních projektů. Sherwood je zároveň pořadatelem největších festivalů v ČR, zabývající se managementem umělců a produkcí kulturních akcí. Je držitelem cen Anděl v kategorii hudební web roku.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: SHERWOOD Digital, a.s.
@@ -54,7 +54,6 @@ Meta-title: SHERWOOD DIGITAL, realizace
 ----
 
 Meta-description: Digitální agentura zabývající se poskytováním strategických, digitálních konzultací a tvorbou pr é miov ých, digitálních projektů. Sherwood je zároveň pořadatelem největší ch festival ů v ČR, zabývající se managementem um ělců a produkcí kulturních akcí. Je držitelem cen Anděl v kategorii hudební web roku.
-
 ----
 
 Production: Only 1, Příčky – skleněné nebo standardní

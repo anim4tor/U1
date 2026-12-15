@@ -12,7 +12,7 @@ Cover: - file://KA9XiN3fzaJ4RzcM
 Intro: <p>Pro společnost K4 jsme doplnili obklady stěn a do zasedací místnosti umístili luxusní jednací stůl, včetně kancelářských židlí.</p>
 ----
 
-Details: 
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Pro společnost K4 jsme doplnili obklady stěn a do zasedací místnosti umístili luxusní jednací stůl, včetně kancelářských židlí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: K4
@@ -50,7 +50,6 @@ Meta-title: K4, realizace
 ----
 
 Meta-description: Pro společnost K4 jsme doplnili obklady stěn a do zasedací místnosti umístili luxusní jednací stůl, včetně kancelářských židlí.
-
 ----
 
 Production: Povrchy a materiály

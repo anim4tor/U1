@@ -12,7 +12,7 @@ Cover: - file://6lxrfMvrzbRIQa37
 Intro: <p>Pro našeho klienta, společnost CONECTART, jsme komplexně navrhli rekonstrukci kontaktního centra. Poté, co jsme provedli rozsáhlé stavební úpravy jsme tyto prostory následně kompletně vybavili mobiliářem.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Klíčovou částí interiéru je open-space kancelář, která slouží pro více než 4 desítky operátorů starajících se o spokojenost zákazníků společnosti SAMSUNG, která je jednou z předních výrobců mobilních zařízení, TV&AV techniky a domácích spotřebičů na světě.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Nově vzniklé prostory jako relax zóna s jídelnou, školící místnost a experience zóna splňují požadavky na komfortní pracovní prostředí na práci 24 hodin denně 7 dní v týdnu. Kombinace použitých materiálů a barev je spojením firemních kultur obou společností a dohromady vytváří příjemný kontrast.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Pro našeho klienta, společnost CONECTART, jsme komplexně navrhli rekonstrukci kontaktního centra. Poté, co jsme provedli rozsáhlé stavební úpravy jsme tyto prostory následně kompletně vybavili mobiliářem.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Klíčovou částí interiéru je open-space kancelář, která slouží pro více než 4 desítky operátorů starajících se o spokojenost zákazníků společnosti SAMSUNG, která je jednou z předních výrobců mobilních zařízení, TV&AV techniky a domácích spotřebičů na světě.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Nově vzniklé prostory jako relax zóna s jídelnou, školící místnost a experience zóna splňují požadavky na komfortní pracovní prostředí na práci 24 hodin denně 7 dní v týdnu. Kombinace použitých materiálů a barev je spojením firemních kultur obou společností a dohromady vytváří příjemný kontrast.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
 ----
 
 Client: Conectart
@@ -54,7 +54,6 @@ Meta-title: Conectart, realizace
 ----
 
 Meta-description: Pro našeho klienta, společnost CONECTART, jsme komplexně navrhli rekonstrukci kontaktního centra. Poté, co jsme provedli rozsáhlé stavební úpravy jsme tyto prostory následně kompletně vybavili mobiliářem.
-
 ----
 
 Production: Příčky – skleněné nebo standardní, Only 1

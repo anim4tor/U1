@@ -12,7 +12,7 @@ Cover: - file://cYHLsqJL76Fjt9ne
 Intro: <p>Mladá, dynamická a rychle rostoucí česká IT firma zabývající se vývojem loterijních a sázkových systémů.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Interiér plný přírodních prvků a svěžích zemitých barev vychází z návrhu architektky Mirky Zadražilové. Dominantou kanceláří je variabilní stolový systém Only 1 s dřevěným dubovým podnožím doplněný kancelářskými židlemi LD seating. Základem designu jsou dřevěné prvky, ať už ve formě atypických obkladů, třípatrového pódia v relaxační části, kuchyňských linek a obložení na výrazném lakovaném recepčním pultu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Funkčnost přívětivé tváře interiéru se propisuje i do vizuálu zasedačky s tématickými tapetami, multifunkční relaxační zóny či copy centra, a samozřejmě i oblíbených akustických telefonních boxů.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Mladá, dynamická a rychle rostoucí česká IT firma zabývající se vývojem loterijních a sázkových systémů.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Interiér plný přírodních prvků a svěžích zemitých barev vychází z návrhu architektky Mirky Zadražilové. Dominantou kanceláří je variabilní stolový systém Only 1 s dřevěným dubovým podnožím doplněný kancelářskými židlemi LD seating. Základem designu jsou dřevěné prvky, ať už ve formě atypických obkladů, třípatrového pódia v relaxační části, kuchyňských linek a obložení na výrazném lakovaném recepčním pultu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Funkčnost přívětivé tváře interiéru se propisuje i do vizuálu zasedačky s tématickými tapetami, multifunkční relaxační zóny či copy centra, a samozřejmě i oblíbených akustických telefonních boxů.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
 ----
 
 Client: Easit
@@ -53,7 +53,6 @@ Meta-title: Easit, realizace
 ----
 
 Meta-description: Mladá, dynamická a rychle rostoucí česká IT firma zabývající se vývojem loterijních a sázkových systémů.
-
 ----
 
 Production: Only 1, Povrchy a materiály

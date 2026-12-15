@@ -12,7 +12,7 @@ Cover: - file://117jajnPWAWBKAfJ
 Intro: <p>Společnost Dekstone přírodní kámen, dováží a distribuuje přírodní kámen z cel é ho svě ta. Kamenn é velkoformátov é dlažby a obklady do interi é ru i exteri é ru, kuchyňsk é desky, parapety, obklady krbů, okrasn é kamenivo atd.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Společnost Dekstone přírodní kámen, dováží a distribuuje přírodní kámen z celého světa. Kamenné velkoformátové dlažby a obklady do interiéru i exteriéru, kuchyňské desky, parapety, obklady krbů, okrasné kamenivo atd.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Společnost Dekstone přírodní kámen, dováží a distribuuje přírodní kámen z celého světa. Kamenné velkoformátové dlažby a obklady do interiéru i exteriéru, kuchyňské desky, parapety, obklady krbů, okrasné kamenivo atd.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: Dekstone přírodní kámen s.r.o.
@@ -54,7 +54,6 @@ Meta-title: Dekstone přírodní kámen, realizace
 ----
 
 Meta-description: Společnost Dekstone přírodní kámen, dováží a distribuuje přírodní kámen z cel é ho svě ta. Kamenn é velkoformátov é dlažby a obklady do interi é ru i exteri é ru, kuchyňsk é desky, parapety, obklady krbů, okrasn é kamenivo atd.
-
 ----
 
 Production: Povrchy a materiály, Podlahy – zvýšené podlahy a krytiny, Elektromontážní práce, AC/DC, strukturovaná kabeláž, regulace, CCTV, AV

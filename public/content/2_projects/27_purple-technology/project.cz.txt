@@ -12,7 +12,7 @@ Cover: - file://n50TE8B4ibAcMPfN
 Intro: <p>Purple Technology offices in the very centre of Brno on Masarykova Street bring a contrasting modern work environment to the historic building.</p>
 ----
 
-Details: 
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Purple Technology offices in the very centre of Brno on Masarykova Street bring a contrasting modern work environment to the historic building.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
 ----
 
 Client: Purple Technology s.r.o.
@@ -54,7 +54,6 @@ Meta-title: Purple Technology, realizace
 ----
 
 Meta-description: Purple Technology offices in the very centre of Brno on Masarykova Street bring a contrasting modern work environment to the historic building.
-
 ----
 
 Production: Příčky – skleněné nebo standardní, Vzduchotechnika, klimatizace, vytápění, Podlahy – zvýšené podlahy a krytiny

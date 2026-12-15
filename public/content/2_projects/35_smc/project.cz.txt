@@ -12,7 +12,7 @@ Cover: - file://CdpGV0XXHzR1wBh0
 Intro: <p>Japonská společnost SMC je globálním lídrem na trhu v oblasti průmyslov é automatizace s pneumatickými a elektrickými syst é my.</p>
 ----
 
-Details: [{"content":{"text":"O realizaci","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-0","isHidden":false,"type":"heading"},{"content":{"text":"Japonská společnost SMC je globálním lídrem na trhu v oblasti průmyslové automatizace s pneumatickými a elektrickými systémy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-1","isHidden":false,"type":"text"},{"content":{"text":"Pro SMC jsme nejdříve provedli interiérové úpravy v jejich pobočce ve Vyškově a následně jsme pokračovali s rekonstrukcí brněnské pobočky, kde jsme dali novou tvář několika uzavřeným kancelářím, open-space kancelářím a recepci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Identitu a asijský charakter prostoru dotvářejí tapety a akustické obrazy s motivy japonské krajiny.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Japonská společnost SMC je globálním lídrem na trhu v oblasti průmyslové automatizace s pneumatickými a elektrickými systémy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Pro SMC jsme nejdříve provedli interiérové úpravy v jejich pobočce ve Vyškově a následně jsme pokračovali s rekonstrukcí brněnské pobočky, kde jsme dali novou tvář několika uzavřeným kancelářím, open-space kancelářím a recepci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Identitu a asijský charakter prostoru dotvářejí tapety a akustické obrazy s motivy japonské krajiny.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
 ----
 
 Client: SMC Industrial Automation CZ s.r.o.
@@ -54,7 +54,6 @@ Meta-title: SMC, realizace
 ----
 
 Meta-description: Japonská společnost SMC je globálním lídrem na trhu v oblasti průmyslov é automatizace s pneumatickými a elektrickými syst é my.
-
 ----
 
 Production: Práce na úpravách/vybavení, Příčky – skleněné nebo standardní, Only 1
