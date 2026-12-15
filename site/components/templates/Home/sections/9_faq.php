@@ -1,5 +1,5 @@
 <?php if ($page->faq()->isNotEmpty()) : ?>
-<section class="faq radius" theme="invert" data-scroll>
+<section class="faq radius" theme="dark" data-scroll>
 	<div class="grid__4 gap__2 inner-x__4 inner-y__5 mobile:grid__1 mobile:inner-x__1 mobile:inner-y__3">
 		<div class="span__2 grid gap__1 place__start-start">
 			<h2 class="font__size__2"><?= $page->faqHeading()->or('Časté otázky') ?></h2>
