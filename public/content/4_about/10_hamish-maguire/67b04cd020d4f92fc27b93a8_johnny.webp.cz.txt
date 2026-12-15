@@ -1,9 +1,0 @@
-Caption: 
-
-----
-
-Uuid: LI6mkdM8DY0m2MlQ
-
-----
-
-Template: image

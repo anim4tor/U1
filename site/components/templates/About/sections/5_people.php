@@ -28,75 +28,15 @@ $defaultData = [
         'bio'      => 'Obchodní a strategické vedení projektů od úvodního zadání po předání hotového interiéru.',
         'anchor'   => 'vedeni'
     ],
-    'larisa-wright' => [
-        'projects' => 'Direct pojišťovna, Restaurace Evropa',
-        'bio'      => 'Koncepční prostorové studie, architektonické dispozice a integrace autorského mobiliáře U1.',
-        'anchor'   => 'architektura'
-    ],
     'jaromir-popek' => [
         'projects' => 'CTPark Borská Pole, FCC',
         'bio'      => 'Strategický rozvoj komplexních fit-out zakázek a koordinace klientských vztahů na Moravě.',
         'anchor'   => 'obchod'
     ],
-    'nick-tan' => [
-        'projects' => 'Plzeňský Prazdroj, Hartmann-Rico',
-        'bio'      => 'Architektonické studie, dispoziční řešení a návrh autorského nábytku U1 pro flexibilní kanceláře.',
-        'anchor'   => 'design'
-    ],
     'jana-benesova' => [
         'projects' => 'Direct pojišťovna, Volareza - Restaurace Evropa',
         'bio'      => 'Detailní rozpracování interiérů, 3D vizualizace, materiálové moodboardy a vzorkování povrchů.',
         'anchor'   => 'architektura-a-design'
-    ],
-    'poppie-kenneally' => [
-        'projects' => 'Hartmann-Rico, FCC',
-        'bio'      => 'Vedení designérského týmu, prostorová identita a dohled nad jednotným konceptem interiérů.',
-        'anchor'   => 'projektove-rizeni'
-    ],
-    'alexandra-green' => [
-        'projects' => 'Ortho-Dent, Plzeňský Prazdroj',
-        'bio'      => 'Návrhy atypických prvků a koordinace dispozičních řešení s technickým zázemím budovy.',
-        'anchor'   => 'provozni-podpora'
-    ],
-    'connor-mcbeath' => [
-        'projects' => 'Volareza - Restaurace Evropa, CTPark',
-        'bio'      => 'Technická koordinace, dohled nad TZB instalacemi a stavební připraveností.',
-        'anchor'   => 'stavebni-realizace'
-    ],
-    'daniel-hickey' => [
-        'projects' => 'Plzeňský Prazdroj, Direct pojišťovna',
-        'bio'      => 'Konceptuální architektura komerčních prostor a propojování zón pro soustředění a spolupráci.',
-        'anchor'   => ''
-    ],
-    'hamish-maguire' => [
-        'projects' => 'FCC, CTPark Borská Pole',
-        'bio'      => 'Technická a materiálová řešení fit-outu s důrazem na akustiku a dlouhodobou udržitelnost.',
-        'anchor'   => ''
-    ],
-    'johnny-hyde' => [
-        'projects' => 'Hartmann-Rico, Volareza',
-        'bio'      => 'Prostorová ergonomie, integrace technologií do pracovního prostředí a koordinace detailů.',
-        'anchor'   => ''
-    ],
-    'rachael-mellick' => [
-        'projects' => 'Direct pojišťovna, Ortho-Dent',
-        'bio'      => 'Architektonické studie se zaměřením na biofilní design a přirozené světelné podmínky v kancelářích.',
-        'anchor'   => ''
-    ],
-    'renee-smith' => [
-        'projects' => 'CTPark Borská Pole, Plzeňský Prazdroj',
-        'bio'      => 'Komplexní návrhy atypického nábytku Only1 a koordinace s truhlářskou výrobou.',
-        'anchor'   => ''
-    ],
-    'sarah-tobin' => [
-        'projects' => 'Volareza - Restaurace Evropa, FCC',
-        'bio'      => 'Výběr povrchových materiálů, textilií a barevných schémat podporujících firemní kulturu.',
-        'anchor'   => ''
-    ],
-    'sophie-oliver' => [
-        'projects' => 'Hartmann-Rico, Direct pojišťovna',
-        'bio'      => 'Detailní prostorový design, vzorkování a autorský dozor nad realizací interiérových detailů.',
-        'anchor'   => ''
     ]
 ];
 
@@ -120,7 +60,7 @@ foreach ($employees as $emp) {
         ? $emp->bio()->value()
         : ($def['bio'] ?? '');
 
-    $anchor = $def['anchor'] ?? '';
+    $anchor = $emp->anchor()->isNotEmpty() ? $emp->anchor()->value() : ($def['anchor'] ?? '');
 
     $peopleList[] = [
         'idx'        => $idx,
@@ -154,7 +94,7 @@ $isScrollable = count($peopleList) > 8;
 		<div class="people__grid grid__12 gap__2 place__start-stretch relative">
 
 			<div class="people__list-col span__8">
-				<div class="people__list-wrapper' tabindex="0" aria-label="Seznam lidí"' : '' ?>
+				<div class="people__list-wrapper<?= $isScrollable ? ' is-scrollable' : '' ?>"<?= $isScrollable ? ' data-lenis-prevent tabindex="0" aria-label="Seznam lidí"' : '' ?>>
 					<ul class="people__list">
 						<?php foreach ($peopleList as $item) : ?>
 							<li class="people__item"<?= !empty($item['anchor']) ? ' id="' . esc($item['anchor']) . '"' : '' ?> data-tab="person-<?= $item['idx'] ?>"<?= $item['idx'] === 0 ? ' data-active' : '' ?>>

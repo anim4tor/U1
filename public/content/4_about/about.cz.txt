@@ -6,7 +6,7 @@ Slug: about
 
 ----
 
-Hero: [{"content":{"text":"Jsme U1 Space Design","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"41f626de-5f9f-4f54-b649-90101a671744","isHidden":false,"type":"heading"},{"content":{"image":["file://EvzC0b5nfuTdhNrI"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"75c0a0cb-fb3d-4f88-99c6-f6524f71f498","isHidden":false,"type":"cover"},{"content":{"text":"Propojujeme návrh, stavbu a projektové řízení. Nábytek dodáváme z vlastních řad Only1 a Only2 a na míru s ověřenými truhláři. Od roku 2001 navrhujeme a stavíme kanceláře a komerční interiéry.","mod":"","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"e411a841-0a89-452a-a500-7dbad5f6425c","isHidden":false,"type":"text"}]
+Hero: [{"content":{"text":"O nás","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"41f626de-5f9f-4f54-b649-90101a671744","isHidden":false,"type":"heading"},{"content":{"image":["file://EvzC0b5nfuTdhNrI"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"75c0a0cb-fb3d-4f88-99c6-f6524f71f498","isHidden":false,"type":"cover"},{"content":{"text":"Od roku 2001 navrhujeme a stavíme kanceláře a komerční interiéry. Zajišťujeme návrh, projektové řízení, stavbu i vybavení nábytkem.","mod":"","face":"","case":"lower","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"e411a841-0a89-452a-a500-7dbad5f6425c","isHidden":false,"type":"text"}]
 
 ----
 
@@ -18,7 +18,7 @@ Storyheading: Příběh
 
 ----
 
-Storytext: Začali jsme v Brně v roce 2001. Dříve jsme vystupovali jako U1 Interiors, dnes nás najdete pod značkou U1 Space Design. Obě jména patří ke stejné firmě a její práci na interiérech.
+Storytext: Začínali jsme v Brně v roce 2001 pod jménem UNIC one jako studio zaměřené na design a vybavení kanceláří. V roce 2011 jsme se přejmenovali na U1 a klienti nás dlouho znali jako U1 Interiors. Chtěli méně dodavatelů a jednoho partnera, a tak jsme k návrhu a nábytku postupně přidávali další práce až po stavbu celého interiéru. Dnes jako U1 Space Design navrhujeme, stavíme a řídíme kompletní interiéry od prvního zadání po předání klíčů. Design zůstal naším základem a Brno naším domovem.
 
 ----
 
@@ -30,13 +30,13 @@ Storymilestones:
 
 - 
   number: "2001"
-  label: založení v Brně
+  label: založení v Brně jako UNIC one
 - 
   number: "4"
   label: 'týmy pod jednou střechou: obchod, architektura a design, projektové řízení, realizace'
 - 
-  number: "2"
-  label: vlastní nábytkové řady Only1 a Only2
+  number: "1500+"
+  label: realizací od kanceláří přes ordinace a gastro po průmysl
 
 ----
 
@@ -49,7 +49,7 @@ Values:
 - 
   step: 1
   value: Odpovědnost za celek
-  detail: '<p>U kanceláří na klíč propojujeme návrh, stavbu a vybavení pod jednou smlouvou. Za dohodnutý rozsah odpovídáme jako jeden partner.</p>'
+  detail: '<p>U interiérů na klíč propojujeme návrh, stavbu a vybavení. Za dohodnutý rozsah odpovídáme jako jeden partner.</p>'
   figure:
     - file://Hzplof4PlkodvbqM
 - 
@@ -80,37 +80,38 @@ Teams:
 - 
   name: Obchod
   leader:
-    - page://FHQvOe3o8GYV6EL7
+    - page://Vn7UAPJpbzKcJRef
   details: >
-    S vámi projdeme zadání a rozsah
-    spolupráce na interiéru.
+    Projdeme s vámi zadání, rozsah a
+    nabídku. Sjednáváme smlouvu, termíny i
+    změny během zakázky.
   figure:
     - file://LIAFLCCTEOYkZ0tC
 - 
   name: Architektura a design
   leader:
-    - page://SGCtsAHVoB3rp6GJ
-  details: '<p>Připravujeme dispozice, materiálové řešení a dokumentaci pro realizaci.</p>'
+    - page://TUKufl2e8o0oeSa6
+  details: '<p>Navrhujeme interiéry a připravujeme jejich technické řešení: dispozice, materiály a dokumentaci pro stavbu.</p>'
   figure:
     - file://EvzC0b5nfuTdhNrI
 - 
   name: Projektové řízení
   leader:
-    - page://B16gOIE45vW4gRog
-  details: '<p>Koordinujeme dodavatele, sledujeme náklady a průběh projektu.</p>'
+    - page://9Ye4fdvRH4vgblfA
+  details: '<p>Řídíme projekty v celém průběhu zakázky. Koordinujeme dodavatele, sledujeme náklady a průběh prací.</p>'
   figure:
     - file://Hzplof4PlkodvbqM
 - 
   name: Stavební realizace
   leader:
-    - page://FHQvOe3o8GYV6EL7
-  details: '<p>Provádíme fit-out kanceláří podle našeho návrhu i projektu jiného studia.</p>'
+    - page://ubx6EuiqnsTkHcD5
+  details: '<p>Provádíme fit-out a stavební realizaci interiérů podle našeho návrhu i projektu jiného studia.</p>'
   figure:
     - file://BRZLiXm4VlnbLheE
 
 ----
 
-Peopleheader: [{"content":{"text":"Naši lidé","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"7a1470d7-5e0e-47f5-ba88-9d46c7ed5577","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lidé, které znáte z našich realizací. [DOPLNIT portréty a další jména]</p>","mod":"","face":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"9a0cdabd-7079-46f5-925f-2ab26f0d3f29","isHidden":false,"type":"label"}]
+Peopleheader: [{"content":{"text":"Lidé","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"7a1470d7-5e0e-47f5-ba88-9d46c7ed5577","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lidé, které znáte z našich realizací.</p>","mod":"","face":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"9a0cdabd-7079-46f5-925f-2ab26f0d3f29","isHidden":false,"type":"label"}]
 
 ----
 
@@ -123,25 +124,15 @@ Awards:
 - 
   year: "2025"
   title: Kanceláře roku
-  detail: Vítěz – Direct pojišťovna
+  detail: Vítěz – Direct pojišťovna Brno, kategorie Velké kanceláře
 - 
   year: "2023"
-  title: 'Architekt roku & Grand Prix architektů'
-  detail: Nominace – Volareza Restaurace Evropa
-- 
-  year: "2022"
-  title: Interiér roku
-  detail: Nominace – Plzeňský Prazdroj
-- 
-  year: "2021"
-  title: 'Kanceláře roku & Interiér roku'
-  detail: Nominace – Hartmann-Rico
+  title: Grand Prix architektů
+  detail: Soutěžní projekty – ROI Hunter, SMC, Atlas Copco
 - 
   year: "2018"
   title: Designblok
-  detail: >
-    Vítěz – Nejlepší novinka výrobce,
-    ONLY2
+  detail: Cena – Nejlepší novinka výrobce za řadu Only2
 
 ----
 
@@ -238,11 +229,11 @@ Cta:
 
 ----
 
-Meta-description: 
+Meta-description: Jsme U1 Space Design, dříve U1 Interiors. Od roku 2001 navrhujeme, stavíme a řídíme kompletní interiéry kanceláří i komerčních prostor pod jednou střechou. Showroom máme v Brně.
 
 ----
 
-Meta-title: 
+Meta-title: O nás: architektura, stavba a projektové řízení 
 
 ----
 
@@ -284,21 +275,17 @@ Robots-snippet:
 
 People:
 
+- page://Vn7UAPJpbzKcJRef
+- page://TUKufl2e8o0oeSa6
+- page://6GNx5t4MudcibOyo
+- page://VtQA7gUbIT699Rjx
+- page://9Ye4fdvRH4vgblfA
+- page://ubx6EuiqnsTkHcD5
+- page://aukzUj2aRR4E5HZo
+- page://5iElQtCo7vK32uCW
 - page://B16gOIE45vW4gRog
-- page://r1mKATKIxPEjnSYA
 - page://FHQvOe3o8GYV6EL7
-- page://P12PzzEaIG3G9veZ
 - page://SGCtsAHVoB3rp6GJ
-- page://rBG5Hy5aHcRklGCK
-- page://sdKfbevBvDI0QQYu
-- page://j7OFgy27MrLYmUYE
-- page://R4Iha5xmNwtS9was
-- page://qzVvrzr9TWqgD8v9
-- page://vCYnLdqNuwFkIW8u
-- page://FHUf0apPGTquxyNz
-- page://lPRN2s4SURhm8kXl
-- page://qa9IrJRRv55DukTL
-- page://pPQBZruv0cF0Y110
 
 ----
 
