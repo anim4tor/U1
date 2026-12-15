@@ -16,7 +16,7 @@ $similarProjects = $similarProjects ?? $page->siblings()->listed()->not($page)->
 <section class="about project-intro radius" theme="invert" aria-label="O projektu">
 	<div data-scroll class="grid__4 gap__3 mobile:grid__1 inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3">
 		
-		<!-- Levý sloupec: Popis a Služby v projektu -->
+		<!-- Levý sloupec: O projektu & CTA -->
 		<div class="span__2 mobile:span__1 flex flex__dir__col justify__space-between gap__2">
 			<div class="grid gap__2">
 				
@@ -29,45 +29,6 @@ $similarProjects = $similarProjects ?? $page->siblings()->listed()->not($page)->
 				<?php endif ?>
 
 			</div>
-
-				<?php 
-				$rawSolutions = $page->solutions()->isNotEmpty() ? $page->solutions()->split() : [];
-				$resolvedSolutions = [];
-				$solAliases = [
-					'nabytek-na-miru' => 'interior-tailoring',
-					'projektovy-management' => 'project-management',
-				];
-				foreach ($rawSolutions as $sol) {
-					$solClean = trim((string)$sol);
-					if ($solClean === '') continue;
-					$solSlug = Str::slug(preg_replace('#^services/#i', '', $solClean));
-					$mappedSlug = $solAliases[$solSlug] ?? $solSlug;
-					$solPage = site()->find('services/' . $mappedSlug)
-						?? page($solClean)
-						?? site()->index()->filterBy('intendedTemplate', 'solution')->filterBy('title', $solClean)->first();
-					$key = $solPage ? $solPage->slug() : $solSlug;
-					if (!isset($resolvedSolutions[$key])) {
-						$resolvedSolutions[$key] = [
-							'page'  => $solPage,
-							'label' => $solPage ? $solPage->title()->value() : $solClean,
-						];
-					}
-				}
-				if (!empty($resolvedSolutions)): 
-				?>
-					<div class="project-solutions grid gap__1">
-						<span class="label">Služby v projektu</span>
-						<div class="project-solutions__list flex gap__05">
-							<?php foreach ($resolvedSolutions as $item): ?>
-								<?php if ($item['page']): ?>
-									<a href="<?= $item['page']->url() ?>" class="button button--small button--tag" theme="ghost" hover="dark"><?= esc($item['label']) ?></a>
-								<?php else: ?>
-									<span class="button button--small button--tag op__7"><?= esc($item['label']) ?></span>
-								<?php endif ?>
-							<?php endforeach ?>
-						</div>
-					</div>
-				<?php endif ?>
 
 				<div class="">
 					<?= snippet('atoms/Button', [
