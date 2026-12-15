@@ -12,12 +12,12 @@ Menuheader:
 
 Menumain:
 
-- page://gMJ9MlLXvV9J1haq
 - page://2KXhsd8bxkU6MDcP
 - page://0j5PLDVM3c0BZlmY
 - page://YASipJpnQrG05UlL
 - page://9a41hc2Jz9NaZ0SH
-- page://VdrNcpDJpzhLQIxA
+- page://yAaVa524crrP12m4
+- page://OnxNo5NPXHwFBup4
 
 ----
 
@@ -36,10 +36,9 @@ Footerslogan: Dobrý design.<br>Dobrý byznys.
 Footerservices:
 
 - page://IFg7BzaJzY3lYxuN
-- page://tWASAQkaljyTUYxM
 - page://Ob1NrAjJLcuKIwUa
-- page://HVtP2o21xJQJFAZM
-- page://E13lclfMHMJKVCUH
+- page://2Ll0juXi1rbF8Cip
+- page://tWASAQkaljyTUYxM
 
 ----
 
@@ -54,14 +53,11 @@ Nejedlého 373/1
 
 ----
 
-Footeraddressprahatitle: Praha
+Footeraddressprahatitle: 
 
 ----
 
-Footeraddressprahatext:
-
-Na Valentince 3336/4
-150 00 Praha 5
+Footeraddressprahatext: 
 
 ----
 
@@ -73,7 +69,7 @@ Footeremail2: sales@u1.cz
 
 ----
 
-Ctacontact: [{"content":{"image":["file://WEVIRVoPipvIkHdc"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"1492caef-0576-4ba9-b413-d5c9f6f2fb6e","isHidden":false,"type":"image"},{"content":{"text":"<p>Kontakt</p>","mod":"","face":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d9e34b8c-6cd1-4240-b923-d9acab45217a","isHidden":true,"type":"label"},{"content":{"text":"Proberme vaše kanceláře","level":"h2","mod":"m","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"cca7af1a-8a67-4bac-abb7-4248428c7344","isHidden":false,"type":"heading"},{"content":{"href":"","target":"false","label":"Domluvit schůzku","counter":[],"theme":"acc","hover":"invert","size":"default","icon":"arrow-right","hasreveal":"true","bid":"","attr":"data-contact-toggle=\"inquiry\"","css":"","node":""},"id":"c32b7557-d654-4960-b1fc-925674f89043","isHidden":false,"type":"button"}]
+Ctacontact: [{"content":{"image":["file://WEVIRVoPipvIkHdc"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"1492caef-0576-4ba9-b413-d5c9f6f2fb6e","isHidden":false,"type":"image"},{"content":{"text":"<p>Kontakt</p>","mod":"","face":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d9e34b8c-6cd1-4240-b923-d9acab45217a","isHidden":true,"type":"label"},{"content":{"text":"Proberme váš interiér","level":"h2","mod":"m","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"cca7af1a-8a67-4bac-abb7-4248428c7344","isHidden":false,"type":"heading"},{"content":{"href":"","target":"false","label":"Domluvit schůzku","counter":[],"theme":"acc","hover":"invert","size":"default","icon":"arrow-right","hasreveal":"true","bid":"","attr":"data-contact-toggle=\"inquiry\"","css":"","node":""},"id":"c32b7557-d654-4960-b1fc-925674f89043","isHidden":false,"type":"button"}]
 
 ----
 

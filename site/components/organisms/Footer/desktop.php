@@ -1,10 +1,9 @@
 <?php
 $featuredServices = [
-	'services/offices' => 'Kanceláře na klíč',
-	'services/interior-design' => 'Návrh interiéru',
+	'services/offices' => 'Interiér na klíč',
 	'services/fit-out' => 'Fit-out a refit',
-	'services/interior-tailoring' => 'Nábytek na míru',
-	'services/realizace-pro-architekty' => 'Pro architekty',
+	'services/furniture' => 'Nábytek a vybavení',
+	'services/interior-design' => 'Návrh interiéru',
 ];
 
 $footerServices = ($site->footerServices()->isNotEmpty())
@@ -20,8 +19,8 @@ if (!$hasCta && method_exists($page, 'resolvedCta')) {
 $slogan = $site->footerSlogan()->isNotEmpty() ? $site->footerSlogan() : 'Dobrý design.<br>Dobrý byznys.';
 $brnoTitle = $site->footerAddressBrnoTitle()->or('Brno, sídlo');
 $brnoText = $site->footerAddressBrnoText()->isNotEmpty() ? nl2br($site->footerAddressBrnoText()->value()) : "Nejedlého 373/1<br>638 00 Brno-Lesná";
-$prahaTitle = $site->footerAddressPrahaTitle()->or('Praha');
-$prahaText = $site->footerAddressPrahaText()->isNotEmpty() ? nl2br($site->footerAddressPrahaText()->value()) : "Na Valentince 3336/4<br>150 00 Praha 5";
+$prahaTitle = $site->footerAddressPrahaTitle()->value();
+$prahaText = $site->footerAddressPrahaText()->isNotEmpty() ? nl2br($site->footerAddressPrahaText()->value()) : '';
 $email1 = $site->footerEmail1()->or($site->contactEmail()->or('info@u1.cz'));
 $email2 = $site->footerEmail2()->or('sales@u1.cz');
 ?>
@@ -91,10 +90,12 @@ $email2 = $site->footerEmail2()->or('sales@u1.cz');
 						<span class="strong op__10"><?= esc($brnoTitle) ?></span>
 						<span class="op__7"><?= $brnoText ?></span>
 					</address>
-					<address class="footer__address">
-						<span class="strong op__10"><?= esc($prahaTitle) ?></span>
-						<span class="op__7"><?= $prahaText ?></span>
-					</address>
+					<?php if (!empty($prahaText)): ?>
+						<address class="footer__address">
+							<?php if (!empty($prahaTitle)): ?><span class="strong op__10"><?= esc($prahaTitle) ?></span><?php endif ?>
+							<span class="op__7"><?= $prahaText ?></span>
+						</address>
+					<?php endif ?>
 				</div>
 			</div>
 

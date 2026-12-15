@@ -14,11 +14,11 @@ Cta:
 
 ----
 
-Meta-description: 
+Meta-description: Články o návrhu a realizaci kanceláří, nábytku a pracovním prostředí. Návody s čísly z našich realizací, novinky ze studia a zmínky v médiích.
 
 ----
 
-Meta-title: 
+Meta-title: Feed: články o kancelářích a interiérech
 
 ----
 
