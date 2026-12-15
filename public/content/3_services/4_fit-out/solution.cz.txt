@@ -48,9 +48,20 @@ Includes:
 - 
   title: "Předání a péče po dokončení"
   text: "Projdeme s vámi hotovou stavbu a předáme domluvené podklady. Pokud zbývá něco doladit, zapíšeme to a domluvíme termín. Po předání se na nás můžete obrátit, když bude potřeba něco dořešit."
+
+----
+
+Extrasheadline: Doplňkové služby
+
+----
+
+Extras:
+
 - 
   title: "Nábytek, vybavení a dekorace"
   text: "Na přání dodáme typový nábytek, nábytek na míru i dekorace. Dopravu a montáž sladíme s dokončením stavby."
+  linklabel: "Více o nábytku a vybavení"
+  linkurl: "services/furniture"
 
 ----
 
@@ -165,6 +176,10 @@ Workmodel: Design & Build nebo samostatně
 ----
 
 Location: Celá Česká republika
+
+----
+
+Sidebarmode: scope
 
 ----
 

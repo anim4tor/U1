@@ -55,6 +55,10 @@ Location: Celá Česká republika
 
 ----
 
+Sidebarmode: none
+
+----
+
 Cover: - file://njcpg33xg0KlytJX
 
 ----

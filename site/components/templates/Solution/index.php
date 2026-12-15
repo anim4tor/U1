@@ -13,8 +13,35 @@ $perex = $page->intro()->isNotEmpty() ? $page->intro()->inline() : ($page->excer
 $workModel = $page->workModel()->isNotEmpty() ? $page->workModel()->value() : ($page->content()->has('model') && $page->content()->get('model')->isNotEmpty() ? $page->content()->get('model')->value() : 'Design & Build (jedna smlouva)');
 $location = $page->location()->or('Celá ČR a Slovensko');
 
-// Co služba zahrnuje
-$includes = $page->includes()->toStructure();
+// Co služba zahrnuje & Doplňkové služby
+$includes   = $page->includes()->toStructure();
+$extras     = $page->extras()->toStructure();
+$storySteps = $page->storySteps()->toStructure();
+$teamRoles  = $page->teamRoles()->toStructure();
+
+// Režim levého sticky panelu (auto | scope | specs | none)
+$rawSidebarMode = $page->sidebarMode()->isNotEmpty() ? $page->sidebarMode()->value() : 'auto';
+if (in_array($rawSidebarMode, ['scope', 'specs', 'none'], true)) {
+    $sidebarMode = $rawSidebarMode;
+} elseif ($category === 'Obory a prostory') {
+    $sidebarMode = 'none';
+} elseif ($includes->isNotEmpty() && $storySteps->isNotEmpty()) {
+    $sidebarMode = 'scope';
+} else {
+    $sidebarMode = 'specs';
+}
+
+// Helper pro převod relativní cesty i plné URL na odkaz
+$resolveLinkUrl = function ($rawUrl) {
+    $u = trim((string)$rawUrl);
+    if ($u === '') {
+        return null;
+    }
+    if (preg_match('#^(https?:|mailto:|tel:|/)#i', $u)) {
+        return $u;
+    }
+    return url($u);
+};
 
 // Související realizace
 $relatedProjects = $page->relatedprojects()->toPages();
@@ -94,66 +121,148 @@ if (count($storyImages) < 4) {
 ]) ?>
 
 
-<!-- Hlavní sekce: O službě & Parametry (U1 Design System) -->
+<!-- Hlavní sekce: O službě & Levý sticky panel (U1 Design System) -->
 <section class="about solution-intro radius-t__0" aria-label="O službě">
 	<div class="bg absolute inset__stretch radius-b radius-t__0" theme="dark"></div>
-	<div data-scroll class="grid__8 place__start-stretch gap__3 mobile:grid__1 inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3 color__invert relative">
-		<!-- Pravý sloupec: Specifikace služby & Další služby -->
-		<div class="span__3 sticky top__3 mobile:span__1 solution-specs grid gap__2 align__start" data-scroll>
-			
-			<div class="grid gap__1">
-				
-			<div class="grid__2 place__start-start gap__2 border__top inner-y__05 mobile:gap__1">
-				<?= snippet('atoms/Label', ['text' => 'Model']) ?>
-				<p class="font__size__default"><?= esc($workModel) ?></p>
-			</div>
+	<div data-scroll class="<?= $sidebarMode === 'none' ? 'grid__1' : 'grid__8 place__start-stretch gap__3 mobile:grid__1' ?> inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3 color__invert relative">
 
-			<div class="grid__2 place__start-start gap__2 border__top inner-y__05 mobile:gap__1">
-				<?= snippet('atoms/Label', ['text' => 'Působnost']) ?>
-				<p class="font__size__default"><?= esc($location) ?></p>
-			</div>
-
-			<?php if ($relatedProjects->first()): ?>
-				<div class="grid__2 place__start-start gap__2 border__top inner-y__05 mobile:gap__1">
-					<?= snippet('atoms/Label', ['text' => 'Příklad z praxe']) ?>
-					<p class="font__size__default">
-						<a href="<?= $relatedProjects->first()->url() ?>" class="link font__weight__600">
-							<?= esc($relatedProjects->first()->title()) ?>
-						</a>
-					</p>
-				</div>
-			<?php endif ?>
-
-			</div>
-
-			<div class="inner-t__1">
-				<?= snippet('atoms/Button', [
-					'label' => 'Poptat službu',
-					'icon'  => 'arrow-right',
-					'theme' => 'acc',
-					'hover' => 'dark',
-					'node'  => 'data-contact-toggle="inquiry"'
-				]) ?>
-			</div>
-
-			<!-- Další služby -->
-			<?php if ($otherSolutions->isNotEmpty()): ?>
-				<div class="grid gap__1 inner-t__2">
-					<?= snippet('atoms/Label', ['text' => 'Další služby']) ?>
-					<div class="grid gap__0">
-						<?php foreach ($otherSolutions as $sol): ?>
-							<a href="<?= $sol->url() ?>" class="flex justify__space-between align__center inner-y__05 border__bottom link">
-								<span class="font__size__default"><?= esc($sol->title()) ?></span>
-								<span class="color__acc font__size__small">→</span>
-							</a>
-						<?php endforeach ?>
+		<?php if ($sidebarMode === 'scope'): ?>
+			<!-- Levý sticky panel: Co je součástí služby + Doplňkové služby + Poptat službu -->
+			<aside class="span__3 sticky top__3 mobile:static mobile:span__1 solution-sidebar solution-sidebar--scope grid gap__2 align__start" aria-label="<?= esc($page->includesHeadline()->or('Co je součástí služby')) ?>">
+				<?php if ($includes->isNotEmpty()): ?>
+					<div class="solution-scope__group grid gap__1">
+						<h2 class="font__size__3 font__weight__500"><?= esc($page->includesHeadline()->or('Co je součástí služby')) ?></h2>
+						<div class="solution-scope__list">
+							<?php foreach ($includes as $item): ?>
+								<?php
+								$itemLinkUrl   = $resolveLinkUrl($item->linkUrl()->value());
+								$itemLinkLabel = trim((string)$item->linkLabel()->value());
+								?>
+								<details class="solution-scope__item">
+									<summary class="solution-scope__summary">
+										<span class="solution-scope__title"><?= esc($item->title()) ?></span>
+										<span class="solution-scope__icon" aria-hidden="true"><span></span><span></span></span>
+									</summary>
+									<?php if ($item->text()->isNotEmpty() || ($itemLinkUrl && $itemLinkLabel !== '')): ?>
+										<div class="solution-scope__body">
+											<?php if ($item->text()->isNotEmpty()): ?>
+												<p><?= esc($item->text()) ?></p>
+											<?php endif ?>
+											<?php if ($itemLinkUrl && $itemLinkLabel !== ''): ?>
+												<a href="<?= esc($itemLinkUrl) ?>" class="solution-scope__link link">
+													<span><?= esc($itemLinkLabel) ?></span>
+													<span class="color__acc" aria-hidden="true">→</span>
+												</a>
+											<?php endif ?>
+										</div>
+									<?php endif ?>
+								</details>
+							<?php endforeach ?>
+						</div>
 					</div>
+				<?php endif ?>
+
+				<?php if ($extras->isNotEmpty()): ?>
+					<div class="solution-scope__group solution-scope__extras grid gap__1">
+						<h2 class="font__size__3 font__weight__500"><?= esc($page->extrasHeadline()->or('Doplňkové služby')) ?></h2>
+						<div class="solution-scope__list">
+							<?php foreach ($extras as $extra): ?>
+								<?php
+								$extraLinkUrl   = $resolveLinkUrl($extra->linkUrl()->value());
+								$extraLinkLabel = trim((string)$extra->linkLabel()->value());
+								?>
+								<details class="solution-scope__item">
+									<summary class="solution-scope__summary">
+										<span class="solution-scope__title"><?= esc($extra->title()) ?></span>
+										<span class="solution-scope__icon" aria-hidden="true"><span></span><span></span></span>
+									</summary>
+									<?php if ($extra->text()->isNotEmpty() || ($extraLinkUrl && $extraLinkLabel !== '')): ?>
+										<div class="solution-scope__body">
+											<?php if ($extra->text()->isNotEmpty()): ?>
+												<p><?= esc($extra->text()) ?></p>
+											<?php endif ?>
+											<?php if ($extraLinkUrl && $extraLinkLabel !== ''): ?>
+												<a href="<?= esc($extraLinkUrl) ?>" class="solution-scope__link link">
+													<span><?= esc($extraLinkLabel) ?></span>
+													<span class="color__acc" aria-hidden="true">→</span>
+												</a>
+											<?php endif ?>
+										</div>
+									<?php endif ?>
+								</details>
+							<?php endforeach ?>
+						</div>
+					</div>
+				<?php endif ?>
+
+				<div class="solution-scope__cta inner-t__05">
+					<?= snippet('atoms/Button', [
+						'label' => 'Poptat službu',
+						'icon'  => 'arrow-right',
+						'theme' => 'acc',
+						'hover' => 'dark',
+						'node'  => 'data-contact-toggle="inquiry"'
+					]) ?>
 				</div>
-			<?php endif ?>
-		</div>
-		<div></div>
-		<!-- Hlavní sloupec: Popis, rozsah a příběh zakázky (roztažený sloupec span__5) -->
-		<div class="span__4 mobile:span__1 flex flex__dir__col gap__3">
+			</aside>
+			<div class="solution-spacer"></div>
+
+		<?php elseif ($sidebarMode === 'specs'): ?>
+			<!-- Levý sticky panel: Specifikace služby & Další služby -->
+			<aside class="span__3 sticky top__3 mobile:static mobile:span__1 solution-specs grid gap__2 align__start" data-scroll aria-label="Parametry služby">
+				<div class="grid gap__1">
+					<div class="grid__2 place__start-start gap__2 border__top inner-y__05 mobile:gap__1">
+						<?= snippet('atoms/Label', ['text' => 'Model']) ?>
+						<p class="font__size__default"><?= esc($workModel) ?></p>
+					</div>
+
+					<div class="grid__2 place__start-start gap__2 border__top inner-y__05 mobile:gap__1">
+						<?= snippet('atoms/Label', ['text' => 'Působnost']) ?>
+						<p class="font__size__default"><?= esc($location) ?></p>
+					</div>
+
+					<?php if ($relatedProjects->first()): ?>
+						<div class="grid__2 place__start-start gap__2 border__top inner-y__05 mobile:gap__1">
+							<?= snippet('atoms/Label', ['text' => 'Příklad z praxe']) ?>
+							<p class="font__size__default">
+								<a href="<?= $relatedProjects->first()->url() ?>" class="link font__weight__600">
+									<?= esc($relatedProjects->first()->title()) ?>
+								</a>
+							</p>
+						</div>
+					<?php endif ?>
+				</div>
+
+				<div class="inner-t__1">
+					<?= snippet('atoms/Button', [
+						'label' => 'Poptat službu',
+						'icon'  => 'arrow-right',
+						'theme' => 'acc',
+						'hover' => 'dark',
+						'node'  => 'data-contact-toggle="inquiry"'
+					]) ?>
+				</div>
+
+				<!-- Další služby -->
+				<?php if ($otherSolutions->isNotEmpty()): ?>
+					<div class="grid gap__1 inner-t__2">
+						<?= snippet('atoms/Label', ['text' => 'Další služby']) ?>
+						<div class="grid gap__0">
+							<?php foreach ($otherSolutions as $sol): ?>
+								<a href="<?= $sol->url() ?>" class="flex justify__space-between align__center inner-y__05 border__bottom link">
+									<span class="font__size__default"><?= esc($sol->title()) ?></span>
+									<span class="color__acc font__size__small">→</span>
+								</a>
+							<?php endforeach ?>
+						</div>
+					</div>
+				<?php endif ?>
+			</aside>
+			<div class="solution-spacer"></div>
+		<?php endif ?>
+
+		<!-- Hlavní sloupec: Popis, rozsah (jen v režimu specs) a příběh zakázky -->
+		<div class="<?= $sidebarMode === 'none' ? 'solution-editorial' : 'span__4 mobile:span__1' ?> flex flex__dir__col gap__3">
 			<div class="grid gap__3">
 				
 				<div class="grid gap__1 place__start-start">
@@ -169,9 +278,8 @@ if (count($storyImages) < 4) {
 					<?php endif ?>
 				</div>
 
-
-				<!-- Co služba zahrnuje -->
-				<?php if ($includes->isNotEmpty()): ?>
+				<!-- Co služba zahrnuje (v hlavním sloupci pouze když není v levém panelu) -->
+				<?php if ($sidebarMode !== 'scope' && $includes->isNotEmpty()): ?>
 					<div class="solution-includes grid gap__1">
 						<h3 class="larger"><?= esc($page->includesHeadline()->or('Co služba zahrnuje')) ?></h3>
 						<ul class="grid gap__1 list-unstyled">
@@ -190,39 +298,9 @@ if (count($storyImages) < 4) {
 							<?php endforeach ?>
 						</ul>
 					</div>
-				<?php else: ?>
-					<div class="solution-includes grid gap__1">
-						<h3 class="larger"><?= esc($page->includesHeadline()->or('Co služba zahrnuje')) ?></h3>
-						<ul class="grid gap__1 list-unstyled">
-							<li class="flex gap__1 align__start relative">
-								<span class="color__acc font__size__small shrink__0">✓</span>
-								<span>Architektonická studie a dispoziční řešení prostoru (space planning)</span>
-							</li>
-							<li class="flex gap__1 align__start relative">
-								<span class="color__acc font__size__small shrink__0">✓</span>
-								<span>Příprava rozpočtu, harmonogramu a technické koordinace</span>
-							</li>
-							<li class="flex gap__1 align__start relative">
-								<span class="color__acc font__size__small shrink__0">✓</span>
-								<span>Stavební úpravy, SDK příčky, skleněné stěny, podlahy a elektroinstalace</span>
-							</li>
-							<li class="flex gap__1 align__start relative">
-								<span class="color__acc font__size__small shrink__0">✓</span>
-								<span>Výroba autorského i atypického nábytku z vlastního závodu U1</span>
-							</li>
-							<li class="flex gap__1 align__start relative">
-								<span class="color__acc font__size__small shrink__0">✓</span>
-								<span>Autorský a technický dozor po celou dobu realizace až po předání</span>
-							</li>
-						</ul>
-					</div>
 				<?php endif ?>
 
 				<!-- Příběh / postup zakázky z Kirby Panelu -->
-				<?php 
-				$storySteps = $page->storySteps()->toStructure();
-				$teamRoles  = $page->teamRoles()->toStructure();
-				?>
 				<?php if ($storySteps->isNotEmpty()): ?>
 					<div class="solution-story grid gap__3" data-scroll>
 						<?php if ($page->storyHeading()->isNotEmpty() || $page->storyIntro()->isNotEmpty()): ?>

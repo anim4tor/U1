@@ -77,6 +77,17 @@ tabs:
             type: text
             placeholder: "např. Celá Česká republika a Slovensko"
 
+          sidebarMode:
+            label: Levý sticky panel
+            type: select
+            default: auto
+            options:
+              auto: Automaticky (podle obsahu služby)
+              scope: Rozsah služby (akordeony Co je součástí + Doplňkové služby)
+              specs: Parametry (Model, Působnost, Příklad z praxe + Další služby)
+              none: Bez levého panelu (oborové stránky)
+            help: U hlavních služeb s příběhem se v levém panelu zobrazuje „Co je součástí služby“. U řemesel parametry a u oborů čistý obsah bez panelu.
+
   # 2. CO SLUŽBA ZAHRNUJE
   # ----------------------------------------
   includes:
@@ -89,16 +100,22 @@ tabs:
             type: info
             theme: info
             text: |
-              **Rozsah a činnosti služby (Co zahrnuje)**
-              Konkrétní činnosti, které v rámci této služby pro klienta zajišťujeme (např. *Analýza prostoru, Výkresová dokumentace, Výběr materiálů, Autorský dozor* apod.).
+              **Rozsah a činnosti služby (Co je součástí služby)**
+              - U hlavních služeb (režim levého panelu *Rozsah služby*) se položky zobrazují jako rozbalovací akordeony přímo v levém sticky panelu spolu s volitelnou sekcí **Doplňkové služby**.
+              - U specializovaných řemesel (režim *Parametry*) se položky zobrazují v hlavním obsahovém sloupci.
 
           includesHeadline:
-            label: Nadpis sekce Co zahrnuje
+            label: Nadpis sekce Co je součástí služby
             type: text
-            default: Co zahrnuje
+            default: Co je součástí služby
           includes:
-            label: Položky Co zahrnuje
+            label: Položky Co je součástí služby
             type: structure
+            columns:
+              title:
+                width: 1/2
+              text:
+                width: 1/2
             fields:
               title:
                 label: Název položky / činnosti
@@ -108,6 +125,51 @@ tabs:
                 label: Detailnější popis (volitelný)
                 type: textarea
                 width: 1/2
+              linkLabel:
+                label: Text odkazu v rozbalení (volitelné)
+                type: text
+                width: 1/2
+                placeholder: "např. Více o nábytku a vybavení"
+              linkUrl:
+                label: Cílová URL / cesta odkazu (volitelné)
+                type: text
+                width: 1/2
+                placeholder: "např. services/furniture"
+
+          extrasSectionHeadline:
+            type: headline
+            label: Doplňkové služby (volitelná sekce v levém panelu)
+          extrasHeadline:
+            label: Nadpis doplňkových služeb
+            type: text
+            default: Doplňkové služby
+          extras:
+            label: Položky doplňkových služeb
+            type: structure
+            columns:
+              title:
+                width: 1/2
+              linkLabel:
+                width: 1/2
+            fields:
+              title:
+                label: Název doplňkové služby
+                type: text
+                width: 1/2
+              text:
+                label: Popis doplňkové služby
+                type: textarea
+                width: 1/2
+              linkLabel:
+                label: Text odkazu (volitelné)
+                type: text
+                width: 1/2
+                placeholder: "např. Více o nábytku a vybavení"
+              linkUrl:
+                label: Cílová URL / cesta odkazu (volitelné)
+                type: text
+                width: 1/2
+                placeholder: "např. services/furniture"
 
   # 3. PŘÍBĚH ZAKÁZKY & ROLE TÝMU
   # ----------------------------------------

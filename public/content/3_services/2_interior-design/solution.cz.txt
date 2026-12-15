@@ -145,6 +145,10 @@ Location: Celá Česká republika
 
 ----
 
+Sidebarmode: scope
+
+----
+
 Cover: - file://B3qzowr055hl3ljC
 
 ----

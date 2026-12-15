@@ -70,7 +70,11 @@ Workmodel: Součást fit-outu nebo samostatně
 
 ----
 
-Location: Celá Česká republika a Slovensko
+Location: Celá Česká republika a Slovensko
+
+----
+
+Sidebarmode: specs
 
 ----
 
