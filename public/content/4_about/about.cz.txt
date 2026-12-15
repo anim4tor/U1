@@ -165,73 +165,49 @@ Clientsheading: Pro koho pracujeme
 Clients:
 
 - 
-  name: Direct pojišťovna
+  name: Kapitol
   logo:
-    - file://QX2VMaEM56TeJWbf
+    - file://moaOyIvHoRhLEvSp
 - 
-  name: Plzeňský Prazdroj
+  name: Deva FM
   logo:
-    - file://7sawzNhX4zYkvOzK
+    - file://iyVu5W1rXi8brvvi
 - 
-  name: Siemens Healthineers
+  name: FCC
   logo:
-    - file://QXxbYFkQYa4TUZoT
-- 
-  name: STRV
-  logo:
-    - file://DoC7aXFJhftw8nr8
-- 
-  name: IBM
-  logo:
-    - file://p98R9ef4MCyrcOGq
-- 
-  name: Kentico
-  logo:
-    - file://AqUKk2DJpa0v0Ls7
-- 
-  name: Atlas Copco
-  logo:
-    - file://JwHQpNCSvPNv4yzp
-- 
-  name: Continental
-  logo:
-    - file://q03P0GHLEAJbgvRY
-- 
-  name: Smurfit Westrock
-  logo:
-    - file://zLWru0NoXRpin89G
-- 
-  name: CTP
-  logo:
-    - file://ubXf9A2Ebnzfqer8
+    - file://9pNwgTgtfQSCEh1p
 - 
   name: Hartmann Rico
   logo:
-    - file://obFPkjO0fCedvCsE
+    - file://vaWS9uVgTp02Tku1
 - 
-  name: Konica Minolta
+  name: Direct pojišťovna
   logo:
-    - file://RwRq7E8Dc89TeD0n
+    - file://6oHHdzm9vCig4TvM
 - 
-  name: Miele
+  name: Volareza
   logo:
-    - file://ZeefyLV9UJSFGDQ9
+    - file://JYrpXdvW5NVDqGR7
 - 
-  name: Grundfos
+  name: Plzeňský Prazdroj
   logo:
-    - file://MNRavDK1kaTNIanK
+    - file://pbVppdp7O58ODPXm
 - 
-  name: Phonexia
+  name: Ortho Dent
   logo:
-    - file://ZtQHg3Sep0k2nQg8
+    - file://ocZjfxVFLBoxuDg8
 - 
-  name: Purple Technology
+  name: Cosmonde
   logo:
-    - file://H6EG9nKGncZxmmWZ
+    - file://ARyonFxHAdfFQ3OU
 - 
-  name: Seyfor
+  name: CTP
   logo:
-    - file://CtRkcX60Ww0ap9fB
+    - file://fnCkEk6ichKXqhYd
+- 
+  name: Smurfit Westrock
+  logo:
+    - file://1eO9IlkwVJx7pqvp
 
 ----
 

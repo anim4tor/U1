@@ -49,9 +49,34 @@ if ($page->cooperationItems()->isNotEmpty()) {
 if (empty($items)) {
     $items = $defaultItems;
 }
+
+$designItems = [];
+if ($page->designOptionsItems()->isNotEmpty()) {
+    foreach ($page->designOptionsItems()->toStructure() as $dItem) {
+        $rawUrl = trim($dItem->url()->value());
+        $hash = '';
+        if (str_contains($rawUrl, '#')) {
+            [$pathPart, $hashPart] = explode('#', $rawUrl, 2);
+            $hash = '#' . $hashPart;
+        } else {
+            $pathPart = $rawUrl;
+        }
+        $pathPart = trim($pathPart, '/');
+        if ($pathPart && ($targetPage = page($pathPart))) {
+            $targetUrl = $targetPage->url() . $hash;
+        } else {
+            $targetUrl = url($pathPart ?: 'services/interior-design') . $hash;
+        }
+        $designItems[] = [
+            'title' => $dItem->title()->value(),
+            'text'  => $dItem->text()->value(),
+            'url'   => $targetUrl
+        ];
+    }
+}
 ?>
 <section class="cooperation radius" theme="light" data-scroll>
-	<div class="grid place__start-stretch gap__1 inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3">
+	<div class="grid place__start-stretch gap__2 inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3">
 		<div class="grid gap__1 span__4" data-scroll>
 			<?= snippet('atoms/Label', ['text' => $title]) ?>
 		</div>
@@ -82,6 +107,38 @@ if (empty($items)) {
 				</a>
 			<?php endforeach ?>
 		</div>
+
+		<?php if (!empty($designItems)): ?>
+			<details class="cooperation-design span__4 img__radius border__subtle inner__1.5" theme="invert" data-scroll>
+				<summary class="flex justify__space-between align__center gap__1 cursor__pointer" style="list-style:none;">
+					<div class="grid gap__05">
+						<?= snippet('atoms/Label', ['text' => $page->designOptionsBadge()->or('Návrh interiéru')]) ?>
+						<h3 class=""><?= esc($page->designOptionsTitle()->or('Začneme návrhem')) ?></h3>
+						<p class="font__size__default op__7"><?= esc($page->designOptionsText()->or('Vyberte si, co má na návrh navázat.')) ?></p>
+					</div>
+					<?= snippet('atoms/Button', [
+						'label' => false,
+						'icon'  => 'arrow-down',
+						'css'   => 'shrink__0',
+						'theme' => 'ghost',
+						'hover' => 'dark',
+						'tag'   => 'span',
+						'node'  => 'tabindex="-1" aria-hidden="true"'
+					]) ?>
+				</summary>
+				<div class="grid__3 gap__2 inner-t__1.5 mobile:grid__1">
+					<?php foreach ($designItems as $dItem): ?>
+						<a href="<?= esc($dItem['url']) ?>" class="grid place__space-between-stretch gap__1 border__top inner-t__1 link">
+							<div class="grid gap__05">
+								<strong class="font__size__default font__weight__600"><?= esc($dItem['title']) ?></strong>
+								<p class="font__size__small op__7"><?= esc($dItem['text']) ?></p>
+							</div>
+							<span class="color__acc font__size__small">→</span>
+						</a>
+					<?php endforeach ?>
+				</div>
+			</details>
+		<?php endif ?>
 	</div>
 </section>
 

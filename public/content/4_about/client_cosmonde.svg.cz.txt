@@ -1,0 +1,9 @@
+Alt: Cosmonde
+
+----
+
+Template: logo
+
+----
+
+Uuid: ARyonFxHAdfFQ3OU

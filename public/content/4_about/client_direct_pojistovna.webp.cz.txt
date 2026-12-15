@@ -1,0 +1,9 @@
+Alt: Direct pojišťovna
+
+----
+
+Template: logo
+
+----
+
+Uuid: 6oHHdzm9vCig4TvM

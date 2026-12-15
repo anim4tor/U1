@@ -1,0 +1,9 @@
+Alt: iDNES.cz
+
+----
+
+Template: logo
+
+----
+
+Uuid: XhZ7pFNrGLX8zxb7

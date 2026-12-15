@@ -1,0 +1,9 @@
+Alt: Smurfit Westrock
+
+----
+
+Template: logo
+
+----
+
+Uuid: 1eO9IlkwVJx7pqvp

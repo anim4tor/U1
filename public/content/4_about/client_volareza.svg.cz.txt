@@ -1,0 +1,9 @@
+Alt: Volareza
+
+----
+
+Template: logo
+
+----
+
+Uuid: JYrpXdvW5NVDqGR7

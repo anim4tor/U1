@@ -1,0 +1,9 @@
+Alt: Podnikatel.cz
+
+----
+
+Template: logo
+
+----
+
+Uuid: qIa9RjBoX9CeKVsy

@@ -1,0 +1,9 @@
+Alt: Ortho Dent
+
+----
+
+Template: logo
+
+----
+
+Uuid: ocZjfxVFLBoxuDg8

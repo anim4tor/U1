@@ -1,0 +1,9 @@
+Alt: Plzeňský Prazdroj
+
+----
+
+Template: logo
+
+----
+
+Uuid: pbVppdp7O58ODPXm

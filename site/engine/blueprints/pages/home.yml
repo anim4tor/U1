@@ -205,6 +205,78 @@ tabs:
                 width: 1/3
                 default: false
 
+          designOptionsHeadline:
+            type: headline
+            label: Rozbalovací karta „Návrh interiéru“
+          designOptionsBadge:
+            label: Štítek karty
+            type: text
+            default: Návrh interiéru
+            width: 1/3
+          designOptionsTitle:
+            label: Nadpis karty
+            type: text
+            default: Začneme návrhem
+            width: 1/3
+          designOptionsText:
+            label: Popis karty
+            type: text
+            default: Vyberte si, co má na návrh navázat.
+            width: 1/3
+          designOptionsItems:
+            label: Podvarianty návrhu (3 položky)
+            type: structure
+            fields:
+              title:
+                label: Název varianty
+                type: text
+                width: 1/2
+              url:
+                label: Odkaz (slug nebo kotva)
+                type: text
+                width: 1/2
+              text:
+                label: Popis varianty
+                type: textarea
+
+          sectorsHeadline:
+            type: headline
+            label: Sekce Obory (Neděláme jen kanceláře)
+          sectorsHeading:
+            label: Nadpis sekce oborů
+            type: text
+            default: Neděláme jen kanceláře
+          sectorsItems:
+            label: Oborové karty
+            type: structure
+            columns:
+              title:
+                label: Obor / Prostor
+                width: 1/2
+              url:
+                label: Odkaz
+                width: 1/2
+            fields:
+              title:
+                label: Název oboru
+                type: text
+                width: 1/2
+              url:
+                label: Odkaz (slug)
+                type: text
+                width: 1/2
+              text:
+                label: Krátký popis
+                type: textarea
+              image:
+                label: Fotografie
+                type: files
+                max: 1
+                multiple: false
+                image:
+                  cover: true
+                  ratio: 4/3
+
   # 4. TÝM & DŮVĚRA
   # ----------------------------------------
   trust:
@@ -232,6 +304,14 @@ tabs:
           teams:
             extends: fields/section
             label: Týmy (label, nadpis, text, tlačítko)
+
+          clientsHomeHeadline:
+            type: headline
+            label: Pro koho pracujeme (Klienti)
+          clientsHomeInfo:
+            type: info
+            theme: positive
+            text: "Loga klientů v běžícím pásu na Homepage (sekce 11_clients) se načítají centrálně ze stránky O nás → záložka Klienti (DRY)."
 
           recognitionHeadline:
             type: headline

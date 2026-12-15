@@ -1,0 +1,9 @@
+Alt: Hospodářské noviny
+
+----
+
+Template: logo
+
+----
+
+Uuid: 8OAhpCvGHuseFRPs

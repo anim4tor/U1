@@ -38,11 +38,14 @@ $itemIndex  = 0;
 			$label = $figure->label()->value();
 		}
 		$targetNumber = preg_replace('/[^0-9]/', '', (string)$rawNum);
+		$suffix = preg_replace('/^[0-9\s]+/', '', trim((string)$rawNum));
 		?>
 		<?php if ($isColumns) : ?>
 			<div class="grid gap__05 align__start border__top inner-t__1 mobile:inner-t__05" data-scroll>
 				<?php if (!empty($targetNumber)) : ?>
-					<div class="font__size__1 color__acc font__weight__600 carousel-counter" data-target="<?= esc($targetNumber) ?>"></div>
+					<div class="flex align__baseline font__size__1 color__acc font__weight__600">
+						<div class="carousel-counter" data-target="<?= esc($targetNumber) ?>"></div><?php if ($suffix !== ''): ?><span><?= esc($suffix) ?></span><?php endif ?>
+					</div>
 				<?php else : ?>
 					<div class="font__size__1 color__acc font__weight__600"><?= esc($rawNum) ?></div>
 				<?php endif ?>
@@ -53,7 +56,9 @@ $itemIndex  = 0;
 		<?php else : ?>
 			<div class="grid__3 gap__0 inner-y__05 align__start border__top<?= $isLast ? ' border__bottom' : '' ?> mobile:gap__05" data-scroll>
 				<?php if (!empty($targetNumber)) : ?>
-					<div class="font__size__1 color__acc font__weight__600 carousel-counter" data-target="<?= esc($targetNumber) ?>"></div>
+					<div class="flex align__baseline font__size__1 color__acc font__weight__600">
+						<div class="carousel-counter" data-target="<?= esc($targetNumber) ?>"></div><?php if ($suffix !== ''): ?><span><?= esc($suffix) ?></span><?php endif ?>
+					</div>
 				<?php else : ?>
 					<div class="font__size__1 color__acc font__weight__600"><?= esc($rawNum) ?></div>
 				<?php endif ?>
