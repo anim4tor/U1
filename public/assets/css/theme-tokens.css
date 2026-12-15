@@ -1,7 +1,7 @@
 /**
  * Design Tokens Live Export
  * Saved via Kirby Theme Panel Component
- * Synchronized with U1 Design System v65
+ * Synchronized with U1 Design System v66
  */
 
 :root {
@@ -141,4 +141,23 @@
     --line-height-small: 1.5;
     --letter-spacing-small: 0em;
     --text-transform-small: none;
+}
+
+/* Desktop škála podle klientského v66 (zmenšení ~10 % + horní limity na širokých monitorech) */
+@media (min-width: 1024px) {
+    :root {
+        --spacing: clamp(14px, 1.25vw, 23px);
+        --u: clamp(14px, 1.25vw, 23px);
+
+        --font-size-figure: clamp(60px, 6.25vw, 120px);
+        --font-size-1: clamp(36px, 3.35vw, 64px);
+        --font-size-2: clamp(36px, 3.35vw, 64px);
+        --font-size-large: clamp(26px, 2.25vw, 43px);
+        --font-size-3: clamp(19px, 1.5vw, 29px);
+        --font-size-4: clamp(19px, 1.5vw, 29px);
+        --font-size-default: clamp(15px, 1vw, 19px);
+        --font-size-button: clamp(11px, 0.75vw, 14px);
+        --font-size-label: clamp(11px, 0.75vw, 14px);
+        --font-size-small: clamp(11px, 0.75vw, 14px);
+    }
 }

@@ -306,7 +306,7 @@ if (count($storyImages) < 4) {
 						<?php if ($page->storyHeading()->isNotEmpty() || $page->storyIntro()->isNotEmpty()): ?>
 							<div class="grid gap__1 place__start-start">
 								<?php if ($page->storyHeading()->isNotEmpty()): ?>
-									<h2 class="larger"><?= esc($page->storyHeading()) ?></h2>
+									<h2><?= esc($page->storyHeading()) ?></h2>
 								<?php endif ?>
 								<?php if ($page->storyIntro()->isNotEmpty()): ?>
 									<div class="font__size__default op__8 leading__relaxed grid gap__1">

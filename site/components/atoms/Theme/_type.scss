@@ -67,6 +67,24 @@
     --line-height-small-fluid: 1.5;
 }
 
+/* Desktop škála podle klientského v66 (zmenšení ~10 % + horní limity na širokých monitorech) */
+@media (min-width: 1024px) {
+    :root {
+        --font-size-figure-fluid: clamp(60px, 6.25vw, 120px);
+        --font-size-1-fluid: clamp(36px, 3.35vw, 64px);
+        --font-size-2-fluid: clamp(36px, 3.35vw, 64px);
+        --font-size-large-fluid: clamp(26px, 2.25vw, 43px);
+        --font-size-3-fluid: clamp(19px, 1.5vw, 29px);
+        --font-size-4-fluid: clamp(19px, 1.5vw, 29px);
+        --font-size-5-fluid: clamp(15px, 1vw, 19px);
+        --font-size-6-fluid: clamp(15px, 1vw, 19px);
+        --font-size-default-fluid: clamp(15px, 1vw, 19px);
+        --font-size-button-fluid: clamp(11px, 0.75vw, 14px);
+        --font-size-label-fluid: clamp(11px, 0.75vw, 14px);
+        --font-size-small-fluid: clamp(11px, 0.75vw, 14px);
+    }
+}
+
 /*
     Levels
 */
