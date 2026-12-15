@@ -1,0 +1,67 @@
+Title: MS-INVEST
+
+----
+
+Hero: [{"content":{"text":"MS-INVEST","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-ms-invest","isHidden":false,"type":"heading"},{"content":{"image":["file://iHZlweTWfZCXsURV"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-ms-invest","isHidden":false,"type":"cover"},{"content":{"text":"(2023)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-ms-invest","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://iHZlweTWfZCXsURV
+
+----
+
+Intro: <p>Naším úkolem bylo vytvořit exkluzivní kanceláře ve dvou nejvyšších patrech paláce Trnitá. V realizaci jsme se zaměřili nejen na modern í standardy, ale i design, který odráží hodnoty firmy.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Naším úkolem bylo vytvořit exkluzivní kanceláře ve dvou nejvyšších patrech paláce Trnitá. V realizaci jsme se zaměřili nejen na moderní standardy, ale i design, který odráží hodnoty firmy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Prostory nabízí ohromující výhled na dominanty Brna, hrad Špilberk a katedrálu Petrov. Design jsme navrhli v souladu s logem společnosti s důrazem na profesionalitu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Fotografie: Jan Kuděj","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
+
+----
+
+Client: MS-INVEST
+
+----
+
+Date: 2023-01-01
+
+----
+
+Place: 
+
+----
+
+Size: 
+
+----
+
+Photo: Jan Kuděj
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: 
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://iHZlweTWfZCXsURV
+
+----
+
+Meta-title: MS-INVEST, realizace
+
+----
+
+Meta-description: Naším úkolem bylo vytvořit exkluzivní kanceláře ve dvou nejvyšších patrech paláce Trnitá. V realizaci jsme se zaměřili nejen na modern í standardy, ale i design, který odráží hodnoty firmy.
+
+----
+
+Uuid: Z2UZdV3A6MQ7SKzO

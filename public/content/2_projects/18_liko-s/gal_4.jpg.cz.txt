@@ -1,0 +1,9 @@
+Alt: LIKO-S
+
+----
+
+Template: cover
+
+----
+
+Uuid: x60Rdfbgon7Dxfgg

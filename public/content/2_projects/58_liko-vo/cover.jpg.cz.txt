@@ -1,0 +1,9 @@
+Alt: LIKO-Vo
+
+----
+
+Template: cover
+
+----
+
+Uuid: 5ngsnFwcLcOfWnV3

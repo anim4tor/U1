@@ -1,0 +1,9 @@
+Alt: LIKO-S
+
+----
+
+Template: cover
+
+----
+
+Uuid: CyG3JfwaZ2SiZTAp

@@ -1,0 +1,9 @@
+Alt: Clubco
+
+----
+
+Template: cover
+
+----
+
+Uuid: YDVMwuBEMMs6VqgB

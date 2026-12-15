@@ -1,0 +1,9 @@
+Alt: MND
+
+----
+
+Template: cover
+
+----
+
+Uuid: dZXR9dm0IfCrbvtE

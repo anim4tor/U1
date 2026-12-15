@@ -1,0 +1,67 @@
+Title: RE/MAX DELUX
+
+----
+
+Hero: [{"content":{"text":"RE/MAX DELUX","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-remax-delux","isHidden":false,"type":"heading"},{"content":{"image":["file://QVUeF7CgAVsextqq"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-remax-delux","isHidden":false,"type":"cover"},{"content":{"text":"(2021)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-remax-delux","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://QVUeF7CgAVsextqq
+
+----
+
+Intro: <p>RE/MAX Delux , realitní kancelář profesion álních makléřů.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"RE/MAX Delux, realitní kancelář profesionálních makléřů.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Prostor kanceláří společnosti RE/MAX Delux sídlící v přízemí Paláce Krona v Brně byl navržen tak, aby dokonale vyhovoval potřebám dynamického týmu makléřů a jejich klientů, a to s ohledem na optimální podmínky pro každodenní práci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Inovací je také poutavá a esteticky přitažlivá prezentace nabídek v digitální podobě. Kombinace použitých materiálů dodává prostoru útulnou, přátelskou a decentní atmosféru s patřičným nádechem luxusu, kde se cítí dobře zaměstnanci i návštěvníci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
+
+----
+
+Client: RE/MAX Delux
+
+----
+
+Date: 2021-01-01
+
+----
+
+Place: 
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: Obchod
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://QVUeF7CgAVsextqq
+
+----
+
+Meta-title: RE/MAX DELUX, realizace
+
+----
+
+Meta-description: RE/MAX Delux , realitní kancelář profesion álních makléřů.
+
+----
+
+Uuid: U5wKCCfHUfpm14vA

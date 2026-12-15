@@ -1,0 +1,67 @@
+Title: SHERWOOD DIGITAL
+
+----
+
+Hero: [{"content":{"text":"SHERWOOD DIGITAL","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-sherwood-digital","isHidden":false,"type":"heading"},{"content":{"image":["file://OHtxHy5s81M82get"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-sherwood-digital","isHidden":false,"type":"cover"},{"content":{"text":"(2020)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-sherwood-digital","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://OHtxHy5s81M82get
+
+----
+
+Intro: <p>Digitální agentura zabývající se poskytováním strategických, digitálních konzultací a tvorbou pr é miov ých, digitálních projektů . Sherwood je zároveň pořadatelem největší ch festival ů v ČR, zabývající se managementem um ělců a produkcí kulturních akcí. Je držitelem cen Anděl v kategorii hudební web roku.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Digitální agentura zabývající se poskytováním strategických, digitálních konzultací a tvorbou prémiových, digitálních projektů. Sherwood je zároveň pořadatelem největších festivalů v ČR, zabývající se managementem umělců a produkcí kulturních akcí. Je držitelem cen Anděl v kategorii hudební web roku.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
+
+----
+
+Client: SHERWOOD Digital, a.s.
+
+----
+
+Date: 2020-01-01
+
+----
+
+Place: 
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: Informační technologie
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://OHtxHy5s81M82get
+
+----
+
+Meta-title: SHERWOOD DIGITAL, realizace
+
+----
+
+Meta-description: Digitální agentura zabývající se poskytováním strategických, digitálních konzultací a tvorbou pr é miov ých, digitálních projektů . Sherwood je zároveň pořadatelem největší ch festival ů v ČR, zabývající se managementem um ělců a produkcí kulturních akcí. Je držitelem cen Anděl v kategorii hudební web roku.
+
+----
+
+Uuid: 2ngiPomDH8UtmY95

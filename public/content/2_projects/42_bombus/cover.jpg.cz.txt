@@ -1,0 +1,9 @@
+Alt: BOMBUS
+
+----
+
+Template: cover
+
+----
+
+Uuid: z2mNPLWXphaB6V6q

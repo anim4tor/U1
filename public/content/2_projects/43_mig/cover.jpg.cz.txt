@@ -1,0 +1,9 @@
+Alt: MIG
+
+----
+
+Template: cover
+
+----
+
+Uuid: wysrDtBLwc2YPE1T

@@ -1,0 +1,67 @@
+Title: K4
+
+----
+
+Hero: [{"content":{"text":"K4","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-k4","isHidden":false,"type":"heading"},{"content":{"image":["file://KA9XiN3fzaJ4RzcM"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-k4","isHidden":false,"type":"cover"},{"content":{"text":"(2019)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-k4","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://KA9XiN3fzaJ4RzcM
+
+----
+
+Intro: <p>Pro společnost K4 jsme doplnili obklady stěn a do zasedací místnosti umístili luxusní jednací stůl, včetně kancelářských židlí.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Pro společnost K4 jsme doplnili obklady stěn a do zasedací místnosti umístili luxusní jednací stůl, včetně kancelářských židlí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
+
+----
+
+Client: K4
+
+----
+
+Date: 2019-01-01
+
+----
+
+Place: 
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: 
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://KA9XiN3fzaJ4RzcM
+
+----
+
+Meta-title: K4, realizace
+
+----
+
+Meta-description: Pro společnost K4 jsme doplnili obklady stěn a do zasedací místnosti umístili luxusní jednací stůl, včetně kancelářských židlí.
+
+----
+
+Uuid: Zgcya1CJH0Y1Th21

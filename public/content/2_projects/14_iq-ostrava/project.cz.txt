@@ -1,0 +1,71 @@
+Title: IQ Ostrava
+
+----
+
+Hero: [{"content":{"text":"IQ Ostrava","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-iq-ostrava","isHidden":false,"type":"heading"},{"content":{"image":["file://rz8sPoR9OgM5jfgP"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-iq-ostrava","isHidden":false,"type":"cover"},{"content":{"text":"(2026)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-iq-ostrava","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://rz8sPoR9OgM5jfgP
+
+----
+
+Intro: <p>Lobby v budově IQ Ostrava od CTP Czech spojuje surový industriální základ s teplem přírodních materiálů.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Lobby v budově IQ Ostrava od CTP Czech spojuje surový industriální základ s teplem přírodních materiálů.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Dubové parkety položené do stromečku. Betonový sloup ponechaný v surové podobě. Kolem něj barový ostrov se šedozelenou deskou. Prostor, který se nebojí kombinovat rozdílné materiály, barvy ani struktury.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Autorem architektonického návrhu celého projektu je Studio acht Architects. Jejich koncept vychází z původního industriálního charakteru budovy a doplňuje ho o teplejší materiály, výrazné výtvarné prvky a několik různých způsobů využití prostoru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Betonové sloupy s hrubou texturou, přiznané rozvody na stropě a chladné monochromatické pozadí zůstaly viditelné. Proti nim Studio acht Architects postavilo dubovou podlahu, masivní dřevo, kožené čalounění a barevné akcenty v úrovni očí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Výsledkem není sterilní vstupní prostor, ale lobby s vlastní atmosférou, ve kterém se přirozeně potkává reprezentativní funkce s každodenním provozem.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Jeden prostor, několik způsobů využití","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-7","isHidden":false,"type":"text"},{"content":{"text":"Součástí konceptu Studia acht Architects je také rozmanitost jednotlivých typů sezení. Nábytek zde nefunguje pouze jako vybavení nebo dekorace. Vytváří přirozené zóny podle toho, jak chtějí návštěvníci a zaměstnanci prostor právě využít.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"},{"content":{"text":"Barový ostrov obtočený kolem betonového sloupu slouží pro rychlou ranní kávu nebo krátké setkání. Kožené boxy umístěné v tmavě modrých nikách nabízejí více soukromí pro klidnější oběd nebo rozhovor ve dvou. Další místa umožňují posezení jednotlivcům i větším skupinám.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-9","isHidden":false,"type":"text"},{"content":{"text":"Funkční členění tak nevzniká pomocí pevných příček. Určují ho rozdílné výšky sezení, materiály, barvy a různá míra soukromí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-10","isHidden":false,"type":"text"},{"content":{"text":"Koncept postavený na kontrastech","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-11","isHidden":false,"type":"text"},{"content":{"text":"Studio acht Architects v návrhu odvážně postavilo vedle sebe geometrii perforovaných zástěn, organický florální vzor na čalounění lavic a expresivní malbu přes celou stěnu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-12","isHidden":false,"type":"text"},{"content":{"text":"Jednotlivé motivy propojují drobné detaily. Jedním z nich je subtilní červené ohýbané podnoží židlí. Nenápadný prvek, který se opakuje napříč prostorem a pomáhá celou materiálovou a barevnou pestrost sjednotit.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-13","isHidden":false,"type":"text"},{"content":{"text":"Od architektonického návrhu k hotovému interiéru","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-14","isHidden":false,"type":"text"},{"content":{"text":"Naším úkolem bylo převést návrh Studia acht Architects do hotového interiéru, který si zachová zamýšlenou atmosféru a zároveň zvládne každodenní provoz.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-15","isHidden":false,"type":"text"},{"content":{"text":"Důraz jsme kladli na kvalitu zpracování, návaznost jednotlivých materiálů a přesné provedení typového i atypického nábytku. Právě detail rozhoduje o tom, zda mohou vedle sebe surový beton, dubové dřevo, kůže, výrazná malba a barevné kovové prvky fungovat jako jeden celek.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-16","isHidden":false,"type":"text"},{"content":{"text":"Výsledkem je lobby, které respektuje původní charakter budovy a současně nabízí několik způsobů, jak v něm být. Sám, ve dvou nebo ve větší skupině.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-17","isHidden":false,"type":"text"},{"content":{"text":"Tým U1","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-18","isHidden":false,"type":"text"},{"content":{"text":"Fotografie: Jan Kuděj","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-19","isHidden":false,"type":"text"}]
+
+----
+
+Client: CTP
+
+----
+
+Date: 2026-01-01
+
+----
+
+Place: Ostrava
+
+----
+
+Size: 
+
+----
+
+Photo: Jan Kuděj
+
+----
+
+Space: Kancelare gastro
+
+----
+
+Industry: 
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://rz8sPoR9OgM5jfgP
+- file://ygLzuTBp6SiSSD9h
+- file://1s1k92c3KHkliMTp
+- file://8ipjOPgsADagEf7d
+- file://XoLZKr6num6Ih1JK
+
+----
+
+Meta-title: IQ Ostrava, realizace
+
+----
+
+Meta-description: Lobby v budově IQ Ostrava od CTP Czech spojuje surový industriální základ s teplem přírodních materiálů.
+
+----
+
+Uuid: MeLZv1sSLITcX8YG

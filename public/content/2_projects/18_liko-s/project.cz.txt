@@ -1,0 +1,71 @@
+Title: LIKO-S
+
+----
+
+Hero: [{"content":{"text":"LIKO-S","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-liko-s","isHidden":false,"type":"heading"},{"content":{"image":["file://CyG3JfwaZ2SiZTAp"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-liko-s","isHidden":false,"type":"cover"},{"content":{"text":"(2024)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-liko-s","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://CyG3JfwaZ2SiZTAp
+
+----
+
+Intro: <p>Pro společnost LIKO-S jsme navrhli a zrealizovali kompletní rekonstrukci kancelářských prostor v jejich maďarské pobočce v Budapešti. Naším cílem bylo vytvořit reprezentativní prostředí, které kombinuje moderní design s praktickou prezentací interiérových systémů LIKO-S.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Pro společnost LIKO-S jsme navrhli a zrealizovali kompletní rekonstrukci kancelářských prostor v jejich maďarské pobočce v Budapešti. Naším cílem bylo vytvořit reprezentativní prostředí, které kombinuje moderní design s praktickou prezentací interiérových systémů LIKO-S.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Interiér je koncipován jako kontrast dvou stylových zón – tmavé části s industriálním charakterem a světlé části v minimalistickém provedení. Toto rozdělení umožňuje klientům vnímat funkčnost a estetiku produktů v různých prostředích. Klíčovým prvkem návrhu jsou dřevěné příčky LESA a příčky RAVA se skrytou konstrukcí, které díky zaobleným hranám vnášejí do prostoru dynamiku a unikátní designový prvek.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"V prostoru jsme použili také akustické stropní panely SilentPET – ve světlé části v horizontální podobě pod bílým podhledem, v tmavé části jako vertikální prvek pod otevřeným podhledem.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Součástí návrhu je i bohatá interiérová zeleň, která zahrnuje živou zelenou stěnu PlantBox, mobilní zelené stěny a solitérní rostliny. Tyto přírodní prvky dodávají prostoru na útulnosti a podporují zdravé prostředí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Pro flexibilitu prostoru jsme nainstalovali posuvnou stěnu LIKO-Space, která umožňuje rychlé úpravy dispozic. Po otevření jsou moduly diskrétně skryty ve skříni a zachovávají čistý design interiéru. Interaktivní příčka a akustická mobilní budka Silen Space dále rozšiřují funkčnost prostoru a nabízejí moderní řešení pro prezentace a soukromé jednání.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"}]
+
+----
+
+Client: LIKO-S, a.s.
+
+----
+
+Date: 2024-01-01
+
+----
+
+Place: 
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Showroomy
+
+----
+
+Industry: Stavebnictví
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://CyG3JfwaZ2SiZTAp
+- file://R9OLyBbmqNcrikZI
+- file://Tx0TOJ0v7Napa7WU
+- file://R2wfHtsOhisA4SvB
+- file://x60Rdfbgon7Dxfgg
+
+----
+
+Meta-title: LIKO-S, realizace
+
+----
+
+Meta-description: Pro společnost LIKO-S jsme navrhli a zrealizovali kompletní rekonstrukci kancelářských prostor v jejich maďarské pobočce v Budapešti. Naším cílem bylo vytvořit reprezentativní prostředí, které kombinuje moderní design s praktickou prezentací interiérových systémů LIKO-S.
+
+----
+
+Uuid: bdRLPZbYv7NcsM8q

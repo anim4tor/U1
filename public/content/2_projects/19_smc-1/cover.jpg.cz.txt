@@ -1,0 +1,9 @@
+Alt: SMC
+
+----
+
+Template: cover
+
+----
+
+Uuid: XD75izw3DalULApy

@@ -1,0 +1,9 @@
+Alt: INGERSOLL RAND
+
+----
+
+Template: cover
+
+----
+
+Uuid: 3VDvTJlqqK7pb7xS

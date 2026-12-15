@@ -1,0 +1,9 @@
+Alt: SIEMENS Healthineers
+
+----
+
+Template: cover
+
+----
+
+Uuid: 81z6IkA1Ns0OItuv

@@ -1,0 +1,67 @@
+Title: CONTINENTAL
+
+----
+
+Hero: [{"content":{"text":"CONTINENTAL","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-continental","isHidden":false,"type":"heading"},{"content":{"image":["file://ZfxeCLR5mW7ghOEY"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-continental","isHidden":false,"type":"cover"},{"content":{"text":"(2021)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-continental","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://ZfxeCLR5mW7ghOEY
+
+----
+
+Intro: <p>Continental AG je německá akciová společnost, která se zabývá výrobou pro automobilový průmysl – pneumatiky, brzdové syst é my, elektronick é stabiliza ční programy, vstřikovací syst é my spalovacích motorů, tachografy a dal ší komponenty.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Continental AG je německá akciová společnost, která se zabývá výrobou pro automobilový průmysl – pneumatiky, brzdové systémy, elektronické stabilizační programy, vstřikovací systémy spalovacích motorů, tachografy a další komponenty.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Ve spolupráci s externími architekty jsme vytvořili zázemí a vstupní prostory brandýské pobočky společnosti Continental.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Naším cílem bylo vytvořit funkční, esteticky příjemné a přívětivé pracovní prostředí pro brandýskou pobočku společnosti Continental. Ve spolupráci s externími architekty jsme vytvořili vstupní foyer a zázemí včetně jídelních prostor. Projekt zdůrazňuje důležitost flexibility, ergonomie a estetiky v moderním pracovním prostoru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Recepční prostor akcentuje přívětivost a otevřenost s cílem pozitivního prvního dojmu u návštěvníků a zaměstnanců. Použití teplých barev, přírodních materiálů a sofistikovaného osvětlení vytváří přátelskou a příjemnou atmosféru, která odráží firemní kulturu společnosti Continental.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"}]
+
+----
+
+Client: Continental Automotive Czech Republic s.r.o.
+
+----
+
+Date: 2021-01-01
+
+----
+
+Place: Průmysl
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: Průmysl
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://ZfxeCLR5mW7ghOEY
+
+----
+
+Meta-title: CONTINENTAL, realizace
+
+----
+
+Meta-description: Continental AG je německá akciová společnost, která se zabývá výrobou pro automobilový průmysl – pneumatiky, brzdové syst é my, elektronick é stabiliza ční programy, vstřikovací syst é my spalovacích motorů, tachografy a dal ší komponenty.
+
+----
+
+Uuid: mGsuWXFup5FUE9cu

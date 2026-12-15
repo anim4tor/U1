@@ -1,0 +1,9 @@
+Alt: CONTINENTAL
+
+----
+
+Template: cover
+
+----
+
+Uuid: ZfxeCLR5mW7ghOEY

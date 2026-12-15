@@ -1,0 +1,67 @@
+Title: LIKO-Vo
+
+----
+
+Hero: [{"content":{"text":"LIKO-Vo","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-liko-vo","isHidden":false,"type":"heading"},{"content":{"image":["file://5ngsnFwcLcOfWnV3"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-liko-vo","isHidden":false,"type":"cover"},{"content":{"text":"(2019)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-liko-vo","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://5ngsnFwcLcOfWnV3
+
+----
+
+Intro: <p>Společnost LIKO-S, přední výrobní a stavební rodinná firma ze Slavkova u Brna představila první živou halu na světě – LIKO-Vo, která oproti ostatním halovým objektům dokáže snižovat radiaci tepla a ochlazovat své okolí až o 10°C.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Společnost LIKO-S, přední výrobní a stavební rodinná firma ze Slavkova u Brna představila první živou halu na světě – LIKO-Vo, která oproti ostatním halovým objektům dokáže snižovat radiaci tepla a ochlazovat své okolí až o 10°C. Využívá konceptu „živých staveb“ postaveném na přírodní tepelné stabilizaci, kterou zajišťují zelená střecha a fasáda, retenční jezírko a další technologie.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Vedle výrobní haly jsme vytvořili navazující čisté a nadčasové prostory kanceláří. Vzhledem k členitosti a rozmanitosti samotné stavby jsem se rozhodli interiéry kancelářské části realizovat v technickém duchu tak, aby svým vzhledem korespondoval s jeho výrobní částí, kterou tvoří svářecí hala. Pro oživení jsou v prostoru použity solitérní prvky, které navazují na venkovní zelenou fasádu a střechu. Pro relaxaci při práci i po ní je možno využít prostornou terasu a přilehlou zahradu, kde jsou instalovány různé druhy sezení.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+
+----
+
+Client: LIKO-Vo
+
+----
+
+Date: 2019-01-01
+
+----
+
+Place: Průmysl
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: Průmysl
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://5ngsnFwcLcOfWnV3
+
+----
+
+Meta-title: LIKO-Vo, realizace
+
+----
+
+Meta-description: Společnost LIKO-S, přední výrobní a stavební rodinná firma ze Slavkova u Brna představila první živou halu na světě – LIKO-Vo, která oproti ostatním halovým objektům dokáže snižovat radiaci tepla a ochlazovat své okolí až o 10°C.
+
+----
+
+Uuid: oVVGqsFJjJLfnoaJ

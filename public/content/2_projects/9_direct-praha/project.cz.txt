@@ -1,0 +1,71 @@
+Title: Direct, Praha
+
+----
+
+Hero: [{"content":{"text":"Direct, Praha","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-direct-praha","isHidden":false,"type":"heading"},{"content":{"image":["file://wjh3xgXZxYYCzMd8"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-direct-praha","isHidden":false,"type":"cover"},{"content":{"text":"(2026)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-direct-praha","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://wjh3xgXZxYYCzMd8
+
+----
+
+Intro: <p>Nové pražské kanceláře Direct pojišťovny vznikly v budově Port7 v Holešovicích, přímo s výhledem na Vltavu.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Nové pražské kanceláře Direct pojišťovny vznikly v budově Port7 v Holešovicích, přímo s výhledem na Vltavu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Dva kancelářské prostory, dva a půl měsíce na realizaci a interiér, do kterého se v několika detailech promítla i nedaleká řeka. Pro Direct pojišťovnu jsme zajistili kompletní návrh a realizaci kanceláří včetně typového i atypického nábytku vyrobeného na míru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Od zadání k návrhu interiéru","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Obchodní část projektu měla od první schůzky na starosti Andrea Kališová, která s klientem řešila zadání a potřeby nových kanceláří. Cílem bylo vytvořit co nejvíce pracovních míst a doplnit je o phoneboxy, menší zasedací místnosti a prostory pro neformální setkávání.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Kompletní návrh interiéru připravil náš architekt František Novák. Při řešení dispozice a jednotlivých prvků pracoval také s motivem Vltavy, na kterou je z kanceláří výhled.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Otevřený prostor s vlastním členěním","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-7","isHidden":false,"type":"text"},{"content":{"text":"Rozsáhlý open space jsme rozdělili na menší celky pomocí volně vložených kontejnerů. Jejich různorodé natočení připomíná kontejnery v přístavu. Uvnitř se nacházejí phoneboxy a menší zasedací místnosti, mezi nimi vznikly skupiny pracovních stolů i místa pro neformální meetingy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"},{"content":{"text":"Do každého phoneboxu je umístěn květináč se vzrostlou zelení, která funguje jako optická clona a zároveň jako přírodní kulisa. Motiv řeky se objevuje také na podlaze, kde hranice mezi tmavým a světlým kobercem volně protéká prostorem.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-9","isHidden":false,"type":"text"},{"content":{"text":"Středem dispozice je oválná školicí místnost, které se v Directu říká UFO. Je přístupná z obou stran, její stěny pokrývají obklady s kovovým vzhledem a pod stropem ji doplňují lehké závěsy. Výrazný prvek se tak stává přirozenou součástí celého interiéru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-10","isHidden":false,"type":"text"},{"content":{"text":"Realizace během dvou a půl měsíce","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-11","isHidden":false,"type":"text"},{"content":{"text":"Samotná realizace začala v polovině ledna. Projektový manažer Martin Čuhel společně s Františkem průběžně řešil návaznosti jednotlivých prvků, aby atypický nábytek přesně navazoval na typové vybavení, podlahy i skleněné příčky od LIKO-S International.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-12","isHidden":false,"type":"text"},{"content":{"text":"Podlahy se pokládaly po etapách, část před montáží nábytku a část až po ní. Na začátku března začala montáž a do konce měsíce byly oba kancelářské prostory dokončené.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-13","isHidden":false,"type":"text"},{"content":{"text":"Koordinace jednotlivých profesí, výroby na míru, dodávek typového vybavení i samotné montáže vyžadovala úzkou spolupráci celého týmu. Objednávky, logistiku, rozpočty a průběžné změny ze strany klienta zajišťovala Romana Kočková z business supportu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-14","isHidden":false,"type":"text"},{"content":{"text":"Výsledek","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-15","isHidden":false,"type":"text"},{"content":{"text":"Výsledkem jsou kanceláře, které kombinují otevřená pracovní místa s menšími zónami pro soustředěnou práci a setkávání. Jednotlivé části propojuje jednotné materiálové řešení, atypický nábytek a nenápadné odkazy na Vltavu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-16","isHidden":false,"type":"text"},{"content":{"text":"Celý projekt jsme zvládli od návrhu až po předání v rámci jednoho týmu a v plánovaném termínu dvou a půl měsíce.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-17","isHidden":false,"type":"text"},{"content":{"text":"Tým U1","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-18","isHidden":false,"type":"text"},{"content":{"text":"Děkujeme celému týmu Direct pojišťovny, zejména Martině Řezníčkové a Gabriele Csontosové, za důvěru při návrhu i realizaci a za skvělou spolupráci. Poděkování patří také společnosti LIKO-S International.Fotografie: Jan Kudej","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-19","isHidden":false,"type":"text"}]
+
+----
+
+Client: Direct, Praha
+
+----
+
+Date: 2026-01-01
+
+----
+
+Place: Port7, Praha-Holešovice
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kancelare recepce
+
+----
+
+Industry: Finance
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://wjh3xgXZxYYCzMd8
+- file://unnozyRivJp4BrBv
+- file://gfeyUZeLws1pUFBl
+- file://9sQWyRa3KWBkn9V7
+- file://JQ8BFsOXMEdHQA50
+
+----
+
+Meta-title: Direct, Praha, realizace
+
+----
+
+Meta-description: Nové pražské kanceláře Direct pojišťovny vznikly v budově Port7 v Holešovicích, přímo s výhledem na Vltavu.
+
+----
+
+Uuid: 41QkmXaC5WOQLCki

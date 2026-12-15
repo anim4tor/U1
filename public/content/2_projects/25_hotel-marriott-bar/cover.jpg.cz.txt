@@ -1,0 +1,9 @@
+Alt: Hotel Marriott Bar
+
+----
+
+Template: cover
+
+----
+
+Uuid: 5LPK8ZNeXF7FYj7T

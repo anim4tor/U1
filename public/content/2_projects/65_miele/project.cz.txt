@@ -1,0 +1,67 @@
+Title: Miele
+
+----
+
+Hero: [{"content":{"text":"Miele","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-miele","isHidden":false,"type":"heading"},{"content":{"image":["file://CJeRpWAuNg3izbgm"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-miele","isHidden":false,"type":"cover"},{"content":{"text":"(2018)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-miele","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://CJeRpWAuNg3izbgm
+
+----
+
+Intro: <p>Součástí realizace byl kompletní návrh prostor z hlediska dispozice s ohledem na jejich využití, návrh a vzorování materiálů použitých na typovém i atypickém nábytku napříč celým interiérem.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Součástí realizace byl kompletní návrh prostor z hlediska dispozice s ohledem na jejich využití, návrh a vzorování materiálů použitých na typovém i atypickém nábytku napříč celým interiérem.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Výsledným efektem jsou vysoce funkční a praktické kancelářské prostory, kde jsme primárně použili náš stolový systém Only 1, který lze v budoucnu lehce přizpůsobit novým potřebám zaměstnanců.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Soustředili jsme se na použití jednoduchých linií, aby výsledný vzhled působil spíše technickým dojmem. Naše práce se propsala rovněž do vstupního foyer s recepcí, jídelny s cafeterií a zasedacích místností. Samotná realizace interiéru byla poměrně komplikovaná, protože probíhala současně s dokončením stavebních prací.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
+
+----
+
+Client: Miele technika s.r.o.
+
+----
+
+Date: 2018-01-01
+
+----
+
+Place: Průmysl
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: Průmysl
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://CJeRpWAuNg3izbgm
+
+----
+
+Meta-title: Miele, realizace
+
+----
+
+Meta-description: Součástí realizace byl kompletní návrh prostor z hlediska dispozice s ohledem na jejich využití, návrh a vzorování materiálů použitých na typovém i atypickém nábytku napříč celým interiérem.
+
+----
+
+Uuid: nFuUzz9lAJSTSPkh

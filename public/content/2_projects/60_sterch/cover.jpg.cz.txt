@@ -1,0 +1,9 @@
+Alt: Sterch
+
+----
+
+Template: cover
+
+----
+
+Uuid: BKZnVpTbFrBXrCLg

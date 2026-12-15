@@ -1,0 +1,67 @@
+Title: TRIKAYA
+
+----
+
+Hero: [{"content":{"text":"TRIKAYA","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-trikaya","isHidden":false,"type":"heading"},{"content":{"image":["file://jHlCNUZaZsMVNIEX"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-trikaya","isHidden":false,"type":"cover"},{"content":{"text":"(2020)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-trikaya","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://jHlCNUZaZsMVNIEX
+
+----
+
+Intro: <p>Realitní skupina Trikaya podnikající v oblasti výstavby a investic do nemovitostí v Česk é republice se specializací na druh é největší město – Brno.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Realitní skupina Trikaya podnikající v oblasti výstavby a investic do nemovitostí v České republice se specializací na druhé největší město – Brno.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Barevná paleta, využívající kombinaci dřeva, firemních barev a kontrastu bílé a černé, podporuje konzistentní a profesionální vzhled celého prostoru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+
+----
+
+Client: Trikaya Project Management a.s.
+
+----
+
+Date: 2020-01-01
+
+----
+
+Place: 
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: Obchod
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://jHlCNUZaZsMVNIEX
+
+----
+
+Meta-title: TRIKAYA, realizace
+
+----
+
+Meta-description: Realitní skupina Trikaya podnikající v oblasti výstavby a investic do nemovitostí v Česk é republice se specializací na druh é největší město – Brno.
+
+----
+
+Uuid: hAQYba7Jnv8qheU5

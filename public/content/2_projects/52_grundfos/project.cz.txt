@@ -1,0 +1,67 @@
+Title: GRUNDFOS
+
+----
+
+Hero: [{"content":{"text":"GRUNDFOS","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-grundfos","isHidden":false,"type":"heading"},{"content":{"image":["file://5qDvoaSwBic2tLi9"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-grundfos","isHidden":false,"type":"cover"},{"content":{"text":"(2020)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-grundfos","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://5qDvoaSwBic2tLi9
+
+----
+
+Intro: <p>Největší výrobce čerpadel na světě se sídlem v Dánsku představuje průkopnická řešení v oblasti vody a klimatu.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Největší výrobce čerpadel na světě se sídlem v Dánsku představuje průkopnická řešení v oblasti vody a klimatu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Hlavním požadavkem bylo vytvořit kreativní, neformální pracovní a zároveň odpočinkové prostředí navozující uvolněnou a příjemnou atmosféru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+
+----
+
+Client: Grundfos Sales Czechia and Slovakia s.r.o.
+
+----
+
+Date: 2020-01-01
+
+----
+
+Place: Průmysl
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: Průmysl
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://5qDvoaSwBic2tLi9
+
+----
+
+Meta-title: GRUNDFOS, realizace
+
+----
+
+Meta-description: Největší výrobce čerpadel na světě se sídlem v Dánsku představuje průkopnická řešení v oblasti vody a klimatu.
+
+----
+
+Uuid: AePb0mxiFV8qz2Q5

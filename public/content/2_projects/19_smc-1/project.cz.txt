@@ -1,0 +1,71 @@
+Title: SMC
+
+----
+
+Hero: [{"content":{"text":"SMC","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-smc-1","isHidden":false,"type":"heading"},{"content":{"image":["file://XD75izw3DalULApy"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-smc-1","isHidden":false,"type":"cover"},{"content":{"text":"(2024)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-smc-1","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://XD75izw3DalULApy
+
+----
+
+Intro: <p>Náš stávající klient, společnost SMC, nám svěřila rozšíření svých kanceláří v Brně. V prostoru jsme prováděli jak stavební, tak interiérové práce. Vytvořili jsme nové uzavřené kanceláře pro vedení společnosti i openspace pro efektivní spolupráci zaměstnanců. Celým interiérem se tradičně nese odkaz na japonský původ společnosti – tapety, nábytek i celkové pojetí prostoru. Zajímavé jsou například phoneboxy, ve kterým jsme využili tapety s přírodními motivy a jako odkaz na tradiční japonskou architekturu také závěsy místo klasických podhledů. Ty kromě estetické funkce také zlepšují akustiku pro hovory nerušené ozvěnou.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Náš stávající klient, společnost SMC, nám svěřila rozšíření svých kanceláří v Brně. V prostoru jsme prováděli jak stavební, tak interiérové práce. Vytvořili jsme nové uzavřené kanceláře pro vedení společnosti i openspace pro efektivní spolupráci zaměstnanců. Celým interiérem se tradičně nese odkaz na japonský původ společnosti – tapety, nábytek i celkové pojetí prostoru. Zajímavé jsou například phoneboxy, ve kterým jsme využili tapety s přírodními motivy a jako odkaz na tradiční japonskou architekturu také závěsy místo klasických podhledů. Ty kromě estetické funkce také zlepšují akustiku pro hovory nerušené ozvěnou.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Dalším netradičním prvkem jsou okna směřující z kanceláře přímo do skladových prostor. Ani v kuchyňce tak neztratíte pojem o tom, co se zrovna ve firmě děje.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+
+----
+
+Client: SMC Corporation
+
+----
+
+Date: 2024-01-01
+
+----
+
+Place: Průmysl
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: Průmysl
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://XD75izw3DalULApy
+- file://dRlbHOG9undt8vwj
+- file://DRwHKKyVt1cZOfWJ
+- file://RuxYtAiTzpbI4RAW
+- file://gE5ZqTJtlXOncyKA
+
+----
+
+Meta-title: SMC, realizace
+
+----
+
+Meta-description: Náš stávající klient, společnost SMC, nám svěřila rozšíření svých kanceláří v Brně. V prostoru jsme prováděli jak stavební, tak interiérové práce. Vytvořili jsme nové uzavřené kanceláře pro vedení společnosti i openspace pro efektivní spolupráci zaměstnanců. Celým interiérem se tradičně nese odkaz na japonský původ společnosti – tapety, nábytek i celkové pojetí prostoru. Zajímavé jsou například phoneboxy, ve kterým jsme využili tapety s přírodními motivy a jako odkaz na tradiční japonskou architekturu také závěsy místo klasických podhledů. Ty kromě estetické funkce také zlepšují akustiku pro hovory nerušené ozvěnou.
+
+----
+
+Uuid: fzzji8QqoD4nCxEj

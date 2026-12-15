@@ -1,0 +1,67 @@
+Title: MIG
+
+----
+
+Hero: [{"content":{"text":"MIG","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-mig","isHidden":false,"type":"heading"},{"content":{"image":["file://wysrDtBLwc2YPE1T"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-mig","isHidden":false,"type":"cover"},{"content":{"text":"(2021)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-mig","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://wysrDtBLwc2YPE1T
+
+----
+
+Intro: <p>MIG, brně nsk á developersk á, investiční a realitní společnost zabývající se projekty zejm é na rezidenčních, ale i komerčních nemovitostí s vysokou úrovní architektury a designu.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"MIG, brněnská developerská, investiční a realitní společnost zabývající se projekty zejména rezidenčních, ale i komerčních nemovitostí s vysokou úrovní architektury a designu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Řešení interiéru i exteriéru odpovídá nadstandardním nárokům společnosti MIG na architektonickou kvalitu budov, a zároveň se tak stává i vizitkou developera a ztělesněním identity a prestiže společnosti.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Vizuální jazyk, který propojuje jak interiér, tak exteriér, je založen na elegantní hře kontrastů mezi černou a bílou, doplněný o přiznané konstrukční prvky a výraznou dřevěnou texturu, což dodává prostoru charakter a teplotu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
+
+----
+
+Client: MIG
+
+----
+
+Date: 2021-01-01
+
+----
+
+Place: 
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: Obchod
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://wysrDtBLwc2YPE1T
+
+----
+
+Meta-title: MIG, realizace
+
+----
+
+Meta-description: MIG, brně nsk á developersk á, investiční a realitní společnost zabývající se projekty zejm é na rezidenčních, ale i komerčních nemovitostí s vysokou úrovní architektury a designu.
+
+----
+
+Uuid: JFAdyqsZFAR2Q0ti

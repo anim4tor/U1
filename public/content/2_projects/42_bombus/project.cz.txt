@@ -1,0 +1,71 @@
+Title: BOMBUS
+
+----
+
+Hero: [{"content":{"text":"BOMBUS","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-bombus","isHidden":false,"type":"heading"},{"content":{"image":["file://z2mNPLWXphaB6V6q"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-bombus","isHidden":false,"type":"cover"},{"content":{"text":"(2021)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-bombus","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://z2mNPLWXphaB6V6q
+
+----
+
+Intro: <p>Bombus , výrobce ovocných RAW tyčinek a dalších zdravých produktů z čistě přírodních surovin bez obsahu lepku, př idan ého cukru ani konzervant.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Bombus, výrobce ovocných RAW tyčinek a dalších zdravých produktů z čistě přírodních surovin bez obsahu lepku, přidaného cukru ani konzervant.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Koncepci prostorového řešení interiéru jsme založili na jednoduchém schématu.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"V designu minimalizujeme použití plastových prvků, naopak využíváme přírodní materiály, rostliny, mechové stěny a dřevo, ať už ve formě přírodní dýhy nebo masivu. Pro dokreslení hodnot, které odráží know-how Bombus, tedy inovace a vývoj, jsme použili v interiéru variabilní nábytkový systém Only 2.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"}]
+
+----
+
+Client: DMHERMES TRADE s.r.o.
+
+----
+
+Date: 2021-01-01
+
+----
+
+Place: Průmysl
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: Průmysl
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://z2mNPLWXphaB6V6q
+- file://7So3qkkWwbJ2Ux3t
+- file://mQMhAz5WjCGhucIT
+- file://ZFFznN1vBvrstJAR
+- file://d1NuW3bYoti23JKJ
+
+----
+
+Meta-title: BOMBUS, realizace
+
+----
+
+Meta-description: Bombus , výrobce ovocných RAW tyčinek a dalších zdravých produktů z čistě přírodních surovin bez obsahu lepku, př idan ého cukru ani konzervant.
+
+----
+
+Uuid: NcSHMZgbQHb5G7AY

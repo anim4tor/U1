@@ -1,0 +1,9 @@
+Alt: STRV
+
+----
+
+Template: cover
+
+----
+
+Uuid: TT5kRqHL9Xg5Xdod

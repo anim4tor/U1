@@ -1,0 +1,67 @@
+Title: PHONEXIA
+
+----
+
+Hero: [{"content":{"text":"PHONEXIA","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-phonexia","isHidden":false,"type":"heading"},{"content":{"image":["file://Jon2XcZfNMgn0m33"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-phonexia","isHidden":false,"type":"cover"},{"content":{"text":"(2021)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-phonexia","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://Jon2XcZfNMgn0m33
+
+----
+
+Intro: <p>Phonexia , inovativní softwarov á společnost, která vytváří nejpokročilejší řešení biometrie řeči a rozpoznávání hlasu na světě. Její produkty pomáhají zejm é na v poskytování zákaznick é ho servisu, zabezpečení hlasov é autentizace a okamžit é analýze obsahu řeč i.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Phonexia, inovativní softwarová společnost, která vytváří nejpokročilejší řešení biometrie řeči a rozpoznávání hlasu na světě. Její produkty pomáhají zejména v poskytování zákaznického servisu, zabezpečení hlasové autentizace a okamžité analýze obsahu řeči.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Při tvorbě interiéru jsme se zaměřili na dokonalé propojení nových pracovních prostor s existujícími kancelářemi v sousední budově. Cílem bylo vytvořit prostředí, které bude sloužit nejen stávajícím zaměstnancům, ale i těm ze sousedních kanceláří, kteří zde tráví čas dočasně, stejně jako obchodním partnerům, přátelům nebo členům rodiny.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"}]
+
+----
+
+Client: Phonexia
+
+----
+
+Date: 2021-01-01
+
+----
+
+Place: 
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: Informační technologie
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://Jon2XcZfNMgn0m33
+
+----
+
+Meta-title: PHONEXIA, realizace
+
+----
+
+Meta-description: Phonexia , inovativní softwarov á společnost, která vytváří nejpokročilejší řešení biometrie řeči a rozpoznávání hlasu na světě. Její produkty pomáhají zejm é na v poskytování zákaznick é ho servisu, zabezpečení hlasov é autentizace a okamžit é analýze obsahu řeč i.
+
+----
+
+Uuid: w3PM5nA4OrOtT1YY

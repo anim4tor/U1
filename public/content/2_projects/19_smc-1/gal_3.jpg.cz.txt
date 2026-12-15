@@ -1,0 +1,9 @@
+Alt: SMC
+
+----
+
+Template: cover
+
+----
+
+Uuid: RuxYtAiTzpbI4RAW

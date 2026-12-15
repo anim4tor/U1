@@ -1,0 +1,9 @@
+Alt: BOMBUS
+
+----
+
+Template: cover
+
+----
+
+Uuid: ZFFznN1vBvrstJAR

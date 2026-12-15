@@ -1,0 +1,67 @@
+Title: Clubhouse
+
+----
+
+Hero: [{"content":{"text":"Clubhouse","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-clubhouse","isHidden":false,"type":"heading"},{"content":{"image":["file://iWrMqvIfgLZvADS0"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-clubhouse","isHidden":false,"type":"cover"},{"content":{"text":"(2024)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-clubhouse","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://iWrMqvIfgLZvADS0
+
+----
+
+Intro: <p>V CTP Axis Office Parku Ostrava vznikl jedinečný komunitní pracovní prostor – Clubhouse. Jedná se o svébytné, moderní a funkční komunitní centrum, které zdarma nabízí komunitě v parku prostor pro setkávání, vzdělávací aktivity a společenská setkání. U1 do interiéru s designem od Vos design / studia Acht dodávala interiérové vybavení.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"V CTP Axis Office Parku Ostrava vznikl jedinečný komunitní pracovní prostor – Clubhouse. Jedná se o svébytné, moderní a funkční komunitní centrum, které zdarma nabízí komunitě v parku prostor pro setkávání, vzdělávací aktivity a společenská setkání. U1 do interiéru s designem od Vos design / studia Acht dodávala interiérové vybavení.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"K funkcím a vybavení Ostravského Clubhouse patří pracovní zóna, otevřené a uzavřené jednací zóny, cowork prostor, společenské lounge zóny a café bar navazující na restauraci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Určujícím výtvarným prvkem interiéru jsou výrazně barevné podlahy, které jsou „vloženy“ do neutrálního industriálního prostoru, zařízeným kombinací puristického a mírně historizujícího nábytku. Barevnost vestavného i volně stojícího nábytku navazuje na barevné řešení podlah a dotváří barevně velmi zajímavý, osobitý a přívětivý pocit z interiéru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Fotografie: Jan Kuděj","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"}]
+
+----
+
+Client: CTP Invest, spol. s.r.o.
+
+----
+
+Date: 2024-01-01
+
+----
+
+Place: 
+
+----
+
+Size: 
+
+----
+
+Photo: Jan Kuděj
+
+----
+
+Space: 
+
+----
+
+Industry: 
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://iWrMqvIfgLZvADS0
+
+----
+
+Meta-title: Clubhouse, realizace
+
+----
+
+Meta-description: V CTP Axis Office Parku Ostrava vznikl jedinečný komunitní pracovní prostor – Clubhouse. Jedná se o svébytné, moderní a funkční komunitní centrum, které zdarma nabízí komunitě v parku prostor pro setkávání, vzdělávací aktivity a společenská setkání. U1 do interiéru s designem od Vos design / studia Acht dodávala interiérové vybavení.
+
+----
+
+Uuid: 2UKPF4euen46GMT0

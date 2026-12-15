@@ -1,0 +1,67 @@
+Title: Purple Technology
+
+----
+
+Hero: [{"content":{"text":"Purple Technology","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-purple-technology","isHidden":false,"type":"heading"},{"content":{"image":["file://n50TE8B4ibAcMPfN"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-purple-technology","isHidden":false,"type":"cover"},{"content":{"text":"(2023)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-purple-technology","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://n50TE8B4ibAcMPfN
+
+----
+
+Intro: <p>Purple Technology offices in the very centre of Brno on Masarykova Street bring a contrasting modern work environment to the historic building.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Purple Technology offices in the very centre of Brno on Masarykova Street bring a contrasting modern work environment to the historic building.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"}]
+
+----
+
+Client: Purple Technology s.r.o.
+
+----
+
+Date: 2023-01-01
+
+----
+
+Place: 
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: 
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://n50TE8B4ibAcMPfN
+
+----
+
+Meta-title: Purple Technology, realizace
+
+----
+
+Meta-description: Purple Technology offices in the very centre of Brno on Masarykova Street bring a contrasting modern work environment to the historic building.
+
+----
+
+Uuid: cW6I18ZF4KrIVtbx

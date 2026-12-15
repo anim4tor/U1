@@ -1,0 +1,9 @@
+Alt: LOBEY
+
+----
+
+Template: cover
+
+----
+
+Uuid: LEKii5eybCgXm0WI

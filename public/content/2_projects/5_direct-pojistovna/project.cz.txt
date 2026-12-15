@@ -46,7 +46,7 @@ Size: 2 700 m²
 
 ----
 
-Team: 
+Team: Andrea Kališová, František Novák, Ladislav Chládek, Romana Kočková
 
 ----
 
@@ -54,23 +54,19 @@ Photo: Ing. arch. Martina Pitáková
 
 ----
 
-Custominfo:
-
-- 
-  label: Spolupráce
-  value: Studi ABC
+Custominfo: 
 
 ----
 
-Space: Openspace, Lobby, Kuchyně
+Space: Kanceláře, Openspace, Lobby, Kuchyně
 
 ----
 
-Industry: 
+Industry: Finance
 
 ----
 
-Solutions: 
+Solutions: Interiér na klíč, Fit-out a refit, Návrh interiéru, Nábytek a vybavení
 
 ----
 

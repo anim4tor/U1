@@ -1,0 +1,9 @@
+Alt: SMC
+
+----
+
+Template: cover
+
+----
+
+Uuid: CdpGV0XXHzR1wBh0

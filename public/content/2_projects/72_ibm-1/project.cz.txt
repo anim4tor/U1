@@ -1,0 +1,67 @@
+Title: IBM
+
+----
+
+Hero: [{"content":{"text":"IBM","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-ibm-1","isHidden":false,"type":"heading"},{"content":{"image":["file://YrYKjxf1KZ7rXSRN"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-ibm-1","isHidden":false,"type":"cover"},{"content":{"text":"(2017)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-ibm-1","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://YrYKjxf1KZ7rXSRN
+
+----
+
+Intro: <p>Hardware, software, jejich správa a poradenské služby od počítačů až po nanontechnologie. Jedna z poboček této nadnárodní společnosti sídlící v Brně se na nás opět obrátila po předchozí úspěšné spolupráci.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Hardware, software, jejich správa a poradenské služby od počítačů až po nanontechnologie. Jedna z poboček této nadnárodní společnosti sídlící v Brně se na nás opět obrátila po předchozí úspěšné spolupráci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Redesign kanceláří v ulici Technická dodal prostoru žádanou variabilitu a multifunkčnost. Školicí a zasedací místnosti zase získaly více soukromí pro jednání s kolegy. Zároveň je lze využít na pořádání velkých mítinků.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Jeden prostor, mnoho možností, mnoho činností. V soft zóně se pohodlně se usadíte, ať už potřebujete rozvíjet myšlenky nebo číst knihu. Psát a tvořit pak můžete u stolu v dalším koutě interiéru. Mobilní nábytek se věrně přizpůsobí aktuálním požadavkům pracovníků. Práci v týmu usnadní tzv. smart walls, které slouží jako popisovatelné white boardy.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Celkový dojem dotváří výrazná grafika na stěnách – fotky světových měst, kde je společnost IBM zastoupena.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Na kancelářích U1 spolupracovala spolu s firmou Kinnarps.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"}]
+
+----
+
+Client: IBM
+
+----
+
+Date: 2017-01-01
+
+----
+
+Place: 
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: Informační technologie
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://YrYKjxf1KZ7rXSRN
+
+----
+
+Meta-title: IBM, realizace
+
+----
+
+Meta-description: Hardware, software, jejich správa a poradenské služby od počítačů až po nanontechnologie. Jedna z poboček této nadnárodní společnosti sídlící v Brně se na nás opět obrátila po předchozí úspěšné spolupráci.
+
+----
+
+Uuid: TKvQZPHqJYWIdk2P

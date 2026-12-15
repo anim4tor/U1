@@ -1,0 +1,9 @@
+Alt: Atlas Copco
+
+----
+
+Template: cover
+
+----
+
+Uuid: zGRn8CoolW1q1yjl

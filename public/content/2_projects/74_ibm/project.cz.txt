@@ -1,0 +1,67 @@
+Title: IBM
+
+----
+
+Hero: [{"content":{"text":"IBM","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-ibm","isHidden":false,"type":"heading"},{"content":{"image":["file://5UmrF7H6Rs5RAmHR"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-ibm","isHidden":false,"type":"cover"},{"content":{"text":"(2016)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-ibm","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://5UmrF7H6Rs5RAmHR
+
+----
+
+Intro: <p>Sepjetí s přírodou a odkazy k organickému pojetí naplňují vybudované prostory IBM Client Innovation Centra v brněnských Škrobárnách.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Sepjetí s přírodou a odkazy k organickému pojetí naplňují vybudované prostory IBM Client Innovation Centra v brněnských Škrobárnách.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Podívejte se na video z openingu:","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"https://www.youtube.com/watch?v=5HnFnDDEScM","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Kompletní návrh interiéru jsme vytvářeli s ohledem na interní IBM standardy pracovního prostředí v duchu AGILE metodiky. Open space s více než 300 pracovními místy je postaven na vzájemně odlišných typech prostředí, které zaměstnanci libovolně využívají.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Do přírodní koncepce vhodně zapadl nábytkový systém Only 1 s dřevěnými detaily, který bezezbytku splňuje klientova kritéria pro multifunkčnost stolů i flexibilitu navýšení kapacity míst v kanceláři. Systém jsme doplnili pohyblivými paravány pro rozčlenění místnosti a přísedovými taburety Only 1 s úložným prostorem.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Naše inovativní řešení centrálního interiéru vyniká použitím akustické překližky, která efektivně tlumí hluk v open-space prostředí. Prostor poskytuje komplexní zázemí pro zaměstnance, včetně kuchyně, zasedacích místností a soukromých zákoutí pro jednání. Důmyslný obklad nejen zlepšuje akustiku, ale také slouží jako praktické úložiště pro každodenní potřeby, odpadkových košů či kopírky. Prostoru dodávají jedinečný charakter grafické piktogramy v kruhových výřezech reprezentující různé oblasti, ve kterých se IBM angažuje.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-7","isHidden":false,"type":"text"},{"content":{"text":"Dodávku interiéru jsme realizovali ve spolupráci s dodavatelem IBM, firmou Kinnarps.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"}]
+
+----
+
+Client: IBM
+
+----
+
+Date: 2016-01-01
+
+----
+
+Place: 
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: Informační technologie
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://5UmrF7H6Rs5RAmHR
+
+----
+
+Meta-title: IBM, realizace
+
+----
+
+Meta-description: Sepjetí s přírodou a odkazy k organickému pojetí naplňují vybudované prostory IBM Client Innovation Centra v brněnských Škrobárnách.
+
+----
+
+Uuid: JYzjtpwDbl9aV3yV

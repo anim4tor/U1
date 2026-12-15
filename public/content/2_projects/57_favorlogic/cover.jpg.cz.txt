@@ -1,0 +1,9 @@
+Alt: Favorlogic
+
+----
+
+Template: cover
+
+----
+
+Uuid: jaNUbugWwA4CziYk

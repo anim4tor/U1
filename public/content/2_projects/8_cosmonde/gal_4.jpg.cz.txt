@@ -1,0 +1,9 @@
+Alt: Cosmonde
+
+----
+
+Template: cover
+
+----
+
+Uuid: f6gMOuij6bOUSyyG

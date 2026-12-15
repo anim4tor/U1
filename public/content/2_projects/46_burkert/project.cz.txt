@@ -1,0 +1,67 @@
+Title: BÜRKERT
+
+----
+
+Hero: [{"content":{"text":"BÜRKERT","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-burkert","isHidden":false,"type":"heading"},{"content":{"image":["file://8hhsNlmmpvLBSsla"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-burkert","isHidden":false,"type":"cover"},{"content":{"text":"(2021)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-burkert","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://8hhsNlmmpvLBSsla
+
+----
+
+Intro: <p>Přední světový lídr v oblasti výroby měřicí, ří dic í a regula ční techniky kapalin a plynů.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Přední světový lídr v oblasti výroby měřicí, řídicí a regulační techniky kapalin a plynů.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Při designu interiéru menších kanceláří odštěpného závodu rakouské firmy v prostorách Brno Business Parku na Londýnském náměstí jsme se zaměřili na funkčnost, jednoduchost a zároveň na vytvoření prostředí s vlídnou pracovní atmosférou.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Dominantním prvkem každé kanceláře jsou vestavěné skříně s integrovaným kuchyňským koutkem, které se linou podél chodby a vizuálně spojují jednotlivé pracovní prostory. Prvek nejenže optimalizuje využití prostoru, ale také podporuje plynulost a otevřenost celého pracovního prostředí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Netradiční barevnost části nábytku ve světle modrém odstínu pak interiér zjemňuje a v kontrastu s technicky orientovanou firemní grafikou vytváří zajímavý vizuální dialog, který dodává prostoru jemnější charakter.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"}]
+
+----
+
+Client: Bürkert Austria GmbH
+
+----
+
+Date: 2021-01-01
+
+----
+
+Place: Průmysl
+
+----
+
+Size: 
+
+----
+
+Photo: 
+
+----
+
+Space: Kanceláře
+
+----
+
+Industry: Průmysl
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://8hhsNlmmpvLBSsla
+
+----
+
+Meta-title: BÜRKERT, realizace
+
+----
+
+Meta-description: Přední světový lídr v oblasti výroby měřicí, ří dic í a regula ční techniky kapalin a plynů.
+
+----
+
+Uuid: 640bfREwsBmoV4jV

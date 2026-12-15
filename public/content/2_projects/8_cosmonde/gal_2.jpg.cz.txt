@@ -1,0 +1,9 @@
+Alt: Cosmonde
+
+----
+
+Template: cover
+
+----
+
+Uuid: DwNKiKfi4LGpJW2Q

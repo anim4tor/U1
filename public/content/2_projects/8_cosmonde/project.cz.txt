@@ -1,0 +1,71 @@
+Title: Cosmonde
+
+----
+
+Hero: [{"content":{"text":"Cosmonde","level":"h1","mod":"l","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-h-cosmonde","isHidden":false,"type":"heading"},{"content":{"image":["file://Qs6wxfhZVEQE9us8"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-c-cosmonde","isHidden":false,"type":"cover"},{"content":{"text":"(2026)","mod":"l","face":"","case":"upper","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"hero-t-cosmonde","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - file://Qs6wxfhZVEQE9us8
+
+----
+
+Intro: <p>Na úspěšnou realizaci vývojového zázemí společnosti Cosmonde v brněnské Lesné jsme navázali další etapou spolupráce.</p>
+
+----
+
+Details: [{"content":{"text":"Popis realizace","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-h-1","isHidden":false,"type":"heading"},{"content":{"text":"Na úspěšnou realizaci vývojového zázemí společnosti Cosmonde v brněnské Lesné jsme navázali další etapou spolupráce.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-2","isHidden":false,"type":"text"},{"content":{"text":"Tentokrát jsme pro klienta navrhli a vybavili nové kanceláře ve stejném areálu. Interiér pracuje se světlým základem, jemnými barevnými akcenty a kombinací typového i atypického nábytku. Důležitou součástí návrhu bylo také akustické řešení a vytvoření příjemného prostředí pro každodenní práci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-3","isHidden":false,"type":"text"},{"content":{"text":"Pokračování spolupráce s Cosmonde","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-4","isHidden":false,"type":"text"},{"content":{"text":"Po dokončení první etapy, která zahrnovala vývojové zázemí společnosti, se na nás klient obrátil s dalším projektem. Díky předchozí spolupráci jsme již znali prostředí areálu i požadavky společnosti Cosmonde a mohli na ně při návrhu nových kanceláří přirozeně navázat.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-5","isHidden":false,"type":"text"},{"content":{"text":"Světlý interiér s barevnými akcenty","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-6","isHidden":false,"type":"text"},{"content":{"text":"Kompletní návrh interiéru připravila naše designérka Veronika Muzikářová. Od dispozičního a materiálového řešení přes podlahy, typový a atypický nábytek až po akustické prvky a jednotlivé detaily.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-7","isHidden":false,"type":"text"},{"content":{"text":"Základem interiéru jsou světlé povrchy doplněné modrou a růžovou. Tyto barvy se opakují v čalounění, akustických prvcích i obloukových nikách vestavěných skříní. Jednotlivým částem kanceláří dodávají vlastní charakter a současně zachovávají vzdušnost celého prostoru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-8","isHidden":false,"type":"text"},{"content":{"text":"Součástí návrhu jsou také prvky vyrobené na míru. Jedním z výrazných detailů je dřevěný lamelový strop v kuchyňce, který do převážně světlého interiéru vnáší přírodní materiál a teplejší atmosféru.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-9","isHidden":false,"type":"text"},{"content":{"text":"Akustika jako součást návrhu","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-10","isHidden":false,"type":"text"},{"content":{"text":"Důležitou roli při navrhování kanceláří hrálo také řešení akustického komfortu. Mezi jednotlivá pracovní místa jsme umístili akustické paravány, které pomáhají omezovat šíření hluku a vytvářejí příjemnější podmínky pro soustředěnou práci.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-11","isHidden":false,"type":"text"},{"content":{"text":"Na stěnách je doplňují kruhové akustické prvky. Kromě své praktické funkce se staly také výrazným vizuálním motivem, který propojuje jednotlivé části interiéru s jeho barevnou koncepcí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-12","isHidden":false,"type":"text"},{"content":{"text":"Návrh a realizace U1 space design","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-13","isHidden":false,"type":"text"},{"content":{"text":"Na druhé etapě pracoval stejný tým U1 space design, který se podílel již na předchozí realizaci. Projekt jsme zajišťovali od návrhu interiéru a výběru materiálů přes řešení typového i atypického nábytku až po koordinaci dodávek a realizace.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-14","isHidden":false,"type":"text"},{"content":{"text":"Výsledkem jsou kanceláře, které navazují na dosavadní spolupráci a zároveň přinášejí nové pracovní prostředí s důrazem na funkčnost, akustiku a materiálové detaily.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-15","isHidden":false,"type":"text"},{"content":{"text":"Tým U1","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-16","isHidden":false,"type":"text"},{"content":{"text":"Děkujeme celému týmu společnosti Cosmonde, zejména Ing. Karlu Tomšovskému, za pokračující důvěru a spolupráci. Velmi si vážíme toho, že jsme mohli navázat na předchozí projekt a podílet se na další etapě rozvoje jejich pracovního prostředí.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-17","isHidden":false,"type":"text"},{"content":{"text":"Fotografie: Ing. arch. Martina Pitáková","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"d-p-18","isHidden":false,"type":"text"}]
+
+----
+
+Client: Cosmonde
+
+----
+
+Date: 2026-01-01
+
+----
+
+Place: Brno, Lesná
+
+----
+
+Size: 
+
+----
+
+Photo: Ing. arch. Martina Pitáková
+
+----
+
+Space: Kancelare recepce
+
+----
+
+Industry: Finance
+
+----
+
+Solutions: Interiér na klíč
+
+----
+
+Gallery:
+
+- file://Qs6wxfhZVEQE9us8
+- file://CYMJC4NYLKRcmt4J
+- file://DwNKiKfi4LGpJW2Q
+- file://DgcwXHVbheQbpGtO
+- file://f6gMOuij6bOUSyyG
+
+----
+
+Meta-title: Cosmonde, realizace
+
+----
+
+Meta-description: Na úspěšnou realizaci vývojového zázemí společnosti Cosmonde v brněnské Lesné jsme navázali další etapou spolupráce.
+
+----
+
+Uuid: ICHXtnZyISQDSQS9

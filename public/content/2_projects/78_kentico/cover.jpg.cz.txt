@@ -1,0 +1,9 @@
+Alt: Kentico
+
+----
+
+Template: cover
+
+----
+
+Uuid: qd54ZSbUnrvhCanz
