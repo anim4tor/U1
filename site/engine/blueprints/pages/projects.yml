@@ -58,6 +58,17 @@ tabs:
             extends: fields/hero
             label: Hero blok (nadpis, text, tlačítko)
 
+      - width: 1/3
+        fields:
+          quickFiltersHeadline:
+            type: headline
+            label: Rychlé filtry (témata)
+          quickFilters:
+            label: Rychlá tlačítka pod vyhledáváním
+            type: tags
+            default: Kuchyně, Recepce, Meeting roomy, Lobby, Openspace, Ordinace, Bar, Fokus zóny
+            help: "Tlačítka rychlého filtrování pod vyhledávacím polem. Pokud necháte prázdné, zobrazí se výchozí témata."
+
   # 3. REFERENCE KLIENTŮ
   # ----------------------------------------
   testimonials:

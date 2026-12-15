@@ -163,10 +163,22 @@ return function ($page, $kirby, $site) {
         });
     }
 
+    // Accent-insensitive normalization helper
+    $normalizeText = function($str) {
+        return mb_strtolower(Str::ascii(trim((string)$str)));
+    };
+
+    // Quick filter topics (configurable in Kirby Panel, defaults match client prototype)
+    $defaultQuickFilters = ['Kuchyně', 'Recepce', 'Meeting roomy', 'Lobby', 'Openspace', 'Ordinace', 'Bar', 'Fokus zóny'];
+    $configuredQuick = ($page && $page->quickFilters()->isNotEmpty())
+        ? array_values(array_filter(array_map('trim', $page->quickFilters()->split(','))))
+        : $defaultQuickFilters;
+
     // 3. Filter ONLY images matching active tags or search
     if ($isFiltered) {
+        $normFilterSearch = $normalizeText($filterSearch);
         $filteredImages = $allImages->filter(function ($image) use (
-            $filterIndustrySlugs, $filterSpaceSlugs, $filterSolutionSlugs, $filterClientSlugs, $filterProductionSlugs, $filterHashSlugs, $filterYearSlugs, $genericSlugs, $filterSearch, $getYear
+            $filterIndustrySlugs, $filterSpaceSlugs, $filterSolutionSlugs, $filterClientSlugs, $filterProductionSlugs, $filterHashSlugs, $filterYearSlugs, $genericSlugs, $filterSearch, $normFilterSearch, $getYear, $normalizeText
         ) {
             $imageIndustries = array_map([Str::class, 'slug'], $image->industry()->split(','));
             $imageSpaces     = array_map([Str::class, 'slug'], $image->space()->split(','));
@@ -186,16 +198,15 @@ return function ($page, $kirby, $site) {
             $allProductions = array_unique(array_filter($projProductions));
             $allHashes      = array_unique(array_filter(array_merge($imageTags, $projHashes)));
 
-            // Search filter check on image / parent project
+            // Search filter check on image / parent project (accent-insensitive)
             if (!empty($filterSearch)) {
-                $haystack = mb_strtolower(
-                    ($parent ? $parent->title()->value() . ' ' . $parent->industry()->value() . ' ' . $parent->space()->value() . ' ' . $parent->solutions()->value() . ' ' . $parent->production()->value() . ' ' . $parent->hash()->value() . ' ' . $parent->location()->value() . ' ' . $parent->architect()->value() . ' ' . ($projYear ?? '') . ' ' : '') .
+                $rawHaystack =
+                    ($parent ? $parent->title()->value() . ' ' . $parent->client()->value() . ' ' . $parent->industry()->value() . ' ' . $parent->space()->value() . ' ' . $parent->solutions()->value() . ' ' . $parent->production()->value() . ' ' . $parent->hash()->value() . ' ' . $parent->location()->value() . ' ' . $parent->architect()->value() . ' ' . $parent->intro()->value() . ' ' . ($projYear ?? '') . ' ' : '') .
                     $image->caption()->value() . ' ' .
                     $image->industry()->value() . ' ' .
                     $image->space()->value() . ' ' .
-                    $image->tags()->value()
-                );
-                if (!str_contains($haystack, mb_strtolower($filterSearch))) {
+                    $image->tags()->value();
+                if (!str_contains($normalizeText($rawHaystack), $normFilterSearch)) {
                     return false;
                 }
             }
@@ -315,6 +326,8 @@ return function ($page, $kirby, $site) {
         ];
     }
 
+    $pageNum = max(1, (int)get('page', 1));
+
     return [
         'industries'       => $industries, 
         'spaces'           => $spaces, 
@@ -323,6 +336,7 @@ return function ($page, $kirby, $site) {
         'productions'      => $productions,
         'hashes'           => $hashes,
         'years'            => $years,
+        'quickFilters'     => $configuredQuick,
         'filterIndustry'   => !empty($filterIndustrySlugs) ? implode(',', $filterIndustrySlugs) : null,
         'filterSpace'      => !empty($filterSpaceSlugs) ? implode(',', $filterSpaceSlugs) : null,
         'filterClient'     => !empty($filterClientSlugs) ? implode(',', $filterClientSlugs) : null,
@@ -334,7 +348,7 @@ return function ($page, $kirby, $site) {
         'filterSearch'     => $filterSearch,
         'isFiltered'       => $isFiltered,
         'activeTokens'     => $activeTokens,
-        'projects'         => $projects->paginate(12),
-        'images'           => $isFiltered ? ($filteredImages ? $filteredImages->paginate(24) : null) : null,
+        'projects'         => $projects->paginate(['limit' => 12, 'page' => $isFiltered ? 1 : $pageNum, 'method' => 'query']),
+        'images'           => $isFiltered ? ($filteredImages ? $filteredImages->paginate(['limit' => 24, 'page' => $pageNum, 'method' => 'query']) : null) : null,
     ];
 };

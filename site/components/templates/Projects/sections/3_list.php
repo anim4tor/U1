@@ -53,19 +53,42 @@ $clearSearchQuery = $currentQuery;
 unset($clearSearchQuery['search'], $clearSearchQuery['q']);
 $clearSearchUrl = $targetUrl . (!empty($clearSearchQuery) ? '?' . http_build_query($clearSearchQuery) : '');
 
-// 3. Count detection and label formatting
+// 3. Count detection, label formatting & pagination for Infinite Scroll
 $itemCount = null;
 $countLabel = '';
+$activePagination = null;
+$nextPageUrl = null;
+$hasNextPage = false;
+$currentPage = 1;
+$totalPages = 1;
+
 if (!empty($isFiltered) && isset($images) && $images instanceof \Kirby\Cms\Collection) {
-    $itemCount = $images->pagination()->total();
+    $activePagination = $images->pagination();
+    $itemCount = $activePagination->total();
     $countLabel = $itemCount . ' ' . ($itemCount === 1 ? 'fotografie' : ($itemCount >= 2 && $itemCount <= 4 ? 'fotografie' : 'fotografií'));
 } elseif (isset($projects) && $projects instanceof \Kirby\Cms\Collection) {
-    $itemCount = $projects->pagination()->total();
+    $activePagination = $projects->pagination();
+    $itemCount = $activePagination->total();
     $countLabel = $itemCount . ' ' . ($itemCount === 1 ? 'realizace' : ($itemCount >= 2 && $itemCount <= 4 ? 'realizace' : 'realizací'));
 } elseif (isset($items) && (is_countable($items) || is_array($items))) {
     $itemCount = count($items);
     $countLabel = $itemCount . ' ' . ($itemCount === 1 ? 'položka' : ($itemCount >= 2 && $itemCount <= 4 ? 'položky' : 'položek'));
 }
+
+if ($activePagination) {
+    $currentPage = (int)$activePagination->page();
+    $totalPages  = (int)$activePagination->pages();
+    $hasNextPage = (bool)$activePagination->hasNextPage();
+    if ($hasNextPage) {
+        $nextQuery = $currentQuery;
+        $nextQuery['page'] = $activePagination->nextPage();
+        $nextPageUrl = $targetUrl . '?' . http_build_query($nextQuery);
+    }
+}
+
+// Quick filter topics (Row under search bar)
+$quickFilters = $quickFilters ?? ['Kuchyně', 'Recepce', 'Meeting roomy', 'Lobby', 'Openspace', 'Ordinace', 'Bar', 'Fokus zóny'];
+$normFilterSearch = mb_strtolower(\Kirby\Toolkit\Str::ascii($filterSearch));
 ?>
 
 <section <?= $id ? 'id="' . esc($id) . '"' : '' ?> class="list radius relative z__2" theme="<?= $theme ?>">
@@ -117,6 +140,33 @@ if (!empty($isFiltered) && isset($images) && $images instanceof \Kirby\Cms\Colle
 
 					<div class="project-filter__autocomplete inner-t__05" data-search-list></div>
 				</div>
+
+				<!-- Row 1b: Quick Button Filters (Témata realizací pod vyhledáváním) -->
+				<?php if (!empty($quickFilters)) : ?>
+					<div class="project-filter__quick-tags" role="group" aria-label="Témata realizací">
+						<?php foreach ($quickFilters as $topic) : ?>
+							<?php
+								$topicStr = trim((string)$topic);
+								if ($topicStr === '') continue;
+								$isQuickActive = ($normFilterSearch !== '' && $normFilterSearch === mb_strtolower(\Kirby\Toolkit\Str::ascii($topicStr)));
+								$quickQuery = $currentQuery;
+								unset($quickQuery['q'], $quickQuery['page']);
+								if ($isQuickActive) {
+									unset($quickQuery['search']);
+								} else {
+									$quickQuery['search'] = $topicStr;
+								}
+								$quickUrl = $targetUrl . (!empty($quickQuery) ? '?' . http_build_query($quickQuery) : '');
+							?>
+							<a
+								href="<?= esc($quickUrl) ?>"
+								class="project-filter__quick-btn<?= $isQuickActive ? ' is-active' : '' ?>"
+								data-ajax-filter="true"
+								aria-pressed="<?= $isQuickActive ? 'true' : 'false' ?>"
+							><?= esc($topicStr) ?></a>
+						<?php endforeach ?>
+					</div>
+				<?php endif ?>
 
 				<!-- Row 2: Pills & Tags Row directly visible (klient, prostor, obor) -->
 				<div class="project-filter__pills-row flex align__center justify__space-between gap__05 flex__wrap">
@@ -209,11 +259,11 @@ if (!empty($isFiltered) && isset($images) && $images instanceof \Kirby\Cms\Colle
 		</div>
 	</div>
 
-	<!-- 3. Projects / Images Grid (Morphed via [data-ajax-filter-list]) -->
+	<!-- 3. Projects / Images Grid (Morphed via [data-ajax-filter-list] + Infinite Scroll) -->
 	<div class="list__content" data-ajax-filter-list>
 		<?php if (!empty($isFiltered) && isset($images)) : ?>
 			<?php if ($images->isNotEmpty()) : ?>
-				<ol class="grid__3 gap__2 gap-y__3 inner__4 inner-y__5 inner-t__2">
+				<ol class="grid__3 gap__2 gap-y__3 inner__4 inner-y__5 inner-t__2" data-infinite-grid>
 					<?php foreach ($images as $image) : ?>
 						<?php $project = $image->parent(); ?>
 						<div data-slide class="">	
@@ -221,6 +271,21 @@ if (!empty($isFiltered) && isset($images) && $images instanceof \Kirby\Cms\Colle
 						</div>
 					<?php endforeach ?>
 				</ol>
+				<?php if ($hasNextPage && $nextPageUrl) : ?>
+					<div
+						class="projects-infinite-sentinel flex flex__dir__col align__center justify__center gap__1 inner__4 inner-b__4"
+						data-infinite-sentinel
+						data-next-url="<?= esc($nextPageUrl) ?>"
+						data-current-page="<?= $currentPage ?>"
+						data-total-pages="<?= $totalPages ?>"
+					>
+						<div class="projects-infinite-spinner" aria-hidden="true"></div>
+						<span class="projects-infinite-label font__size__small op__6">Načítám další fotografie…</span>
+						<noscript>
+							<a href="<?= esc($nextPageUrl) ?>" class="button" theme="light">Načíst další</a>
+						</noscript>
+					</div>
+				<?php endif ?>
 			<?php else : ?>
 				<div class="inner__4 inner-y__5 inner-t__2 text__center justify__center gap__1">
 					<p class="font__size__3 op__6"><?= t('search-no-results', 'Žádné projekty nebyly nalezeny') ?></p>
@@ -234,13 +299,28 @@ if (!empty($isFiltered) && isset($images) && $images instanceof \Kirby\Cms\Colle
 			<?php endif ?>
 		<?php else : ?>
 			<?php if ($projects && $projects->isNotEmpty()) : ?>
-				<ol class="grid__3 gap__2 gap-y__3 inner__4 inner-y__5 inner-t__2">
+				<ol class="grid__3 gap__2 gap-y__3 inner__4 inner-y__5 inner-t__2" data-infinite-grid>
 					<?php foreach ($projects as $project) : ?>
 						<div data-slide class="">	
 							<?= snippet('molecules/Project/list', compact('project')) ?>
 						</div>
 					<?php endforeach ?>
 				</ol>
+				<?php if ($hasNextPage && $nextPageUrl) : ?>
+					<div
+						class="projects-infinite-sentinel flex flex__dir__col align__center justify__center gap__1 inner__4 inner-b__4"
+						data-infinite-sentinel
+						data-next-url="<?= esc($nextPageUrl) ?>"
+						data-current-page="<?= $currentPage ?>"
+						data-total-pages="<?= $totalPages ?>"
+					>
+						<div class="projects-infinite-spinner" aria-hidden="true"></div>
+						<span class="projects-infinite-label font__size__small op__6">Načítám další realizace…</span>
+						<noscript>
+							<a href="<?= esc($nextPageUrl) ?>" class="button" theme="light">Načíst další</a>
+						</noscript>
+					</div>
+				<?php endif ?>
 			<?php elseif (!empty($isFiltered)) : ?>
 				<div class="inner__4 inner-y__5 text__center justify__center gap__1">
 					<p class="font__size__3 op__6"><?= t('search-no-results', 'Žádné projekty nebyly nalezeny') ?></p>

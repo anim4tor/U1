@@ -152,18 +152,24 @@ class ProjectFilter {
 	}
 
 	submitFilterForm() {
-		const targetUrl = new URL(this.form.action || window.location.href, window.location.origin);
+		const targetUrl = new URL(this.form.action || window.location.pathname, window.location.origin);
+		const currentParams = new URLSearchParams(window.location.search);
 		const formData = new FormData(this.form);
 
-		// Clear existing search parameters on target
-		['industry', 'space', 'client', 'solution', 'production', 'hash', 'tag', 'year', 'rok', 'filter', 'search', 'q'].forEach(p => {
-			targetUrl.searchParams.delete(p);
+		// Preserve currently active URL dropdown params, reset pagination & search
+		['industry', 'space', 'client', 'solution', 'production', 'hash', 'tag', 'year', 'rok', 'filter'].forEach(p => {
+			if (currentParams.has(p) && currentParams.get(p).trim() !== '') {
+				targetUrl.searchParams.set(p, currentParams.get(p));
+			}
 		});
+		['search', 'q', 'page'].forEach(p => targetUrl.searchParams.delete(p));
 
 		for (const [key, value] of formData.entries()) {
 			const trimmed = String(value).trim();
 			if (trimmed !== '') {
 				targetUrl.searchParams.set(key, trimmed);
+			} else {
+				targetUrl.searchParams.delete(key);
 			}
 		}
 

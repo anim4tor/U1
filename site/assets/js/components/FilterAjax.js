@@ -8,6 +8,9 @@ class FilterAjax {
     this.panelSelector = '[data-ajax-filter-panel]';
     this.listSelector  = '[data-ajax-filter-list]';
     this.abortController = null;
+    this.loadMoreAbortController = null;
+    this.infiniteObserver = null;
+    this.isLoadingMore = false;
     this.activeDropdownParam = null;
 
     this.init();
@@ -50,10 +53,158 @@ class FilterAjax {
 
     // Expose globally
     window.filterAjaxNavigate = (url) => this.navigate(url);
+
+    // 3. Initialize Infinite Scroll for Projects grid
+    this.setupInfiniteScroll();
+  }
+
+  disconnectInfiniteScroll() {
+    if (this.infiniteObserver) {
+      this.infiniteObserver.disconnect();
+      this.infiniteObserver = null;
+    }
+    if (this.loadMoreAbortController) {
+      this.loadMoreAbortController.abort();
+      this.loadMoreAbortController = null;
+    }
+    this.isLoadingMore = false;
+  }
+
+  setupInfiniteScroll() {
+    this.disconnectInfiniteScroll();
+
+    const sentinel = document.querySelector('[data-infinite-sentinel]');
+    if (!sentinel || !sentinel.dataset.nextUrl) return;
+
+    if (!('IntersectionObserver' in window)) {
+      this.attachFallbackLoadButton(sentinel);
+      return;
+    }
+
+    this.infiniteObserver = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting && !this.isLoadingMore) {
+            this.loadNextPage(sentinel);
+            break;
+          }
+        }
+      },
+      { root: null, rootMargin: '450px 0px', threshold: 0 }
+    );
+
+    this.infiniteObserver.observe(sentinel);
+  }
+
+  attachFallbackLoadButton(sentinel) {
+    if (sentinel.querySelector('.projects-infinite-retry')) return;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'button projects-infinite-retry';
+    btn.setAttribute('theme', 'light');
+    btn.textContent = 'Načíst další';
+    btn.addEventListener('click', () => {
+      btn.remove();
+      this.loadNextPage(sentinel);
+    });
+    sentinel.appendChild(btn);
+  }
+
+  revealCardsIn(container) {
+    if (!container) return;
+    container.querySelectorAll('[data-reveal-image], [data-scroll], figure').forEach((el) => {
+      el.classList.add('is-inview');
+      if (el.hasAttribute('data-reveal-image')) {
+        el.style.opacity = '1';
+        el.style.clipPath = 'inset(0% 0% 0% 0%)';
+      }
+    });
+    container.querySelectorAll('img').forEach((img) => {
+      if (img.complete && img.naturalWidth > 0) {
+        img.classList.add('is-loaded');
+      }
+    });
+  }
+
+  async loadNextPage(sentinel) {
+    const nextUrl = sentinel?.dataset?.nextUrl;
+    const currentGrid = document.querySelector('[data-infinite-grid]');
+    if (!nextUrl || !currentGrid || this.isLoadingMore) return;
+
+    this.isLoadingMore = true;
+    sentinel.classList.add('is-loading');
+
+    if (this.loadMoreAbortController) {
+      this.loadMoreAbortController.abort();
+    }
+    this.loadMoreAbortController = new AbortController();
+
+    try {
+      const res = await fetch(nextUrl, {
+        headers: { 'X-Requested-With': 'XMLHttpRequest' },
+        signal: this.loadMoreAbortController.signal
+      });
+      if (!res.ok) throw new Error('Infinite scroll fetch failed: ' + res.status);
+
+      const html = await res.text();
+      const parser = new DOMParser();
+      const newDoc = parser.parseFromString(html, 'text/html');
+
+      const newGrid = newDoc.querySelector('[data-infinite-grid]');
+      const appendedNodes = [];
+      if (newGrid) {
+        const fragment = document.createDocumentFragment();
+        Array.from(newGrid.children).forEach((child) => {
+          const adopted = document.importNode(child, true);
+          appendedNodes.push(adopted);
+          fragment.appendChild(adopted);
+        });
+        currentGrid.appendChild(fragment);
+      }
+
+      appendedNodes.forEach((node) => this.revealCardsIn(node));
+
+      if (window.SCROLL && typeof window.SCROLL.resize === 'function') {
+        window.SCROLL.resize();
+      }
+      if (window.REVEAL && typeof window.REVEAL.refresh === 'function') {
+        window.REVEAL.refresh();
+      }
+
+      const newSentinel = newDoc.querySelector('[data-infinite-sentinel]');
+      if (newSentinel && newSentinel.dataset.nextUrl && appendedNodes.length > 0) {
+        sentinel.dataset.nextUrl = newSentinel.dataset.nextUrl;
+        sentinel.dataset.currentPage = newSentinel.dataset.currentPage || '';
+        sentinel.classList.remove('is-loading');
+        this.isLoadingMore = false;
+
+        // If sentinel is still near/inside viewport on tall displays, trigger next batch
+        const rect = sentinel.getBoundingClientRect();
+        if (rect.top <= window.innerHeight + 450) {
+          requestAnimationFrame(() => {
+            if (!this.isLoadingMore && document.body.contains(sentinel)) {
+              this.loadNextPage(sentinel);
+            }
+          });
+        }
+      } else {
+        this.disconnectInfiniteScroll();
+        sentinel.remove();
+      }
+    } catch (err) {
+      if (err.name === 'AbortError') return;
+      console.warn('[FilterAjax] Infinite scroll load error', err);
+      sentinel.classList.remove('is-loading');
+      this.isLoadingMore = false;
+      this.attachFallbackLoadButton(sentinel);
+    }
   }
 
   async navigate(url, pushState = true) {
     const listEl = document.querySelector(this.listSelector);
+
+    // Abort any in-flight infinite scroll page load
+    this.disconnectInfiniteScroll();
 
     if (this.abortController) {
       this.abortController.abort();
@@ -136,6 +287,12 @@ class FilterAjax {
           morphStyle: 'innerHTML',
           ignoreActiveValue: true
         });
+        // Sync search input value with new URL (important when toggling quick filter chips)
+        const currentInput = currentPanel.querySelector('input[name="search"]');
+        const newInput = newPanel.querySelector('input[name="search"]');
+        if (currentInput && newInput && document.activeElement !== currentInput) {
+          currentInput.value = newInput.value || '';
+        }
         if (typeof window.initProjectFilter === 'function') {
           window.initProjectFilter();
         }
@@ -164,14 +321,9 @@ class FilterAjax {
         }
       }
 
-      // 7. Make newly loaded cards visible
-      document.querySelectorAll('[data-ajax-filter-list] [data-reveal-image], [data-ajax-filter-list] [data-scroll], [data-ajax-filter-list] figure').forEach((el) => {
-        el.classList.add('is-inview');
-        if (el.hasAttribute('data-reveal-image')) {
-          el.style.opacity = '1';
-          el.style.clipPath = 'inset(0% 0% 0% 0%)';
-        }
-      });
+      // 7. Make newly loaded cards visible & re-bind Infinite Scroll
+      this.revealCardsIn(document.querySelector(this.listSelector));
+      this.setupInfiniteScroll();
 
       if (window.SCROLL && typeof window.SCROLL.resize === 'function') {
         window.SCROLL.resize();
