@@ -16,31 +16,31 @@ Process:
   step: 1
   label: Zadání
   figure:
-    - file://zFyM7mkR8tJn9ji8
+    - file://qN4aq4N3SxJHbvbl
   detail: '<p>Společně si ujasníme, kdo bude prostor používat a co má zvládnout. Projdeme prostor, rozpočet a termín.</p>'
 - 
   step: 2
   label: Návrh
   figure:
-    - file://j3hFwcIS8Jjjr2Hj
+    - file://JoUQqvDj4qhNhJsS
   detail: '<p>Připravíme dispozici, materiály a podobu interiéru nebo navážeme na návrh vašeho architekta.</p>'
 - 
   step: 3
   label: Příprava
   figure:
-    - file://Ya6rkpReR0jAZkEn
+    - file://AHl1DQNZcYQaUS5e
   detail: '<p>Podle návrhu připravíme cenu. Po potvrzení rozsahu dopracujeme výkresy a domluvíme průběh stavby.</p>'
 - 
   step: 4
   label: Stavba
   figure:
-    - file://HlaVcAy9a1rVT91c
+    - file://iguG4awjvuwfTfek
   detail: '<p>Projektový manažer koordinuje stavbu, dodávky a montáž nábytku a vybavení.</p>'
 - 
   step: 5
   label: Předání
   figure:
-    - file://RvRLiFTVFPUCkOzq
+    - file://SeA3cI3IKCIggS5n
   detail: '<p>Společně projdeme hotový prostor a domluvíme dořešení případných nedodělků.</p>'
 
 ----
