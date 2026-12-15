@@ -1,9 +1,0 @@
-Alt: IQ Ostrava
-
-----
-
-Template: cover
-
-----
-
-Uuid: 1s1k92c3KHkliMTp

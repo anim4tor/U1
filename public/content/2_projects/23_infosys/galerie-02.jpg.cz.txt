@@ -1,0 +1,5 @@
+Template: image
+
+----
+
+Uuid: 5neoY8Mk3Iw6dCJu

@@ -42,11 +42,11 @@ Solutions: Interiér na klíč, Projektové řízení, Podlahy a krytiny, Povrch
 Gallery:
 
 - file://d2EbvIMgp64HWrKr
-- file://cbNcFfi8YUJL1AaZ
-- file://Fp3dGGTdC8PwFnur
-- file://YW55qgZNHImQaXor
-- file://ZCYesXfFUQrl0ut1
-
+- file://W99T0C4q3Q0gxvIM
+- file://U4tRBDnVEhL13xuH
+- file://5nfpDmv6Fqr6avod
+- file://yH0Lip6HnbS5i3He
+- file://h7fD7SzJ0fMvMLtt
 ----
 
 Meta-title: Aula Právnické fakulty, realizace

@@ -42,11 +42,11 @@ Solutions: Interiér na klíč, Nábytek a vybavení, Nábytek na míru, Projekt
 Gallery:
 
 - file://XD75izw3DalULApy
-- file://dRlbHOG9undt8vwj
-- file://DRwHKKyVt1cZOfWJ
-- file://RuxYtAiTzpbI4RAW
-- file://gE5ZqTJtlXOncyKA
-
+- file://6V0ie0WcES74HkrQ
+- file://NV0bvKCcQf6h5d9L
+- file://8h7PqRXJvULmMpT1
+- file://tNg2TLm1iC7tIiJs
+- file://Af52w0MsbaaHM2iI
 ----
 
 Meta-title: SMC, realizace

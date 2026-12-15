@@ -42,11 +42,11 @@ Solutions: Interiér na klíč
 Gallery:
 
 - file://sxsz57PZyElDTZGN
-- file://Z7wgIfwvBJzpIbeE
-- file://miElaGij7AiN7eSK
-- file://d4UIJnVFDBHcjyXx
-- file://crdTYUVzKOBji16l
-
+- file://kATq7629lGyfe2gU
+- file://YmGKOvesFG9MZZoX
+- file://rYBOukSeARuQfbSz
+- file://dCiRpeYk9ZkmvymX
+- file://Z664DvzttSHThRdI
 ----
 
 Meta-title: Smurfit Westrock, 2. etapa, realizace

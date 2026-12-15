@@ -42,7 +42,11 @@ Solutions: Interiér na klíč, Nábytek a vybavení, Podlahy a krytiny, Povrchy
 Gallery:
 
 - file://pgWLZI9Fs3aKm6DJ
-
+- file://iLm52geL73OwcFUp
+- file://X7kwtO2qVAMv7nWi
+- file://odZWsoeom8SfKAJ0
+- file://BsBg99aXe8Kr0SkR
+- file://VV56b0xBFjRfRSpL
 ----
 
 Meta-title: Konica Minolta - terasa, realizace

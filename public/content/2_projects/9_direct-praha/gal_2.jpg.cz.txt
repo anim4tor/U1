@@ -1,9 +1,0 @@
-Alt: Direct, Praha
-
-----
-
-Template: cover
-
-----
-
-Uuid: gfeyUZeLws1pUFBl

@@ -1,9 +1,0 @@
-Alt: Orkán
-
-----
-
-Template: cover
-
-----
-
-Uuid: 3uCnw4BJYEaGTbX5

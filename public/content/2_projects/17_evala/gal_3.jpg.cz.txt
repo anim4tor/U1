@@ -1,9 +1,0 @@
-Alt: Evala
-
-----
-
-Template: cover
-
-----
-
-Uuid: wDLZ3uNp35PVIxBy

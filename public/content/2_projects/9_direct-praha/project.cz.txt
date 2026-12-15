@@ -42,11 +42,11 @@ Solutions: Interiér na klíč
 Gallery:
 
 - file://wjh3xgXZxYYCzMd8
-- file://unnozyRivJp4BrBv
-- file://gfeyUZeLws1pUFBl
-- file://9sQWyRa3KWBkn9V7
-- file://JQ8BFsOXMEdHQA50
-
+- file://ZJw0qkQjOh9pTt6q
+- file://qx5x3buc1p8zVly7
+- file://o0wSQIdWJ1YYD6L9
+- file://mD3evm7lJ4ZkUHc9
+- file://a2Z7jtbUvSJCCEqj
 ----
 
 Meta-title: Direct, Praha, realizace

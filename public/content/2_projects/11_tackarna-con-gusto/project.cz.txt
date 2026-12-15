@@ -42,11 +42,11 @@ Solutions: Interiér na klíč
 Gallery:
 
 - file://hxNeHNh6GtdRDr0t
-- file://dYUPyhC4IBGpVvid
-- file://BmajgY6877wghqsV
-- file://zLZ0fPqbyzzE1mSc
-- file://RtExxugXzcCB199u
-
+- file://hx0YqlQs01xhkBiX
+- file://sEYLV0WYwE1axVtH
+- file://h94yDn9Ec0u5BHBO
+- file://4MG5KX3EVqo0fPuy
+- file://uoXLKZrh9Nsk5n3s
 ----
 
 Meta-title: Táckárna, Con Gusto, realizace

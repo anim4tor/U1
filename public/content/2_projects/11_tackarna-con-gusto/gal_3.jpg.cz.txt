@@ -1,9 +1,0 @@
-Alt: Táckárna, Con Gusto
-
-----
-
-Template: cover
-
-----
-
-Uuid: zLZ0fPqbyzzE1mSc

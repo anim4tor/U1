@@ -42,7 +42,7 @@ Solutions: Interiér na klíč, Nábytek a vybavení, Povrchy a materiály
 Gallery:
 
 - file://KA9XiN3fzaJ4RzcM
-
+- file://AZqRbsOlRPlVD0u8
 ----
 
 Meta-title: K4, realizace

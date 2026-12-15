@@ -1,0 +1,5 @@
+Template: image
+
+----
+
+Uuid: TPO32cA0AB9DT7IA

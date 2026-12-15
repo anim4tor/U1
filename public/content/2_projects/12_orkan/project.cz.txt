@@ -42,11 +42,11 @@ Solutions: Interiér na klíč
 Gallery:
 
 - file://WT0jMGT1ykDFWNSo
-- file://gVnQOySZDSiKb8Fw
-- file://cG1pCUQcDEyhoD6c
-- file://3lxXo0SctpqOhVZa
-- file://3uCnw4BJYEaGTbX5
-
+- file://dwrg7dleVSmtenkb
+- file://lU1YdRH4PKFIiADa
+- file://VGjfMU9ICli7BFUy
+- file://EushK0Jq555SjhJk
+- file://RArmpE3TpShjowhy
 ----
 
 Meta-title: Orkán, realizace

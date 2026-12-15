@@ -1,9 +1,0 @@
-Alt: Kapitol
-
-----
-
-Template: cover
-
-----
-
-Uuid: SorAJTtEEDIk9XOu

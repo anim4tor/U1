@@ -42,11 +42,11 @@ Solutions: Interiér na klíč
 Gallery:
 
 - file://rz8sPoR9OgM5jfgP
-- file://ygLzuTBp6SiSSD9h
-- file://1s1k92c3KHkliMTp
-- file://8ipjOPgsADagEf7d
-- file://XoLZKr6num6Ih1JK
-
+- file://S4bP9ad7yYWuH2lt
+- file://W49qSYL1WTvf12Jp
+- file://5Usnk30tVwwpa0G4
+- file://a7c38PycgrWSjyof
+- file://LqhVtPI060ILxoJg
 ----
 
 Meta-title: IQ Ostrava, realizace

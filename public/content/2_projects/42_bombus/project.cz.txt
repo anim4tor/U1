@@ -42,11 +42,11 @@ Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Nábyte
 Gallery:
 
 - file://z2mNPLWXphaB6V6q
-- file://7So3qkkWwbJ2Ux3t
-- file://mQMhAz5WjCGhucIT
-- file://ZFFznN1vBvrstJAR
-- file://d1NuW3bYoti23JKJ
-
+- file://v0IMq5G8WgWUOd1U
+- file://IiWQVlU6aI8PwdSa
+- file://pwnQgdCa5F9a1cwp
+- file://82XSrel5yS2lLYdb
+- file://x5FpPCuM7hoXoicV
 ----
 
 Meta-title: BOMBUS, realizace

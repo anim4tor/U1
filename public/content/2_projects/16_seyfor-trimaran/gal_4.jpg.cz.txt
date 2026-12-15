@@ -1,9 +1,0 @@
-Alt: Seyfor - Trimaran
-
-----
-
-Template: cover
-
-----
-
-Uuid: 9JrEw5cZa4uu2Gsf

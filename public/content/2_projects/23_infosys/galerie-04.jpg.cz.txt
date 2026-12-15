@@ -1,0 +1,5 @@
+Template: image
+
+----
+
+Uuid: m22tLIcrU79D2p0n

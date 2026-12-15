@@ -1,9 +1,0 @@
-Alt: DEVA
-
-----
-
-Template: cover
-
-----
-
-Uuid: eeIcSJ2Ph0eNKmtr

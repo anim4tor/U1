@@ -1,9 +1,0 @@
-Alt: SMC
-
-----
-
-Template: cover
-
-----
-
-Uuid: dRlbHOG9undt8vwj

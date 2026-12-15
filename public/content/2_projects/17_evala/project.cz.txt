@@ -42,11 +42,11 @@ Solutions: Interiér na klíč, Fit-out a refit
 Gallery:
 
 - file://xZ4xovakWiyX4iNV
-- file://sy000X428fVchot5
-- file://Bk9n1liiAH5KldDw
-- file://wDLZ3uNp35PVIxBy
-- file://Cl9Umzq8FxtKNKW1
-
+- file://d3AMIixF7slj6q2G
+- file://n7W3LI7LpZ6Ak2gw
+- file://6M35EFSgYtCsJpdI
+- file://pxw2BvKuaxU8MwOx
+- file://k5EEtkB73wbc4yb8
 ----
 
 Meta-title: Evala, realizace

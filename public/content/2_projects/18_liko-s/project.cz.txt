@@ -42,11 +42,11 @@ Solutions: Interiér na klíč, Návrh interiéru, Nábytek a vybavení, Nábyte
 Gallery:
 
 - file://CyG3JfwaZ2SiZTAp
-- file://R9OLyBbmqNcrikZI
-- file://Tx0TOJ0v7Napa7WU
-- file://R2wfHtsOhisA4SvB
-- file://x60Rdfbgon7Dxfgg
-
+- file://5oLvHFH1gjIxJ3uW
+- file://yDi9fDSyktX1rE48
+- file://ZkMZKCZFdy70rEGs
+- file://gzvDySjZ0SbQg5R2
+- file://APaanjqZPwxSmtsS
 ----
 
 Meta-title: LIKO-S, realizace

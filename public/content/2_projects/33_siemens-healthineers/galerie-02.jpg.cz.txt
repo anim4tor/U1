@@ -1,0 +1,5 @@
+Template: image
+
+----
+
+Uuid: XJMCziB5WKZoe1GZ

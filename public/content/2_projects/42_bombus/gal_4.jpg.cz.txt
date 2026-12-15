@@ -1,9 +1,0 @@
-Alt: BOMBUS
-
-----
-
-Template: cover
-
-----
-
-Uuid: d1NuW3bYoti23JKJ

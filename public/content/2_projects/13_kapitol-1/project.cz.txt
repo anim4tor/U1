@@ -42,11 +42,11 @@ Solutions: Interiér na klíč
 Gallery:
 
 - file://x2YeUQYyCGG3ECL4
-- file://2kTU4ynWO5m3sIT4
-- file://uBfcWXg01bkSqOM1
-- file://TRTn4UvJHLG8OmA5
-- file://SorAJTtEEDIk9XOu
-
+- file://dWQtyrHkW1b358Uk
+- file://nwUcJZ2GCL1f1Ed2
+- file://tUF4jhEfSvrfvEfk
+- file://f4T753SEFtIzlc0E
+- file://tmSMOprCNmoaQrJK
 ----
 
 Meta-title: Kapitol, realizace
