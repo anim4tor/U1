@@ -332,11 +332,10 @@ if (count($storyImages) < 4) {
 								<?php endif ?>
 								<?php if ($stepImg): ?>
 									<figure class="solution-step__figure grid gap__05 inner-t__05">
-										<div class="aspect__16/9 img__radius relative no__overflow" data-reveal-image>
+										<div class="solution-step__media img__radius relative no__overflow" data-reveal-image>
 											<?= snippet('atoms/Image', [
-												'img'      => $stepImg,
-												'css'      => 'aspect__16/9 img__radius',
-												'parallax' => 1
+												'img' => $stepImg,
+												'css' => 'solution-step__img img__radius'
 											]) ?>
 										</div>
 										<?php if ($step->caption()->isNotEmpty()): ?>
