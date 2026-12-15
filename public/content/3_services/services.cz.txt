@@ -91,15 +91,116 @@ Order:
 - 
   label: 1_hero
 - 
-  label: 2_solutions
+  label: 2_cooperation
 - 
-  label: 3_contract
+  label: 3_sectors
 - 
   label: 4_process
 - 
-  label: sections/Feed/index
+  label: sections/Feed/related
 - 
   label: sections/Cta/index
+
+----
+
+Cooperationheading: Vyberte si rozsah spolupráce
+
+----
+
+Cooperationitems:
+
+- 
+  badge: Interiér na klíč
+  title: Navrhneme, postavíme a vybavíme
+  text: Jeden partner od zadání po předání. Navrhneme, postavíme i vybavíme celý interiér.
+  url: services/offices
+  main: true
+- 
+  badge: Fit-out a refit
+  title: Postavíme nebo přestavíme prostor
+  text: Máte schválený návrh? Zajistíme podle něj stavbu a úpravy prostoru. Nábytek můžete přidat podle potřeby.
+  url: services/fit-out
+  main: false
+- 
+  badge: Nábytek a vybavení
+  title: Dodáme nábytek a vybavení
+  text: Typový nábytek, vybavení na míru, dekorace a montáž podle domluvy.
+  url: services/furniture
+  main: false
+
+----
+
+Designoptionsbadge: Návrh interiéru
+
+----
+
+Designoptionstitle: Začneme návrhem
+
+----
+
+Designoptionstext: Vyberte si, co má na návrh navázat.
+
+----
+
+Designoptionsitems:
+
+- 
+  title: Samostatný návrh
+  url: services/interior-design
+  text: Připravíme návrh, výkresy a rozpočet.
+- 
+  title: Návrh a stavební úpravy
+  url: services/interior-design#navrh-a-stavba
+  text: Navrhneme prostor a provedeme stavební úpravy.
+- 
+  title: Návrh a dodávka nábytku
+  url: services/interior-design#navrh-a-nabytek
+  text: Navrhneme interiér. Podle domluvy dodáme a smontujeme nábytek.
+
+----
+
+Sectorsheading: Neděláme jen kanceláře
+
+----
+
+Sectorsitems:
+
+- 
+  title: Kanceláře a pracovní prostředí
+  url: services/kancelare-a-korporace
+  text: Firemní sídla, zasedací místnosti i místa pro soustředění a společné setkávání.
+  image:
+    - file://lFs9nxAMaWE5wpbi
+- 
+  title: Ordinace a kliniky
+  url: services/zdravotnicka-zarizeni
+  text: Ordinace, čekárny a recepce s důrazem na pohodlí pacientů i každodenní práci týmu.
+  image:
+    - file://EF5UWVqkl6o7hufY
+- 
+  title: Restaurace, bistra a kavárny
+  url: services/gastro-a-hotely
+  text: Prostory pro hosty, kde atmosféra interiéru funguje společně s obsluhou a provozem.
+  image:
+    - file://QRNunS00gxjGgz2t
+- 
+  title: Hotely a ubytování
+  url: services/hotely-a-ubytovani
+  text: Pokoje, lobby a společné prostory pro pohodlný pobyt i první dojem hostů.
+  image:
+    - file://QIPu0CSDCDiUX8pm
+- 
+  title: Showroomy a obchodní prostory
+  url: services/showroomy-a-obchodni-prostory
+  text: Vzorkovny a prodejní interiéry, které dávají vyniknout výrobkům a usnadňují výběr.
+  image:
+    - file://8va9YdCljkzpJRVA
+- 
+  title: Univerzitní interiéry
+  url: projects/aula-pravnicke-fakulty-2013
+  text: Pro historickou aulu Právnické fakulty MU jsme vyrobili repliky dřevěného obložení, dveří a sklopných sedadel.
+  image:
+    - file://u8WxGAp7zcrCPM6Q
 
 ----
 
@@ -152,6 +253,7 @@ Robots-snippet:
 ----
 
 Cover: - file://YTxjU0UK6DdqJeKT
+
 ----
 
 Intro: 

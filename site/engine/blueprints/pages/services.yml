@@ -36,7 +36,116 @@ tabs:
             layout: list
             status: unlisted
 
-  # 2. ÚVOD & JEDNA SMLOUVA
+  # 2. ROZSAH SPOLUPRÁCE & OBORY
+  # ----------------------------------------
+  cooperation:
+    label: Spolupráce & Obory
+    icon: grid
+    columns:
+      - width: 1/2
+        fields:
+          servicesCoopInfo:
+            type: info
+            theme: info
+            text: |
+              **Sekce 1: Vyberte si rozsah spolupráce**
+              3 hlavní karty + rozbalovací 4. karta *Návrh interiéru*. Pokud pole necháte prázdná, načtou se automaticky z Homepage (DRY).
+          cooperationHeading:
+            label: Nadpis sekce spolupráce
+            type: text
+            default: Vyberte si rozsah spolupráce
+          cooperationItems:
+            label: Hlavní 3 cesty spolupráce
+            type: structure
+            fields:
+              badge:
+                label: Štítek / název služby
+                type: text
+                width: 1/2
+              title:
+                label: Nadpis karty
+                type: text
+                width: 1/2
+              text:
+                label: Popis
+                type: textarea
+              url:
+                label: Cílová cesta (např. services/offices)
+                type: text
+                width: 2/3
+              main:
+                label: Zvýrazněná tmavá karta
+                type: toggle
+                width: 1/3
+          designOptionsHeadline:
+            type: headline
+            label: Rozbalovací karta (Návrh interiéru)
+          designOptionsBadge:
+            label: Štítek
+            type: text
+            default: Návrh interiéru
+            width: 1/2
+          designOptionsTitle:
+            label: Nadpis
+            type: text
+            default: Začneme návrhem
+            width: 1/2
+          designOptionsText:
+            label: Krátký popis
+            type: text
+            default: Vyberte si, co má na návrh navázat.
+          designOptionsItems:
+            label: Podmožnosti návrhu
+            type: structure
+            fields:
+              title:
+                label: Název možnosti
+                type: text
+                width: 1/2
+              url:
+                label: Cílová cesta s kotvou
+                type: text
+                width: 1/2
+              text:
+                label: Popis
+                type: textarea
+
+      - width: 1/2
+        fields:
+          servicesSectorsInfo:
+            type: info
+            theme: info
+            text: |
+              **Sekce 2: Neděláme jen kanceláře (Obory)**
+              Pokud necháte seznam prázdný, převezme se automaticky z Homepage.
+          sectorsHeading:
+            label: Nadpis sekce oborů
+            type: text
+            default: Neděláme jen kanceláře
+          sectorsItems:
+            label: Obory a typy prostor
+            type: structure
+            fields:
+              title:
+                label: Název oboru
+                type: text
+                width: 1/2
+              url:
+                label: Cílová cesta
+                type: text
+                width: 1/2
+              text:
+                label: Popis
+                type: textarea
+              image:
+                label: Fotografie
+                type: files
+                max: 1
+                image:
+                  cover: true
+                  ratio: 4/3
+
+  # 3. ÚVOD & JEDNA SMLOUVA
   # ----------------------------------------
   content:
     label: Úvod & Smlouva
