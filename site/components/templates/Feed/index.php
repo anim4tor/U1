@@ -3,6 +3,8 @@ $cover = $page->image('feed_hero.webp')
     ?? ((isset($page) && $page->cover()->isNotEmpty()) ? $page->cover()->toFile() : null) 
     ?? site()->images()->filterBy('name', '*=', 'studio')->first() 
     ?? site()->images()->first();
+$mediaItems = $page->mediaItems()->isNotEmpty() ? $page->mediaItems()->toStructure() : null;
+$mediaCount = $mediaItems ? $mediaItems->count() : 0;
 ?>
 <div class="feed-page" data-tabs="default" theme="invert">
 	<?= snippet('sections/Hero/list', [
@@ -11,7 +13,7 @@ $cover = $page->image('feed_hero.webp')
 		'tabs'  => [
 			['id' => 'blog',    'label' => 'Články', 'count' => collection('Blog')->count()],
 			['id' => 'socials', 'label' => 'Sítě',   'count' => collection('Socials')->count()],
-			['id' => 'media',   'label' => 'Média',  'count' => collection('Projects')->count()],
+			['id' => 'media',   'label' => 'Média',  'count' => $mediaCount],
 		]
 	]) ?>
 
@@ -41,11 +43,13 @@ $cover = $page->image('feed_hero.webp')
 		<!-- 3. Media Tab -->
 		<div data-pane="media" data-tab-reveal class="w__full">
 			<ol class="grid__3 gap__2 gap-y__3 inner__4 inner-y__5 mobile:grid__1">
-				<?php foreach (collection('Projects') as $feed) : ?>
-					<li class="">
-						<?= snippet('molecules/Feed/list', ['item' => $feed, 'type' => 'media']) ?>
-					</li>
-				<?php endforeach ?>
+				<?php if ($mediaItems && $mediaItems->isNotEmpty()) : ?>
+					<?php foreach ($mediaItems as $mediaItem) : ?>
+						<li class="">
+							<?= snippet('molecules/Feed/media', ['item' => $mediaItem]) ?>
+						</li>
+					<?php endforeach ?>
+				<?php endif ?>
 			</ol>
 		</div>
 	</div>

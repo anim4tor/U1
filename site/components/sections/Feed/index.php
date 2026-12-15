@@ -63,11 +63,17 @@
 					</div>
 					<div class="span__3" data-carousel-scroll theme="light">
 						<ol class="flex justify__start align__start no__wrap gap__2" data-carousel-slides>	
-						<?php foreach (collection('Projects') as $feed) : ?>
-							<li data-slide class="vw__5 aspect__1/1">	
-								<?= snippet('molecules/Feed/list', ['item' => $feed, 'type' => 'media']) ?>
-							</li>
-						<?php endforeach ?>
+						<?php 
+						$feedPageObj = page('feed');
+						$sectionMedia = ($feedPageObj && $feedPageObj->mediaItems()->isNotEmpty()) ? $feedPageObj->mediaItems()->toStructure()->limit(12) : null;
+						?>
+						<?php if ($sectionMedia && $sectionMedia->isNotEmpty()) : ?>
+							<?php foreach ($sectionMedia as $mediaItem) : ?>
+								<li data-slide class="vw__5">	
+									<?= snippet('molecules/Feed/media', ['item' => $mediaItem]) ?>
+								</li>
+							<?php endforeach ?>
+						<?php endif ?>
 						</ol>
 					</div>
 				</div>

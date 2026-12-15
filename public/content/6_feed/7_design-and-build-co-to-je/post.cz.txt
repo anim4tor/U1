@@ -1,0 +1,33 @@
+Title: Design & Build: co to je a kdy se vyplatí
+
+----
+
+Cover: - file://wpMqVKorHTlVgKcN
+
+----
+
+Date: 2026-06-01
+
+----
+
+Readtime: 4 min čtení
+
+----
+
+Author: Redakce U1
+
+----
+
+Category: Návod
+
+----
+
+Excerpt: <p>Design &amp; Build: co to je a kdy se vyplatí</p>
+
+----
+
+Details: [{"content":{"text":"<p>Celý článek si můžete přečíst na <a href=\"https://www.u1.cz/cs/design-and-build-co-to-je\" target=\"_blank\" rel=\"noopener\">u1.cz</a>.</p>"},"id":"b-p-1","isHidden":false,"type":"text"}]
+
+----
+
+Uuid: dj06BMEByb1Lef8Y

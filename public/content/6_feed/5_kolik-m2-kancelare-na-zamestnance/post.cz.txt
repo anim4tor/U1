@@ -1,0 +1,60 @@
+Title: Kolik metrů čtverečních kanceláře potřebuje jeden zaměstnanec
+
+----
+
+Cover: - file://BEs3MLaQx7Q5P3xK
+
+----
+
+Date: 2026-06-01
+
+----
+
+Readtime: 4 min čtení
+
+----
+
+Author: Redakce U1
+
+----
+
+Category: Návod
+
+----
+
+Excerpt: <p>Zákonné minimum vychází kolem 4 až 5 m², běžné kanceláře mají 8 až 15 m² na osobu. Předpisy, výpočet pro vaši firmu a příklad z kanceláří Direct v Brně.</p>
+
+----
+
+Details: [{"content":{"text":"<p>Otázku, kolik metrů na člověka, slyšíme skoro na každé první schůzce. Většinou ve chvíli, kdy firma vybírá nové kanceláře a na stole leží tři nabídky s různou plochou. Odpověď má tři vrstvy: co vyžaduje zákon, co je na trhu běžné a co potřebuje právě vaše firma.</p>"},"id":"b-p-1","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Kolik m² na osobu: přehled"},"id":"b-h-2","isHidden":false,"type":"heading"},{"content":{"text":"<p>Plocha na osobu se ve srovnáních obvykle počítá z celé plochy kanceláře včetně zasedacích místností, kuchyněk a chodeb, dělené počtem pracovních míst. Stejně jsme počítali i Direct.</p>"},"id":"b-p-4","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Co říkají předpisy"},"id":"b-h-5","isHidden":false,"type":"heading"},{"content":{"text":"<p>Požadavky na pracoviště stanoví nařízení vlády č. 361/2007 Sb. o ochraně zdraví při práci. Pro kanceláře jsou důležité tři:</p>"},"id":"b-p-6","isHidden":false,"type":"text"},{"content":{"text":"<ul><li>Volná podlahová plocha: pro jednoho zaměstnance aspoň 2 m², do kterých se nepočítá nábytek ani průchody (§ 48).</li><li>Objem vzduchu: 12 m³ na zaměstnance pro práci třídy I, kam nařízení výslovně řadí kancelářské administrativní práce a práci s počítačem (§ 47 a příloha č. 1).</li><li>Světlá výška místnosti: závisí na její ploše, viz tabulka (§ 46).</li></ul>"},"id":"b-l-7","isHidden":false,"type":"list"},{"content":{"text":"<p>Z objemu vzduchu vychází skutečné minimum. Při stropu 2,7 m potřebuje každý člověk 12 m³ děleno 2,7 m, tedy asi 4,4 m² podlahy. Dodržení požadavků posuzuje krajská hygienická stanice, typicky už při schvalování projektové dokumentace. Doporučené hodnoty pro administrativní prostory dává česká technická norma ČSN 73 5305, se kterou při návrhu pracujeme.</p>"},"id":"b-p-9","isHidden":false,"type":"text"},{"content":{"text":"<p>Zákonné minimum ale nikdo nenavrhuje. Je to hranice, pod kterou se nesmí jít, ne cíl.</p>"},"id":"b-p-10","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Open space, nebo uzavřené kanceláře"},"id":"b-h-11","isHidden":false,"type":"heading"},{"content":{"text":"<p>Nejvíc plochy na osobu spotřebují samostatné kanceláře. Každá má vlastní dveře, příčky a obvykle i místo pro jednání. Open space je na metry úspornější, ale potřebuje k sobě místnosti, kam se dá odejít: focus roomy na soustředěnou práci a telefonáty, menší zasedací místnosti, tichou zónu.</p>"},"id":"b-p-12","isHidden":false,"type":"text"},{"content":{"text":"<p>Většina kanceláří, které dnes navrhujeme, je proto kombinace. Otevřený prostor pro týmy, k němu síť menších místností a společné zázemí, kde se lidé potkávají.</p>"},"id":"b-p-13","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Hybridní práce mění počet míst, ne jen metry"},"id":"b-h-15","isHidden":false,"type":"heading"},{"content":{"text":"<p>Když část lidí pracuje některé dny z domova, firma nepotřebuje stálé místo pro každého. Část míst se sdílí (desk sharing nebo hot desking) a uvolněná plocha se dá využít na místnosti pro spolupráci nebo soustředění.</p>"},"id":"b-p-16","isHidden":false,"type":"text"},{"content":{"text":"<p>V Direct pojišťovně je vedle 275 stálých pracovních míst 35 hot desků. Desk sharing jsme navrhovali i pro Ingersoll Rand. Rozhodující je poměr: kolik lidí je v kanceláři v nejsilnější den, ne v průměru.</p>"},"id":"b-p-17","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Příklad: sídlo Direct pojišťovny v Brně"},"id":"b-h-18","isHidden":false,"type":"heading"},{"content":{"text":"<p>Direct je projekt, který vyhrál soutěž Kanceláře roku 2025 v kategorii Velké kanceláře. Čísla z něj ukazují, jak se plocha rozdělí v reálném provozu:</p>"},"id":"b-p-19","isHidden":false,"type":"text"},{"content":{"text":"<p>Celý projekt najdete v realizaci Direct pojišťovna.</p>"},"id":"b-p-21","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Jak spočítat plochu pro vaši firmu"},"id":"b-h-22","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li>Počet lidí v kanceláři v nejsilnější den. Ne počet zaměstnanců celkem.</li><li>Kolik z nich potřebuje stálé místo a kolik vystačí se sdíleným.</li><li>Místnosti na jednání a soustředění. U Directu vyšlo zhruba 8 na 100 míst.</li><li>Zázemí: recepce, kuchyňky, šatny, sklad, technika.</li><li>Rezerva na růst na dobu nájmu, obvykle pět a více let.</li></ul>"},"id":"b-l-23","isHidden":false,"type":"list"},{"content":{"text":"<p>Hrubý odhad: 60 pracovních míst krát 8 až 15 m² dává 480 až 900 m² celkové plochy. Přesné číslo dá až test fit, tedy rozkreslení vaší firmy do konkrétního prostoru. Děláme ho ještě před podpisem nájmu v rámci služby návrh a design kanceláří, takže víte, kolik lidí se do nabízené plochy opravdu vejde. Jak navazuje návrh, stavba i vybavení, popisujeme na stránce kanceláře na klíč.</p>"},"id":"b-p-24","isHidden":false,"type":"text"}]
+
+----
+
+Faqheadline: Časté otázky
+
+----
+
+Faq:
+
+- 
+  question: "Kolik m² na jednoho zaměstnance v kanceláři?"
+  answer: "Běžné české kanceláře mají 8 až 15 m² na osobu včetně zasedacích místností a zázemí (JLL). Zákonné minimum vychází kolem 4 až 5 m². Brněnské sídlo Direct pojišťovny má 9,8 m² na stálé pracovní místo."
+- 
+  question: "Jaké jsou minimální rozměry kanceláře pro jednoho zaměstnance?"
+  answer: "Podle nařízení vlády č. 361/2007 Sb. potřebuje zaměstnanec aspoň 2 m² volné podlahové plochy a 12 m³ vzduchu. Místnost do 20 m² musí mít světlou výšku aspoň 2,5 m, takže jednomístná kancelář vychází nejméně na 4,8 m²."
+- 
+  question: "Kolik m² potřebuje firma s 50 zaměstnanci?"
+  answer: "Pokud mají všichni stálé místo, zhruba 400 až 750 m² celkové plochy. Při hybridní práci se sdílenými místy může stačit méně. Přesné číslo ukáže test fit konkrétního prostoru."
+- 
+  question: "Počítá se do plochy na osobu i zasedací místnost a kuchyňka?"
+  answer: "Ve většině srovnání ano. Bere se celá plocha kanceláře včetně zasedacích místností, kuchyněk a chodeb a dělí se počtem pracovních míst."
+- 
+  question: "Jak hybridní práce mění potřebnou plochu?"
+  answer: "Ubývá stálých míst a přibývá sdílených stolů a místností na spolupráci a soustředění. Celková plocha se nemusí zmenšit, mění se hlavně to, k čemu slouží."
+- 
+  question: "Kdo kontroluje, že kancelář splňuje požadavky?"
+  answer: "Krajská hygienická stanice, typicky už při schvalování projektové dokumentace. Proto je dobré mít plochu na osobu spočítanou dřív, než se podepíše nájem."
+
+----
+
+Uuid: iik4YpbU6waxumZU
