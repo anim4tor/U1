@@ -7,13 +7,13 @@ $url = $url ?? ($item->hasMethod('url') ? $item->url() : ($item->url()->isNotEmp
 $hasCounter = isset($list) && $item->counter()->isNotEmpty() && $item->counter()->toBool();
 $upper = $upper ?? false;
 ?>
-<collapsible>
-	<summary class="cursor__pointer" <?php e($isOpen, 'aria-current="page"') ?> <?php e($url, 'href="' . $url . '"') ?> collapsible-trigger>
-		<div class="<?= $grid ? 'grid__' . $grid : 'flex justify__space-between align__center' ?> inner-y__1 border__top gap__2">
+<collapsible data-scroll>
+	<summary data-reveal class="cursor__pointer" <?php e($isOpen, 'aria-current="page"') ?> <?php e($url, 'href="' . $url . '"') ?> collapsible-trigger>
+		<div class="<?= $grid ? 'grid__' . $grid . ' mobile:grid__1' : 'flex justify__space-between align__center' ?> inner-y__1 border__top gap__2 mobile:gap__1">
 			<?php if($hasCounter): ?>
-				<div class="font__size__3 wrap-r__2"><?= str_pad($item->indexOf($list) + 1, 1, "0", STR_PAD_LEFT) ?></div>
+				<div class="font__size__3 wrap-r__2 mobile:wrap-r__05" ><?= str_pad($item->indexOf($list) + 1, 1, "0", STR_PAD_LEFT) ?></div>
 			<?php endif ?>
-			<h3 data-reveal-lines class="<?= $upper ? 'upper' : '' ?> wrap-r__5"><?= $summary ? $summary->inline() : '' ?></h3>
+			<h3 data-reveal-lines class="<?= $upper ? 'upper' : '' ?> wrap-r__5 tablet:wrap-r__1 mobile:wrap-r__05"><?= $summary ? $summary->inline() : '' ?></h3>
 			<div class="plus flex flex__end shrink__0" ><div collapsible-icon class="color__acc"><span></span><span></span></div></div>
 		</div>
 	</summary>

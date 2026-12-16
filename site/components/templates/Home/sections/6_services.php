@@ -6,8 +6,8 @@ if ($solutions->isEmpty()) {
 ?>
 <?php if ($page->services()->isNotEmpty() && $solutions->isNotEmpty()) : ?>
 <section class="solutions radius" theme="dark" data-tabs="hoverable" data-tabs-reset>
-	<div class="grid__4 gap__2 mobile:grid__1 inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3">
-		<div class="grid span__2 gap__3 place__space-between-stretch mobile:inner-x__0">
+	<div class="grid__4 gap__2 tablet:grid__1 mobile:grid__1 inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3">
+		<div class="grid span__2 tablet:span__1 mobile:span__1 gap__3 mobile:gap__2 place__space-between-stretch mobile:inner-x__0">
 			<div class="grid gap__1">
 				<?= snippet('molecules/Header', ['header' => $page->services(), 'type' => ['label', 'heading']]) ?>
 				<div class="grid__stack place__start-start " data-pane-container data-scroll data-reveal-image >
@@ -32,7 +32,7 @@ if ($solutions->isEmpty()) {
 			<div class="grid">
 				<ol class="grid place__start-stretch gap-y__0 gap-x__1" data-scroll >
 					<?php foreach ($solutions as $solution) : ?>
-						<a href="<?= $solution->url() ?>" class="flex justify__space-between align__center border__top inner-y__05 gap__02" data-tab="service-<?= $solution->slug() ?>">
+						<a href="<?= $solution->url() ?>" class="flex justify__space-between align__center border__top inner-y__075 gap__02" data-tab="service-<?= $solution->slug() ?>">
 							<h3 data-reveal-text data-split-ignore class=""><?= $solution->title() ?></h3>
 							<?= snippet('atoms/Icon', ['name' => 'arrow-right', 'css' => 'service__arrow']) ?>
 						</a>
@@ -40,7 +40,7 @@ if ($solutions->isEmpty()) {
 				</ol>
 			</div>
 		</div>
-		<div class="span__2 solutions__media">
+		<div class="span__2 tablet:span__1 mobile:span__1 solutions__media">
 			<div class="grid__stack place__stretch-stretch no__overflow img__radius" data-pane-container data-scroll data-reveal-image >
 				<?php foreach ($solutions as $solution) : ?>
 					<div data-pane="service-<?= $solution->slug() ?>" class="grid place__stretch-stretch" data-scroll data-scroll-ignore data-tab-reveal>

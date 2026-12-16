@@ -161,3 +161,13 @@
         --font-size-small: clamp(11px, 0.75vw, 14px);
     }
 }
+
+/* Mobilní plynulé zmenšení velkých nadpisů pro úzké displeje (320px–480px) */
+@media (max-width: 480px) {
+    :root {
+        --font-size-figure: clamp(42px, 12vw, 60px);
+        --font-size-1: clamp(26px, 7.5vw, 36px);
+        --font-size-2: clamp(26px, 7.5vw, 36px);
+        --font-size-large: clamp(21px, 5.8vw, 26px);
+    }
+}

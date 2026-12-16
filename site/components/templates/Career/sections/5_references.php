@@ -52,19 +52,19 @@ $total = count($testimonials);
 
 <?php if ($hasTestimonials) : ?>
 <section class="career-references radius relative z__2" theme="<?= $theme ?>" aria-labelledby="career-ref-heading">
-	<div class="career-references__container inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3" data-tabs="default">
+	<div class="career-references__container inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3" data-tabs="default">
 		
 		<!-- Hidden tab items for Tabs.js -->
-		<div class="hidden absolute" aria-hidden="true">
+		<div class="none absolute" aria-hidden="true">
 			<?php foreach ($testimonials as $idx => $item) : ?>
 				<div data-tab="ref-<?= $idx ?>" class="<?= $idx === 0 ? 'is-active' : '' ?>" <?= $idx === 0 ? 'data-active' : '' ?>></div>
 			<?php endforeach ?>
 		</div>
 
-		<div class="career-references__grid grid__4 gap__3 place__stretch-stretch mobile:grid__1 mobile:gap__2">
+		<div class="career-references__grid grid__4 gap__3 place__stretch-stretch tablet:grid__1 mobile:grid__1 mobile:gap__2">
 			
 			<!-- Left column (span__2): Label, Quote, Author, Project link, Nav arrows -->
-			<div class="span__2 relative flex grid gap__2mobile:span__1" data-scroll>
+			<div class="span__2 tablet:span__1 mobile:span__1 relative grid gap__2" data-scroll>
 				
 				<div class="grid gap__2 place__center-start w__100">
 
@@ -78,7 +78,7 @@ $total = count($testimonials);
 									“<?= esc($item['quote']) ?>”
 								</blockquote>
 
-								<div class="flex justify__space-between">
+								<div class="flex flex__wrap justify__space-between align__center gap__1">
 								
 									<div class="career-ref__meta flex align__center gap__1">
 										<?php if ($item['authorImg']) : ?>
@@ -94,7 +94,7 @@ $total = count($testimonials);
 										</div>
 									</div>
 
-									<div class="flex gap__02">
+									<div class="career-ref__nav flex gap__02 shrink__0">
 										<button data-tab-prev type="button" class="button upper" theme="<?= ($theme === 'dark') ? 'invert-ghost' : 'ghost' ?>" hover="<?= ($theme === 'dark') ? 'invert' : 'dark' ?>" aria-label="Předchozí reference">
 											<span class="icon"><?= svg('public/assets/images/ui/ui_arrow-left.svg') ?></span>
 										</button>
@@ -117,7 +117,7 @@ $total = count($testimonials);
 			</div>
 
 			<!-- Right column (span__2): Project photo with click-through to realization -->
-			<div data-pane-container class="span__2 grid__stack mobile:span__1" data-scroll>
+			<div data-pane-container class="span__2 tablet:span__1 mobile:span__1 grid__stack" data-scroll>
 				<?php foreach ($testimonials as $idx => $item) : ?>
 					<div data-scroll data-scroll-ignore data-tab-reveal data-pane="ref-<?= $idx ?>" id="ref-pane-img-<?= $idx ?>" class="career-ref__pane career-ref__media-pane grid <?= $idx === 0 ? 'is-active' : '' ?>" <?= $idx === 0 ? 'data-active' : '' ?>>
 						<?php if ($item['projectImg']) : ?>
@@ -140,54 +140,4 @@ $total = count($testimonials);
 		</div>
 	</div>
 </section>
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-	document.querySelectorAll('.career-references').forEach(sec => {
-		const tabs = sec.querySelectorAll('[data-tab]');
-		const panes = sec.querySelectorAll('[data-pane]');
-		const prevBtn = sec.querySelector('[data-tab-prev]');
-		const nextBtn = sec.querySelector('[data-tab-next]');
-		const counterEl = sec.querySelector('[data-ref-current]');
-		const total = tabs.length;
-		if (total <= 1) return;
-
-		let activeIdx = 0;
-
-		function goTo(index) {
-			activeIdx = (index + total) % total;
-			const targetPane = 'ref-' + activeIdx;
-			
-			tabs.forEach((t, i) => {
-				const isAct = (i === activeIdx);
-				t.classList.toggle('is-active', isAct);
-				t.toggleAttribute('data-active', isAct);
-			});
-
-			panes.forEach(p => {
-				const isAct = (p.getAttribute('data-pane') === targetPane);
-				p.classList.toggle('is-active', isAct);
-				p.toggleAttribute('data-active', isAct);
-			});
-
-			if (counterEl) {
-				counterEl.textContent = String(activeIdx + 1);
-			}
-		}
-
-		if (prevBtn) {
-			prevBtn.addEventListener('click', function(e) {
-				e.preventDefault();
-				goTo(activeIdx - 1);
-			});
-		}
-		if (nextBtn) {
-			nextBtn.addEventListener('click', function(e) {
-				e.preventDefault();
-				goTo(activeIdx + 1);
-			});
-		}
-	});
-});
-</script>
 <?php endif ?>

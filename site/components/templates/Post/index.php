@@ -30,11 +30,11 @@ $info = $category . ($dateStr ? ' · ' . $dateStr : '') . ($readTime ? ' · ' . 
 
 <!-- Tělo článku (Editorial bloky) -->
 <article class="post-article radius" theme="invert" aria-label="Text článku">
-	<div class="inner-x__4 inner-y__5 mobile:inner-y__3">
-		<div class="post-body grid gap__3">
+	<div class="inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3">
+		<div class="post-body grid gap__3 mobile:gap__2">
 			
 			<?php if ($page->excerpt()->isNotEmpty()): ?>
-				<div class="post-block-content mobile:inner-x__1" data-scroll>
+				<div class="post-block-content" data-scroll>
 					<p class="font__size__3 font__weight__500"><?= $perex ?></p>
 				</div>
 			<?php endif ?>
@@ -50,7 +50,7 @@ $info = $category . ($dateStr ? ' · ' . $dateStr : '') . ($readTime ? ' · ' . 
 								</div>
 							<?php endif ?>
 						<?php else: ?>
-							<div class="post-block-content mobile:inner-x__1">
+							<div class="post-block-content">
 								<?= $block ?>
 							</div>
 						<?php endif ?>
@@ -60,7 +60,7 @@ $info = $category . ($dateStr ? ' · ' . $dateStr : '') . ($readTime ? ' · ' . 
 
 			<!-- Poznámka pod čarou / Zdroje -->
 			<?php if ($page->footnote()->isNotEmpty()): ?>
-				<div class="post-block-content mobile:inner-x__1">
+				<div class="post-block-content">
 					<div class="post-footnote border__top inner-t__1 inner-b__1 font__size__small op__7">
 						<?= $page->footnote()->kt() ?>
 					</div>
@@ -74,11 +74,11 @@ $info = $category . ($dateStr ? ' · ' . $dateStr : '') . ($readTime ? ' · ' . 
 <!-- Časté otázky k tématu článku (pokud jsou vyplněny) -->
 <?php if ($faqs->isNotEmpty()): ?>
 <section class="faq radius" theme="invert" data-scroll aria-labelledby="post-faq-heading">
-	<div class="grid__4 gap__2 inner-x__4 inner-y__5 mobile:grid__1 mobile:inner-x__1 mobile:inner-y__3">
-		<div class="span__2 grid gap__1 place__start-start">
+	<div class="grid__4 gap__2 inner-x__4 inner-y__5 tablet:grid__1 tablet:inner-x__2 tablet:inner-y__4 mobile:grid__1 mobile:inner-x__1 mobile:inner-y__3">
+		<div class="span__2 tablet:span__1 mobile:span__1 grid gap__1 place__start-start">
 			<h2 id="post-faq-heading" class="font__size__2"><?= esc($page->faqHeadline()->or('Časté otázky')) ?></h2>
 		</div>
-		<div class="span__2 grid gap__1">
+		<div class="span__2 tablet:span__1 mobile:span__1 grid gap__1">
 			<ol class="faq__list grid" data-scroll data-collapsibles="true">
 				<?php foreach ($faqs as $item): ?>
 					<?= snippet('molecules/Collapsible', ['item' => $item, 'list' => $faqs]) ?>

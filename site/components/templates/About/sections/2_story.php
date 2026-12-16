@@ -21,11 +21,11 @@ if ($milestones->isEmpty()) {
 ?>
 
 <section class="story-section radius relative z__2" theme="invert" aria-labelledby="story-heading">
-	<div class="inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3">
-		<div class="grid__4 gap__3 mobile:grid__1 story__grid">
+	<div class="inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3">
+		<div class="grid__4 gap__3 tablet:grid__1 mobile:grid__1 story__grid">
 			
 			<!-- Levá polovina: Fotografie -->
-			<div class="span__2 mobile:span__1 story__col-photo">
+			<div class="span__2 tablet:span__1 mobile:span__1 story__col-photo">
 				<div class="story__photo aspect__4/3 relative no__overflow img__radius" data-scroll data-reveal-image>
 					<?php if ($photo) : ?>
 						<?= snippet('atoms/Image', ['img' => $photo, 'reveal' => false, 'css' => 'aspect__4/3 img__radius']) ?>
@@ -38,7 +38,7 @@ if ($milestones->isEmpty()) {
 			</div>
 
 			<!-- Pravá polovina: Text příběhu a komponenta Figures -->
-			<div class="span__2 mobile:span__1 story__content" data-scroll>
+			<div class="span__2 tablet:span__1 mobile:span__1 story__content" data-scroll>
 				<div class="story__text grid gap__1">
 					<h2 id="story-heading" class="font__size__2" data-reveal-text><?= esc($storyHeading) ?></h2>
 					<p class="font__size__default op__7" data-reveal-text="lines"><?= esc($storyText) ?></p>

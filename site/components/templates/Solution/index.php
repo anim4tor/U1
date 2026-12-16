@@ -128,11 +128,11 @@ if (count($storyImages) < 4) {
 <!-- Hlavní sekce: O službě & Levý sticky panel (U1 Design System) -->
 <section class="about solution-intro radius-t__0" aria-label="O službě">
 	<div class="bg absolute inset__stretch radius-b radius-t__0" theme="dark"></div>
-	<div data-scroll class="<?= $sidebarMode === 'none' ? 'grid__1' : 'grid__8 place__start-stretch gap__3 mobile:grid__1' ?> inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3 color__invert relative">
+	<div data-scroll class="<?= $sidebarMode === 'none' ? 'grid__1' : 'grid__8 place__start-stretch gap__3 tablet:grid__1 mobile:grid__1' ?> inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3 color__invert relative">
 
 		<?php if ($sidebarMode === 'scope'): ?>
 			<!-- Levý sticky panel: Co je součástí služby + Doplňkové služby + Poptat službu -->
-			<aside class="span__3 sticky top__3 mobile:static mobile:span__1 solution-sidebar solution-sidebar--scope grid gap__2 align__start" aria-label="<?= esc($page->includesHeadline()->or('Co je součástí služby')) ?>">
+			<aside class="span__3 sticky top__3 tablet:static tablet:span__1 mobile:static mobile:span__1 solution-sidebar solution-sidebar--scope grid gap__2 align__start" aria-label="<?= esc($page->includesHeadline()->or('Co je součástí služby')) ?>">
 				<?php if ($includes->isNotEmpty()): ?>
 					<div class="solution-scope__group grid gap__1">
 						<h2 class="font__size__3 font__weight__500"><?= esc($page->includesHeadline()->or('Co je součástí služby')) ?></h2>
@@ -213,20 +213,20 @@ if (count($storyImages) < 4) {
 
 		<?php elseif ($sidebarMode === 'specs'): ?>
 			<!-- Levý sticky panel: Specifikace služby & Další služby -->
-			<aside class="span__3 sticky top__3 mobile:static mobile:span__1 solution-specs grid gap__2 align__start" data-scroll aria-label="Parametry služby">
+			<aside class="span__3 sticky top__3 tablet:static tablet:span__1 mobile:static mobile:span__1 solution-specs grid gap__2 align__start" data-scroll aria-label="Parametry služby">
 				<div class="grid gap__1">
-					<div class="grid__2 place__start-start gap__2 border__top inner-y__05 mobile:gap__1">
+					<div class="grid__2 place__start-start gap__2 border__top inner-y__05 mobile:grid__1 mobile:gap__05">
 						<?= snippet('atoms/Label', ['text' => 'Model']) ?>
 						<p class="font__size__default"><?= esc($workModel) ?></p>
 					</div>
 
-					<div class="grid__2 place__start-start gap__2 border__top inner-y__05 mobile:gap__1">
+					<div class="grid__2 place__start-start gap__2 border__top inner-y__05 mobile:grid__1 mobile:gap__05">
 						<?= snippet('atoms/Label', ['text' => 'Působnost']) ?>
 						<p class="font__size__default"><?= esc($location) ?></p>
 					</div>
 
 					<?php if ($relatedProjects->first()): ?>
-						<div class="grid__2 place__start-start gap__2 border__top inner-y__05 mobile:gap__1">
+						<div class="grid__2 place__start-start gap__2 border__top inner-y__05 mobile:grid__1 mobile:gap__05">
 							<?= snippet('atoms/Label', ['text' => 'Příklad z praxe']) ?>
 							<p class="font__size__default">
 								<a href="<?= $relatedProjects->first()->url() ?>" class="link font__weight__600">
@@ -253,7 +253,7 @@ if (count($storyImages) < 4) {
 						<?= snippet('atoms/Label', ['text' => 'Další služby']) ?>
 						<div class="grid gap__0">
 							<?php foreach ($otherSolutions as $sol): ?>
-								<a href="<?= $sol->url() ?>" class="flex justify__space-between align__center inner-y__05 border__bottom link">
+								<a href="<?= $sol->url() ?>" class="flex justify__space-between align__center inner-y__075 border__bottom link">
 									<span class="font__size__default"><?= esc($sol->title()) ?></span>
 									<span class="color__acc font__size__small">→</span>
 								</a>
@@ -266,7 +266,7 @@ if (count($storyImages) < 4) {
 		<?php endif ?>
 
 		<!-- Hlavní sloupec: Popis, rozsah (jen v režimu specs) a příběh zakázky -->
-		<div class="<?= $sidebarMode === 'none' ? 'solution-editorial' : 'span__4 mobile:span__1' ?> flex flex__dir__col gap__3">
+		<div class="<?= $sidebarMode === 'none' ? 'solution-editorial' : 'span__4 tablet:span__1 mobile:span__1' ?> flex flex__dir__col gap__3">
 			<div class="grid gap__3">
 				
 				<div class="grid gap__1 place__start-start">
@@ -365,19 +365,19 @@ if (count($storyImages) < 4) {
 						<?php endif ?>
 					</div>
 				<?php endif ?>
+			</div>
 		</div>
 
-		
 	</div>
 </section>
 
 <!-- Fotogalerie (pokud je vyplněna) -->
 <?php if ($gallery->isNotEmpty()) : ?>
 <section class="gallery radius" theme="dark" aria-label="Fotogalerie realizací">
-	<div class="grid__2 gap__2 inner-x__4 inner-y__4 mobile:grid__1 mobile:inner-x__1 mobile:inner-y__2">
+	<div class="grid__2 gap__2 inner-x__4 inner-y__4 tablet:inner-x__2 mobile:grid__1 mobile:inner-x__1 mobile:inner-y__2">
 		<?php foreach ($gallery as $image) : ?>
 			<?php if ($image->orientation() === "landscape") : ?>
-				<div class="grid span__2 inner__0" data-scroll>
+				<div class="grid span__2 mobile:span__1 inner__0" data-scroll>
 					<?= snippet('atoms/Image', ['img' => $image, 'parallax' => 2, 'css' => 'aspect__16/9 img__radius']) ?>
 				</div>
 			<?php else : ?>
@@ -402,11 +402,11 @@ if (count($storyImages) < 4) {
 <!-- Časté dotazy ke službě -->
 <?php if (!empty($faqs)): ?>
 <section class="faq radius" theme="dark" data-scroll aria-labelledby="solution-faq-heading">
-	<div class="grid__4 gap__2 inner-x__4 inner-y__5 mobile:grid__1 mobile:inner-x__1 mobile:inner-y__3">
-		<div class="span__2 grid gap__1 place__start-start">
+	<div class="grid__4 gap__2 inner-x__4 inner-y__5 tablet:grid__1 tablet:inner-x__2 tablet:inner-y__4 mobile:grid__1 mobile:inner-x__1 mobile:inner-y__3">
+		<div class="span__2 tablet:span__1 mobile:span__1 grid gap__1 place__start-start">
 			<h2 id="solution-faq-heading" class="font__size__2"><?= esc($page->faqHeadline()->or('Časté dotazy ke službě')) ?></h2>
 		</div>
-		<div class="span__2 grid gap__1">
+		<div class="span__2 tablet:span__1 mobile:span__1 grid gap__1">
 			<ol class="faq__list grid" data-scroll data-collapsibles="true">
 				<?php foreach ($faqs as $item) : ?>
 					<?php 

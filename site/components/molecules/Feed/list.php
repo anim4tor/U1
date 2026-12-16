@@ -107,7 +107,7 @@ $isVideo   = $isSocial && $item->content()->has('media_type') && ($item->media_t
 			<?php if (!empty($meta)) : ?>
 				<div class="font__size__small op__7"><?= implode(' · ', $meta) ?></div>
 			<?php endif ?>
-			<h3 class="wrap inner-r__2"><?= $title ?></h3>
+			<h3 class="wrap inner-r__2 mobile:inner-r__0"><?= $title ?></h3>
 		</div>
 	</a>
 </div>

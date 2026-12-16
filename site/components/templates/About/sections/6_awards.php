@@ -117,7 +117,7 @@ foreach ($items as $idx => $item) {
 ?>
 
 <section class="awards-section radius relative z__2" theme="dark" aria-labelledby="awards-heading" data-tabs="hoverable">
-	<div class="inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3 grid gap__4 mobile:gap__3">
+	<div class="inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3 grid gap__4 mobile:gap__3">
 		
 		<div class="grid__12 gap__2 awards__grid">
 
@@ -154,7 +154,7 @@ foreach ($items as $idx => $item) {
 			</div>
 
 			<!-- Pravý panel: nadpis a seznam nominací/ocenění -->
-			<div class="grid gap__3 span__5 place__start-stretch awards__content-col">
+			<div class="grid gap__4 tablet:gap__3 span__5 place__space-between-stretch awards__content-col">
 				<div class="awards__header" data-scroll>
 					<h2 id="awards-heading" class="font__size__2" data-reveal-text><?= esc($heading) ?></h2>
 				</div>
@@ -165,7 +165,7 @@ foreach ($items as $idx => $item) {
 							<a class="awards__button flex gap__2" aria-label="<?= esc($item['year'] . ': ' . $item['title'] . ' – ' . $item['status_label'] . ' ' . $item['detail']) ?>">
 								<span class="font__size__small"><?= esc($item['year']) ?></span>
 								<span class="awards__item-title"><?= esc($item['title']) ?></span>
-								<div class="font__size__small">
+								<div class="awards__item-status-wrap font__size__small">
 									<!-- <span class="awards__status-badge <?= $item['is_winner'] ? 'awards__status-badge--winner' : 'awards__status-badge--nomination' ?>">
 										<?= null//esc($item['status_label']) ?>
 									</span> -->

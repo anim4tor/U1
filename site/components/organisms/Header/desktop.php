@@ -75,7 +75,7 @@
 					</div>
 					<div class="grid gap__02">
 						<!-- <div class="label upper xs op__4">(Contact)</div> -->
-						<div class="grid__2 gap__02">
+						<div class="grid__2 mobile:grid__1 gap__02">
 							<?= snippet('atoms/Button', [
 								'label' => $site->headerMeetingLabel()->or('Domluvit schůzku'),
 								'theme' => 'invert-ghost',

@@ -13,9 +13,13 @@
     align-items: center;
     gap: 0.75rem; /* Larger gap between label and chevron icon */
     overflow: visible;
+    max-width: 100%;
 
     .dropdown-toggle__label {
       white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: min(55vw, 240px);
     }
 
     .dropdown-toggle__chevron {
@@ -77,6 +81,7 @@
   left: 0;
   right: auto;
   min-width: var(--button-size, 180px);
+  max-width: calc(100vw - 2 * var(--spacing));
   max-height: 320px;
   overflow-y: auto;
   scrollbar-width: none;
@@ -122,6 +127,10 @@
     height: auto;
     min-height: 36px;
     transform: none !important;
+
+    @media (pointer: coarse) {
+      min-height: 44px;
+    }
 
     > [aria-label] {
       transform: none !important;

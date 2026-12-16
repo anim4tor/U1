@@ -10,6 +10,7 @@
     width: 100%;
     cursor: grab;
     position: relative;
+    touch-action: pan-y;
 
     &.is-dragging {
         cursor: grabbing;
@@ -57,5 +58,25 @@
         flex: 1 1 auto;
         height: 100%;
         box-sizing: border-box;
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonials__carousel {
+        &:before,
+        &:after {
+            width: 1rem;
+        }
+    }
+
+    .testimonials .carousel__item,
+    .testimonials [data-slide] {
+        width: min(82vw, 340px) !important;
+        max-width: 85vw;
+    }
+
+    .testimonials .carousel__item > *,
+    .testimonials [data-slide] > * {
+        padding: calc(1.25 * var(--spacing));
     }
 }

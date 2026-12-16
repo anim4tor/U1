@@ -7,6 +7,63 @@
 .intro:not(.--home) .intro__header:not(.intro__rows) {
   height: 54svh;
   min-height: 405px;
+
+  @media (max-width: 768px) {
+    height: auto;
+    min-height: 320px;
+  }
+
+  @media (max-width: 480px) {
+    min-height: 260px;
+  }
+}
+
+.intro.--home {
+  [data-pane-container].overlay__harder {
+    > [data-pane],
+    .intro__cover,
+    .intro__cover figure {
+      height: 100%;
+      min-height: 100%;
+    }
+  }
+
+  .hero-slider__bar {
+    [data-tab-prev],
+    [data-tab-next] {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    @media (max-width: 768px) {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+
+      .hero-slider__meta {
+        order: 3;
+        flex: 1 0 100%;
+        padding-bottom: 0.5rem;
+
+        [data-pane] {
+          display: flex;
+          justify-content: space-between;
+          align-items: baseline;
+          gap: 0.75rem;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .intro__header {
+      min-height: 82svh;
+      height: auto;
+    }
+  }
 }
 
 /* Hero bez spodního rádiusu a s plynulým spodním gradientem do navazující tmavé sekce */

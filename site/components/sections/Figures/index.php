@@ -21,7 +21,7 @@ if (isset($figures) && !empty($figures)) {
 <?php
 $grid = $grid ?? null;
 $isColumns = ($grid && str_contains($grid, 'grid__3'));
-$containerClass = $grid ? ($grid . ' mobile:grid__1 mobile:gap__1') : 'grid place__stretch-stretch mobile:grid__1 mobile:gap__1';
+$containerClass = $grid ? ($grid . ' tablet:grid__2 mobile:grid__1 mobile:gap__1') : 'grid place__stretch-stretch mobile:grid__1 mobile:gap__1';
 $totalCount = is_countable($items) ? count($items) : 0;
 $itemIndex  = 0;
 ?>
@@ -54,7 +54,7 @@ $itemIndex  = 0;
 				<?php endif ?>
 			</div>
 		<?php else : ?>
-			<div class="grid__3 gap__0 inner-y__05 align__start border__top<?= $isLast ? ' border__bottom' : '' ?> mobile:gap__05" data-scroll>
+			<div class="grid__2 gap__1 inner-y__05 align__start border__top<?= $isLast ? ' border__bottom' : '' ?> mobile:grid__1 mobile:gap__05" data-scroll>
 				<?php if (!empty($targetNumber)) : ?>
 					<div class="flex align__baseline font__size__1 color__acc font__weight__600">
 						<div class="carousel-counter" data-target="<?= esc($targetNumber) ?>"></div><?php if ($suffix !== ''): ?><span><?= esc($suffix) ?></span><?php endif ?>
@@ -63,7 +63,7 @@ $itemIndex  = 0;
 					<div class="font__size__1 color__acc font__weight__600"><?= esc($rawNum) ?></div>
 				<?php endif ?>
 				<?php if (!empty($label)) : ?>
-					<p class="span__2 op__7"><?= esc($label) ?></p>
+					<p class="mobile:span__1 op__7"><?= esc($label) ?></p>
 				<?php endif ?>
 			</div>
 		<?php endif ?>

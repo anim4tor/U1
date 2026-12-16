@@ -13,6 +13,9 @@
     
     <!-- The theme widget --> 
     <?php snippet('atoms/Theme'); ?>
+
+    <!-- Local visual review widget (dev-only) -->
+    <?php snippet('atoms/Review'); ?>
     
     <!-- Scroll container -->
     <main id="top" data-scroll-content>

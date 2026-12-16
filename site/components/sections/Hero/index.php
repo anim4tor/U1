@@ -34,8 +34,8 @@ $gradientClass = $gradientBottom ? 'intro--gradient-bottom' : '';
 			<?= snippet('atoms/Image', ['img' => $cover, 'parallax' => 2, 'reveal' => false, 'css' => '']) ?>
 		<?php endif ?>
 	</div>
-	<div data-scroll class="z__1 intro__header place__end-stretch grid__12 gap__2 mobile:grid__1 mobile:h__auto inner__4 mobile:inner-t__10 mobile:gap__2 relative color__invert">
-		<div class="span__7 grid gap__1 place__end-start">
+	<div data-scroll class="z__1 intro__header place__end-stretch grid__12 gap__2 tablet:grid__1 mobile:grid__1 tablet:h__auto mobile:h__auto inner__4 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-b__2 mobile:inner-t__6 mobile:gap__2 relative color__invert">
+		<div class="span__7 tablet:span__1 mobile:span__1 grid gap__1 place__end-start">
 			<?php if (!empty($info)) : ?>
 				<div class="intro__info label font__size__label" data-reveal="simple">
 					<?= esc($info) ?>
@@ -47,8 +47,8 @@ $gradientClass = $gradientBottom ? 'intro--gradient-bottom' : '';
 				<h1 class="<?= esc($titleSize) ?>" data-reveal-text><?= $page->title() ?></h1>
 			<?php endif ?>
 		</div>
-		<div></div>
-		<div class="span__4 grid gap__1 place__end-start" style="--in-delay: 500ms">
+		<div class="tablet:none mobile:none"></div>
+		<div class="span__4 tablet:span__1 mobile:span__1 grid gap__1 place__end-start" style="--in-delay: 500ms">
 			<?php if ($hasHero) : ?>
 				<?= snippet('molecules/Header', ['header' => $hero, 'type' => ['text', 'button']]) ?>
 			<?php elseif (!empty($text)) : ?>

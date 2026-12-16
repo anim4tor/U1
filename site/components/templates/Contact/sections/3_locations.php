@@ -50,7 +50,7 @@ if (empty($locations)) {
 ?>
 
 <section class="locations-section radius relative z__2" theme="dark" aria-labelledby="locations-heading">
-	<div class="inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3 grid gap__3">
+	<div class="inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3 grid gap__3 mobile:gap__2">
 		
 		<div class="grid gap__1" data-scroll>
 			<h2 id="locations-heading" class="font__size__2" data-reveal-text><?= esc($heading) ?></h2>
@@ -71,7 +71,7 @@ if (empty($locations)) {
 					<?php endif ?>
 				</div>
 
-				<div class="flex justify__space-between align__end gap__2 mobile:grid__1 mobile:gap__1">
+				<div class="flex justify__space-between align__end gap__2 tablet:grid__1 tablet:gap__1 mobile:grid__1 mobile:gap__1">
 					<div class="grid gap__05">
 						<h3 class="font__size__2 mobile:font__size__3" data-reveal-text data-split-ignore><?= esc($loc['title']) ?></h3>
 						<p class="font__size__default op__8"><?= esc($loc['address']) ?></p>
@@ -101,7 +101,7 @@ if (empty($locations)) {
 				</div>
 			</div>
 		<?php else: ?>
-			<div class="grid__2 gap__2 mobile:grid__1" data-scroll>
+			<div class="grid__2 gap__2 tablet:grid__1 mobile:grid__1" data-scroll>
 				<?php foreach ($locations as $loc) : ?>
 					<div class="grid gap__1 align__start">
 						<div class="aspect__4/3 img__radius relative no__overflow" data-reveal-image>
@@ -148,7 +148,7 @@ if (empty($locations)) {
 		<?php endif ?>
 
 		<?php if (!empty($billingText)) : ?>
-			<div class="border__top inner-t__2 flex align__baseline justify__space-between gap__2 mobile:grid__1 mobile:gap__05" data-scroll>
+			<div class="border__top inner-t__2 flex align__baseline justify__space-between gap__2 tablet:grid__1 tablet:gap__05 mobile:grid__1 mobile:gap__05" data-scroll>
 				<span class="label"><?= esc($billingLabel) ?></span>
 				<p class="">
 					<?= esc($billingText) ?>

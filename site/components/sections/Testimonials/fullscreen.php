@@ -8,7 +8,7 @@
 ?>
 <?php if ($total > 0) : ?>
 <section class="testimonials radius" data-tabs="" theme="<?= $theme ?>">
-	<div class="hidden">
+	<div class="none">
 		<?php $i = 0; foreach ($items as $key => $item) : ?>
 			<div data-tab="tab-<?= $i ?>"></div>
 		<?php $i++; endforeach ?>
@@ -36,8 +36,8 @@
 				</div>
 			<?php $i++; endforeach ?>
 		</div>
-		<div class="relative z__10 grid__3 gap__2 h__100v mobile:grid__1 inner__1 mobile:inner-x__1 inner-y__2" >
-			<div data-tab-prev></div>
+		<div class="relative z__10 grid__3 gap__2 h__100v tablet:grid__1 mobile:grid__1 tablet:h__auto mobile:h__auto inner__1 mobile:inner-x__1 inner-y__2" >
+			<div data-tab-prev class="tablet:none mobile:none"></div>
 			<div class="grid place__center-center">
 				<div data-pane-container class="grid " data-scroll data-scroll-ignore data-reveal-image>
 					<div class="grid__stack inner__1 img__radius" theme="<?= $theme ?>">
@@ -57,7 +57,7 @@
 					</div>
 				</div>
 			</div>
-			<div data-tab-next></div>
+			<div data-tab-next class="tablet:none mobile:none"></div>
 		</div>
 	</div>
 </section>

@@ -75,12 +75,13 @@ if ($page->designOptionsItems()->isNotEmpty()) {
     }
 }
 ?>
-<section class="cooperation radius" theme="light" data-scroll>
-	<div class="grid place__start-stretch gap__2 inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3">
-		<div class="grid gap__1 span__4" data-scroll>
-			<?= snippet('atoms/Label', ['text' => $title]) ?>
+<section class="cooperation radius" theme="light" aria-labelledby="cooperation-heading" data-scroll>
+	<div class="grid place__start-stretch gap__3 inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3">
+		<div class="grid gap__1" data-scroll>
+			<h2 id="cooperation-heading" data-reveal-text><?= esc($title) ?></h2>
 		</div>
-		<div class="grid__3 gap__2 span__4 mobile:grid__1" data-scroll>
+		<div class="grid gap__2">
+			<div class="grid__3 gap__2 tablet:grid__1 mobile:grid__1" data-scroll>
 			<?php foreach ($items as $item): ?>
 				<a href="<?= $item['url'] ?>" class="grid place__space-between-stretch gap__1 inner__1.5 img__radius border__subtle" <?= $item['main'] ? 'theme="dark"' : 'theme="invert"' ?>>
 					<div class="grid gap__2">
@@ -99,7 +100,7 @@ if ($page->designOptionsItems()->isNotEmpty()) {
 							'icon'  => 'arrow-right',
 							'css'   => '',
 							'theme' => $item['main'] ? 'invert-ghost' : 'ghost',
-							'hover' => $item['main'] ? 'invert' : 'dark',
+							'hover' => 'acc',
 							'tag'   => 'span',
 							'node'  => 'tabindex="-1" aria-hidden="true"'
 						]) ?>
@@ -109,7 +110,7 @@ if ($page->designOptionsItems()->isNotEmpty()) {
 		</div>
 
 		<?php if (!empty($designItems)): ?>
-			<details class="cooperation-design span__4 img__radius border__subtle inner__1.5" theme="invert" data-scroll>
+			<details class="cooperation-design img__radius border__subtle inner__1.5" theme="invert" data-scroll>
 				<summary class="flex justify__space-between align__center gap__1 cursor__pointer" style="list-style:none;">
 					<div class="grid gap__05">
 						<?= snippet('atoms/Label', ['text' => $page->designOptionsBadge()->or('Návrh interiéru')]) ?>
@@ -121,24 +122,33 @@ if ($page->designOptionsItems()->isNotEmpty()) {
 						'icon'  => 'arrow-down',
 						'css'   => 'shrink__0',
 						'theme' => 'ghost',
-						'hover' => 'dark',
+						'hover' => 'acc',
 						'tag'   => 'span',
 						'node'  => 'tabindex="-1" aria-hidden="true"'
 					]) ?>
 				</summary>
-				<div class="grid__3 gap__2 inner-t__1.5 mobile:grid__1">
+				<div class="grid__3 gap__2 inner-t__1.5 tablet:grid__1 mobile:grid__1">
 					<?php foreach ($designItems as $dItem): ?>
-						<a href="<?= esc($dItem['url']) ?>" class="grid place__space-between-stretch gap__1 border__top inner-t__1 link">
+						<a href="<?= esc($dItem['url']) ?>" class="flex justify__space-between align__end gap__1 border__top inner-t__1">
 							<div class="grid gap__05">
 								<strong class="font__size__default font__weight__600"><?= esc($dItem['title']) ?></strong>
-								<p class="font__size__small op__7"><?= esc($dItem['text']) ?></p>
+								<p class="op__7"><?= esc($dItem['text']) ?></p>
 							</div>
-							<span class="color__acc font__size__small">→</span>
+							<?= snippet('atoms/Button', [
+								'label' => false,
+								'icon'  => 'arrow-right',
+								'css'   => 'shrink__0',
+								'theme' => 'ghost',
+								'hover' => 'acc',
+								'tag'   => 'span',
+								'node'  => 'tabindex="-1" aria-hidden="true"'
+							]) ?>
 						</a>
 					<?php endforeach ?>
 				</div>
 			</details>
 		<?php endif ?>
+		</div>
 	</div>
 </section>
 

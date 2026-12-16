@@ -20,7 +20,7 @@ $mediaCount = $mediaItems ? $mediaItems->count() : 0;
 	<div data-pane-container class="grid__stack place__start-start relative z__1">
 		<!-- 1. Blog Tab -->
 		<div data-pane="blog" data-tab-reveal class="w__full">
-			<ol class="grid__3 gap__2 gap-y__3 inner__4 inner-y__5 mobile:grid__1">
+			<ol class="grid__3 tablet:grid__2 mobile:grid__1 gap__2 gap-y__3 mobile:gap-y__2 inner__4 tablet:inner-x__2 mobile:inner-x__1 inner-y__5 tablet:inner-y__4 mobile:inner-y__3">
 				<?php foreach (collection('Blog') as $feed) : ?>
 					<li class="">
 						<?= snippet('molecules/Feed/list', ['item' => $feed, 'type' => 'blog']) ?>
@@ -31,7 +31,7 @@ $mediaCount = $mediaItems ? $mediaItems->count() : 0;
 
 		<!-- 2. Socials Tab -->
 		<div data-pane="socials" data-tab-reveal class="w__full">
-			<ol class="grid__3 gap__2 gap-y__3 inner__4 inner-y__5 mobile:grid__1">
+			<ol class="grid__3 tablet:grid__2 mobile:grid__1 gap__2 gap-y__3 mobile:gap-y__2 inner__4 tablet:inner-x__2 mobile:inner-x__1 inner-y__5 tablet:inner-y__4 mobile:inner-y__3">
 				<?php foreach (collection('Socials') as $post) : ?>
 					<li class="">
 						<?= snippet('molecules/Feed/list', ['item' => $post, 'type' => 'social']) ?>
@@ -42,7 +42,7 @@ $mediaCount = $mediaItems ? $mediaItems->count() : 0;
 
 		<!-- 3. Media Tab -->
 		<div data-pane="media" data-tab-reveal class="w__full">
-			<ol class="grid__3 gap__2 gap-y__3 inner__4 inner-y__5 mobile:grid__1">
+			<ol class="grid__3 tablet:grid__2 mobile:grid__1 gap__2 gap-y__3 mobile:gap-y__2 inner__4 tablet:inner-x__2 mobile:inner-x__1 inner-y__5 tablet:inner-y__4 mobile:inner-y__3">
 				<?php if ($mediaItems && $mediaItems->isNotEmpty()) : ?>
 					<?php foreach ($mediaItems as $mediaItem) : ?>
 						<li class="">

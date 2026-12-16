@@ -6,7 +6,7 @@
 ?>	
 
 <div class="testimonials" theme="<?= $theme ?>">
-	<div class="testimonials__carousel innex-x__1 ">
+	<div class="testimonials__carousel inner-x__1">
 		<div class="carsousel__track flex align__stretch gap__2">
 			<div class="carousel__group flex align__stretch gap__2">
 				<?php foreach ($testimonials as $testimonial) : ?>
@@ -43,18 +43,20 @@
         }
 
         let isDown = false;
-        let startX;
+        let startX = 0;
+        let startY = 0;
+        let touchAxis = null;
         let startProgress = 0;
         let lastX = 0;
         let lastTime = 0;
         let velocity = 0;
         let inertia = 2;
 
-        const groupWidth = track.scrollWidth / 2;
+        let groupWidth = track.scrollWidth / 2;
         if (!groupWidth) return;
         const duration = 25;
 
-        let autoPlayTween = g.to(track, {
+        const createTween = () => g.to(track, {
             x: `-=${groupWidth}`,
             duration: duration,
             ease: "none",
@@ -64,14 +66,29 @@
             }
         });
 
+        let autoPlayTween = createTween();
+
+        window.addEventListener("resize", () => {
+            const nextWidth = track.scrollWidth / 2;
+            if (!nextWidth || Math.abs(nextWidth - groupWidth) < 2) return;
+            const prog = autoPlayTween.progress();
+            autoPlayTween.kill();
+            groupWidth = nextWidth;
+            g.set(track, { x: 0 });
+            autoPlayTween = createTween();
+            autoPlayTween.progress(prog);
+        });
+
         const pointerDown = (e) => {
             isDown = true;
-            slider.classList.add("is-dragging");
+            touchAxis = e.type.includes("mouse") ? "x" : null;
+            if (touchAxis === "x") slider.classList.add("is-dragging");
             
             g.killTweensOf(autoPlayTween);
             autoPlayTween.pause();
 
             startX = e.type.includes("mouse") ? e.pageX : e.touches[0].clientX;
+            startY = e.type.includes("mouse") ? e.pageY : e.touches[0].clientY;
             startProgress = autoPlayTween.time();
             
             lastX = startX;
@@ -82,9 +99,26 @@
 
         const pointerMove = (e) => {
             if (!isDown) return;
-            e.preventDefault();
 
             const x = e.type.includes("mouse") ? e.pageX : e.touches[0].clientX;
+            const y = e.type.includes("mouse") ? e.pageY : e.touches[0].clientY;
+
+            if (!e.type.includes("mouse") && touchAxis === null) {
+                const dx = Math.abs(x - startX);
+                const dy = Math.abs(y - startY);
+                if (dx < 6 && dy < 6) return;
+                if (dy > dx) {
+                    touchAxis = "y";
+                    isDown = false;
+                    autoPlayTween.play();
+                    return;
+                }
+                touchAxis = "x";
+                slider.classList.add("is-dragging");
+            }
+
+            if (touchAxis === "y") return;
+            if (e.cancelable) e.preventDefault();
             const now = performance.now();
             
             const dt = now - lastTime;

@@ -362,6 +362,14 @@ $pos: (
 				@include grid_columns;
 			}
 
+			.#{$modifier}\:grid__1 > [class*="span__"] {
+				grid-column: span 1;
+			}
+
+			.#{$modifier}\:hidden {
+				display: none !important;
+			}
+
 			.#{$modifier}\:span {
 				@include grid_span;
 			}
@@ -441,3 +449,43 @@ $pos: (
 }
 
 .grid__auto {}
+
+.shrink__0 {
+	flex-shrink: 0;
+}
+
+.flex__wrap {
+	flex-wrap: wrap;
+}
+
+.flex__dir__col {
+	flex-direction: column;
+}
+
+.flex__end {
+	justify-content: flex-end;
+}
+
+.w__full,
+.w__100 {
+	width: 100%;
+}
+
+.h__full,
+.h__100 {
+	height: 100%;
+}
+
+.cursor__pointer {
+	cursor: pointer;
+}
+
+.radius__circle {
+	border-radius: 50%;
+}
+
+.intro__rows {
+	@include sm-screen {
+		grid-template-rows: auto;
+	}
+}

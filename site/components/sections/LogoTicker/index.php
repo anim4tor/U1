@@ -27,7 +27,7 @@ if (empty($logos)) return;
 	style="--ticker-duration: <?= $speed ?>s;"
 	data-logo-ticker
 >
-	<div class="logo-ticker-band__grid inner-x__4 mobile:inner-x__1">
+	<div class="logo-ticker-band__grid inner-x__4 tablet:inner-x__2 mobile:inner-x__1">
 		<div class="logo-ticker-band__head">
 			<span class="label font__size__label logo-ticker-band__label" id="<?= esc($headingId) ?>"><?= esc($heading) ?></span>
 			<?php if ($showPause): ?>

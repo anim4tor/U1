@@ -85,6 +85,16 @@
     }
 }
 
+/* Mobilní plynulé zmenšení velkých nadpisů pro úzké displeje (320px–480px) */
+@media (max-width: 480px) {
+    :root {
+        --font-size-figure-fluid: clamp(42px, 12vw, 60px);
+        --font-size-1-fluid: clamp(26px, 7.5vw, 36px);
+        --font-size-2-fluid: clamp(26px, 7.5vw, 36px);
+        --font-size-large-fluid: clamp(21px, 5.8vw, 26px);
+    }
+}
+
 /*
     Levels
 */
@@ -382,6 +392,14 @@ label,
     letter-spacing: var(--letter-spacing-label, 0.08em);
     text-transform: var(--text-transform-label, uppercase);
     opacity: var(--opacity-label, 0.7);
+
+    @include sm-screen {
+        white-space: normal;
+    }
+}
+
+h1, h2, h3, h4, h5, h6, p, li {
+    overflow-wrap: break-word;
 }
 
 .button,

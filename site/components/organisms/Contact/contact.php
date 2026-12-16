@@ -5,7 +5,7 @@
 <div class="relative grid gap__05 place__end-stretch inner-x__1 inner-y__1">
 	<div class="grid gap__05">
 		<h4 class="lower font__size__4">Obchodní oddělení</h4>
-		<div class="flex gap__02">
+		<div class="flex wrap gap__02">
 			<?= snippet('atoms/Button', [ 'url' => 'mailto: svacinova@u1.cz', 'label' => 'svacinova@u1.cz', 'icon' => false, 'theme' => false, 'css' => 'bg__light/20 color__invert/60']) ?>
 			<?= snippet('atoms/Button', [ 'url' => 'tel:+420 601 088 517', 'label' => '+420 601 088 517', 'icon' => false, 'theme' => false, 'css' => 'bg__light/20 color__invert/60']) ?>
 		</div>

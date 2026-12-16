@@ -14,10 +14,10 @@ $similarProjects = $similarProjects ?? $page->siblings()->listed()->not($page)->
 
 <!-- Sekce: O projektu & Parametry realizace -->
 <section class="about project-intro radius" theme="invert" aria-label="O projektu">
-	<div data-scroll class="grid__4 gap__3 mobile:grid__1 inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3">
+	<div data-scroll class="grid__12 gap__2 gap-y__4 tablet:grid__1 mobile:grid__1 inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3">
 		
 		<!-- Levý sloupec: O projektu & CTA -->
-		<div class="span__2 mobile:span__1 flex flex__dir__col justify__space-between gap__2">
+		<div class="span__5 tablet:span__1 mobile:span__1 flex flex__dir__col justify__space-between gap__2 inner-r__1">
 			<div class="grid gap__2">
 				
 			<div class="grid gap__1 place__start-start">
@@ -44,9 +44,9 @@ $similarProjects = $similarProjects ?? $page->siblings()->listed()->not($page)->
 
 			
 		</div>
-
+		<div class=""></div>
 		<!-- Pravý sloupec: Specifikace a parametry -->
-		<div class="span__2 mobile:span__1 project-specs grid gap__0 align__start" data-scroll>
+		<div class="span__6 tablet:span__1 mobile:span__1 project-specs grid gap__0 align__start" data-scroll>
 			<?php
 			$specs = [
 				'date'       => 'Rok',
@@ -76,8 +76,8 @@ $similarProjects = $similarProjects ?? $page->siblings()->listed()->not($page)->
 						$formattedVal = $val->value();
 					}
 				?>
-					<div class="grid__2 gap__2 border__top inner-y__05 mobile:gap__1">
-						<?= snippet('atoms/Label', ['text' => $label]) ?>
+					<div class="grid__2 gap__2 align__start border__top inner-y__05 mobile:grid__1 mobile:gap__05">
+						<?= snippet('atoms/Label', ['text' => $label, 'css' => 'align__start']) ?>
 						<p class="font__size__default"><?= esc($formattedVal) ?></p>
 					</div>
 				<?php endif; ?>
@@ -88,22 +88,22 @@ $similarProjects = $similarProjects ?? $page->siblings()->listed()->not($page)->
 			if ($customItems->isNotEmpty()): 
 				foreach ($customItems as $item): 
 					if ($item->value()->isNotEmpty()): ?>
-						<div class="grid__2 gap__2 border__top inner-y__05 mobile:gap__1">
-							<?= snippet('atoms/Label', ['text' => $item->label()->isNotEmpty() ? $item->label() : $item->title()]) ?>
+						<div class="grid__2 gap__2 align__start border__top inner-y__05 mobile:grid__1 mobile:gap__05">
+							<?= snippet('atoms/Label', ['text' => $item->label()->isNotEmpty() ? $item->label() : $item->title(), 'css' => 'align__start']) ?>
 							<p class="font__size__default"><?= esc($item->value()) ?></p>
 						</div>
 					<?php endif; 
 				endforeach; 
 			else: 
 				if ($page->concept()->isNotEmpty() && $page->architect()->isEmpty()): ?>
-					<div class="grid__2 gap__2 border__top inner-y__05 mobile:gap__1">
-						<?= snippet('atoms/Label', ['text' => 'Koncept']) ?>
+					<div class="grid__2 gap__2 align__start border__top inner-y__05 mobile:grid__1 mobile:gap__05">
+						<?= snippet('atoms/Label', ['text' => 'Koncept', 'css' => 'align__start']) ?>
 						<p class="font__size__default"><?= esc($page->concept()) ?></p>
 					</div>
 				<?php endif; ?>
 				<?php if ($page->collabs()->isNotEmpty()): ?>
-					<div class="grid__2 gap__2 border__top inner-y__05 mobile:gap__1">
-						<?= snippet('atoms/Label', ['text' => 'Spolupráce']) ?>
+					<div class="grid__2 gap__2 align__start border__top inner-y__05 mobile:grid__1 mobile:gap__05">
+						<?= snippet('atoms/Label', ['text' => 'Spolupráce', 'css' => 'align__start']) ?>
 						<p class="font__size__default"><?= esc($page->collabs()) ?></p>
 					</div>
 				<?php endif; ?>
@@ -116,7 +116,7 @@ $similarProjects = $similarProjects ?? $page->siblings()->listed()->not($page)->
 			$before = $page->before()->toFile();
 			$after  = $page->after()->toFile(); 
 		?>
-		<div class="before-after-container vh__20 img__radius span__4" style="--position: 50%;">
+		<div class="before-after-container vh__20 img__radius span__12 tablet:span__1 mobile:span__1" style="--position: 50%;">
 		  <div class="image-container before-image">
 		  	<?= snippet('atoms/Image', ['img' => $before, 'parallax' => 2, 'reveal' => false, 'css' => 'vh__20']) ?>
 		  	<?php if ($before) { $usedImages[] = $before->id(); } ?>
@@ -156,7 +156,7 @@ $similarProjects = $similarProjects ?? $page->siblings()->listed()->not($page)->
 <!-- Detaily realizace (příběh, kapitoly, editorial bloky) -->
 <?php if ($page->details()->isNotEmpty() && $page->details()->toBlocks()->isNotEmpty()): ?>
 <section class="details radius" theme="dark" aria-label="Popis realizace">
-	<div data-scroll class="place__stretch-stretch grid gap__4 inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3">
+	<div data-scroll class="place__stretch-stretch grid gap__4 mobile:gap__2 inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3">
 		<?= snippet('molecules/Blocks', [ 'blocks' => $page->details()->toBlocks() ])?>
 		<?php foreach ($page->details()->toBlocks() as $block) {
 		    if ($block->type() === 'image' && $blockImg = $block->image()->toFile()) {
@@ -176,7 +176,7 @@ $similarProjects = $similarProjects ?? $page->siblings()->listed()->not($page)->
 <?php if ($page->password()->isNotEmpty()) : ?>
 <?php if ($extras === true): ?>
   <section class="unlocked-container radius" theme="dark">
-  	<div data-scroll class="place__stretch-stretch grid gap__4 inner-x__4 inner-y__4 mobile:inner-x__1">
+  	<div data-scroll class="place__stretch-stretch grid gap__4 mobile:gap__2 inner-x__4 inner-y__4 tablet:inner-x__2 mobile:inner-x__1 mobile:inner-y__2">
 		<?= snippet('molecules/Blocks', [ 'blocks' => $page->extras()->toBlocks() ])?>
 		<?php foreach ($page->extras()->toBlocks() as $block) {
 		    if ($block->type() === 'image' && $blockImg = $block->image()->toFile()) {
@@ -208,10 +208,10 @@ $gallery = $page->gallery()->toFiles()->not($usedImages);
 ?>
 <?php if ($gallery->isNotEmpty()) : ?>
 <section class="gallery radius" theme="dark" aria-label="Fotogalerie">
-	<div class="grid__2 gap__2 inner-x__4 inner-y__4 mobile:grid__1 mobile:inner-x__1 mobile:inner-y__2">
+	<div class="grid__2 gap__2 inner-x__4 inner-y__4 tablet:inner-x__2 mobile:grid__1 mobile:inner-x__1 mobile:inner-y__2">
 		<?php foreach ($gallery as $image) : ?>
 			<?php if ($image->orientation() === "landscape") : ?>
-				<div class="grid span__2 inner__0" data-scroll>
+				<div class="grid span__2 mobile:span__1 inner__0" data-scroll>
 					<?= snippet('atoms/Image', ['img' => $image, 'parallax' => 2, 'css' => 'aspect__16/9 img__radius']) ?>
 				</div>
 			<?php else : ?>
@@ -244,10 +244,10 @@ $gallery = $page->gallery()->toFiles()->not($usedImages);
 	?>
 
 	<section class="intro radius" theme="dark" >
-		<div data-scroll class="z__1 grid mobile:grid__1 mobile:h__auto inner__1 mobile:inner-t__10 mobile:gap__2 relative ">
+		<div data-scroll class="z__1 grid tablet:grid__1 mobile:grid__1 mobile:h__auto inner__1 mobile:gap__2 relative ">
 
-			<a href="<?= $next->url() ?>" class="span__4 grid place__center-stretch">
-				<div class="inner-x__4 inner-y__5 grid__2 gap__2 place__center-stretch">
+			<a href="<?= $next->url() ?>" class="span__4 tablet:span__1 mobile:span__1 grid place__center-stretch">
+				<div class="inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3 grid__2 tablet:grid__1 mobile:grid__1 gap__2 place__center-stretch">
 					<div class="grid gap__1">
 						<span class="label">Další projekt</span>
 						<h2 class="font__size__1">

@@ -168,7 +168,7 @@
       line-height: 1.35;
       letter-spacing: -0.01em;
       margin: 0;
-      font-family: var(--font-heading);
+      font-family: var(--ff-heading);
     }
 
     &__avatar {
@@ -208,9 +208,7 @@
     }
 
     &__nav {
-      border-top: 1px solid rgba(128, 128, 128, 0.15);
-      padding-top: 1.5rem;
-      width: 100%;
+      width: auto;
 
       .button {
         width: 44px;
@@ -240,7 +238,7 @@
       background: #111111;
 
       @media (max-width: 900px) {
-        min-height: 280px;
+        min-height: 0;
       }
 
       img {

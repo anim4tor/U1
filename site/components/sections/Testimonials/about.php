@@ -10,12 +10,12 @@
 
 <?php if ($hasTestimonials) : ?>
 <div class="testimonials" theme="<?= $theme ?>">
-	<div class="grid__3 gap-x__1 gap-y__2 mobile:grid__1 inner-x__1 inner-y__2" data-carousel>
-		<div class="span__3 flex gap__02 justify__end align__end">
-			<button data-carousel-prev class="button upper" theme="<?= $btnTheme ?>" hover="<?= $btnHover ?>"><span class="icon"><?= svg('public/assets/images/ui/ui_arrow-left.svg') ?></span></button>
-			<button data-carousel-next class="button upper" theme="<?= $btnTheme ?>" hover="<?= $btnHover ?>"><span class="icon"><?= svg('public/assets/images/ui/ui_arrow-right.svg') ?></span></button>
+	<div class="grid__3 gap-x__1 gap-y__2 tablet:grid__1 mobile:grid__1 inner-x__1 inner-y__2" data-carousel>
+		<div class="span__3 tablet:span__1 mobile:span__1 flex gap__02 justify__end align__end">
+			<button data-carousel-prev class="button upper" theme="<?= $btnTheme ?>" hover="<?= $btnHover ?>" aria-label="Předchozí reference"><span class="icon"><?= svg('public/assets/images/ui/ui_arrow-left.svg') ?></span></button>
+			<button data-carousel-next class="button upper" theme="<?= $btnTheme ?>" hover="<?= $btnHover ?>" aria-label="Další reference"><span class="icon"><?= svg('public/assets/images/ui/ui_arrow-right.svg') ?></span></button>
 		</div>
-		<div class="span__3" data-carousel-scroll>
+		<div class="span__3 tablet:span__1 mobile:span__1" data-carousel-scroll>
 			<ol class="flex justify__start align__center no__wrap gap__1" data-carousel-slides>
 			<?php foreach ($testimonials as $testimonial) : ?>
 				<?php if ($testimonial->testimonialQuote()->isNotEmpty()) : ?>
@@ -28,7 +28,4 @@
 		</div>
 	</div>
 </div>
-<?php endif ?>tListener("touchmove", pointerMove, { passive: false });
-	    slider.addEventListener("touchend", pointerUp);
-	});
-</script>
+<?php endif ?>

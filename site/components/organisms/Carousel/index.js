@@ -34,6 +34,8 @@ class Carousel {
 
         this.touch = {
             start: 0,
+            startY: 0,
+            axis: null,
             dragStartOffset: 0,
             distance: 0,
             lastX: 0,
@@ -212,8 +214,11 @@ class Carousel {
         this.isPressed = true;
 
         const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
 
         this.touch.start = clientX;
+        this.touch.startY = clientY;
+        this.touch.axis = e.touches ? null : 'x';
         this.touch.lastX = clientX;
         this.touch.dragStartOffset = this.currentX;
         this.touch.lastTime = performance.now();
@@ -226,9 +231,26 @@ class Carousel {
         if (!this.isPressed) return;
 
         const currentClientX = e.touches ? e.touches[0].clientX : e.clientX;
-        this.touch.distance = currentClientX - this.touch.start;
+        const currentClientY = e.touches ? e.touches[0].clientY : e.clientY;
+        const dx = currentClientX - this.touch.start;
+        const dy = currentClientY - this.touch.startY;
+
+        if (e.touches && this.touch.axis === null) {
+            if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+            if (Math.abs(dy) > Math.abs(dx)) {
+                this.touch.axis = 'y';
+                this.isPressed = false;
+                return;
+            }
+            this.touch.axis = 'x';
+        }
+
+        if (this.touch.axis === 'y') return;
+
+        this.touch.distance = dx;
 
         if (Math.abs(this.touch.distance) > 5) {
+            if (e.touches && e.cancelable) e.preventDefault();
             this.isDragged = true;
             // Třídu is-dragged přidáváme pro oba elementy
             this.DOM.scrollArea.classList.add('is-dragged');

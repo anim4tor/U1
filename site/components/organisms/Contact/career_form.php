@@ -3,7 +3,7 @@
 		<h3 class="wrap">Nenašli jste vhodnou pozici? <span class="color__acc">Pošlete nám své CV.</span></h3>
 	</div>
 </div>
-<form id="career-form" action="<?= url('contact.json') ?>" method="POST" data-form="contact" class="grid__2 gap__05 inner-x__1 inner__1 border__top">
+<form id="career-form" action="<?= url('contact.json') ?>" method="POST" data-form="contact" class="grid__2 mobile:grid__1 gap__05 inner-x__1 inner__1 border__top">
 	<div class="span__2 grid gap__01">
 		<label class="op__4 font__size__small">Pozice</label>
 		<select name="division" data-contact-input>
@@ -41,7 +41,7 @@
 		<div data-form-error class="color__acc"></div>
 	</div>
 
-	<div class="span__2 gap__1 grid__2">
+	<div class="span__2 mobile:span__1 gap__1 grid__2 mobile:grid__1">
 		<div class="flex justify__start">
 			<?= snippet('atoms/Button', [ 'label' => 'Odeslat', 'icon' => false, 'theme' => 'invert', 'node' => 'type="submit" data-form-submit' ]) ?>
 		</div>

@@ -5,8 +5,9 @@
 */
 @import "../Media/media";
 @import "../../atoms/Animation/animation";
+
 :root {
-	--reveal-duration: var(--animation-duration);
+  --reveal-duration: var(--animation-duration);
   --reveal-stack: var(--animation-stagger);
   --reveal-delay: 0ms;
   --color-delay: 300ms;
@@ -26,18 +27,22 @@
   @include animation(transform);
   visibility: hidden;
   transition-delay: var(--delay);
+
   @for $i from 1 through 12 {
     &:nth-child(#{$i}) {
       --delay: calc(var(--in-delay, 0) + #{$i} * 100ms);
     }
   }
-  transform: scale(0);
+
+  opacity: 0;
+  transform: transformY(2em);
 }
 
 [data-reveal="opacity"] {
   transform: none;
   opacity: 0;
 }
+
 [data-scroll]:not([data-scroll-ignore]).is-inview [data-reveal],
 [data-scroll]:not([data-scroll-ignore]).is-inview[data-reveal],
 [data-scroll][data-scroll-ignore].is-inview [data-tab-reveal][data-active] [data-reveal] {
@@ -50,15 +55,18 @@
   @include animation(transform, opacity, color);
   visibility: hidden;
   transition-delay: var(--delay);
+
   @for $i from 1 through 12 {
     &:nth-child(#{$i}) {
       --delay: calc(var(--in-delay, 0) + #{$i} * 100ms);
     }
   }
+
   transform: translateY(var(--reveal-ty));
   opacity: 0;
   color: var(--color-acc);
 }
+
 [data-scroll]:not([data-scroll-ignore]).is-inview [data-reveal],
 [data-scroll]:not([data-scroll-ignore]).is-inview[data-reveal],
 [data-scroll][data-scroll-ignore].is-inview [data-tab-reveal][data-active] [data-reveal] {
@@ -77,10 +85,9 @@
 */
 
 [data-reveal-image] {
-/*    clip-path: inset(100% 0% 0% 0%);*/
-    opacity: 0;
-    --delay: calc(var(--in-delay, 0ms) + var(--reveal-delay, 0ms) + 200ms);
-    @include animation((opacity, clip-path), calc(var(--reveal-duration)*1), (var(--delay)));
+  opacity: 0;
+  --delay: calc(var(--in-delay, 0ms) + var(--reveal-delay, 0ms) + 200ms);
+  @include animation((opacity, clip-path), calc(var(--reveal-duration)*1), (var(--delay)));
 }
 
 [data-reveal-cover] {
@@ -93,9 +100,12 @@
     $mask: $mask + 'transparent #{$inc * ($i - 1)} calc( #{$inc*$i} - (var(--p) * 2 - #{($i - 1)/$steps}) * #{$inc} )';
     $mask: $mask + ', ';
     $mask: $mask + 'black calc( #{$inc*$i} - (var(--p) * 2 - #{($i - 1)/$steps}) * #{$inc} ) #{$inc*$i}';
+
     @if $i < $steps {
       $mask: $mask + ', ';
-    } @else {
+    }
+
+    @else {
       $mask: $mask + ';';
     }
   }
@@ -109,16 +119,15 @@
   }
 }
 
-.is-inview[data-reveal-image], 
+.is-inview[data-reveal-image],
 .is-inview [data-reveal-image] {
-    clip-path: inset(0% 0% 0% 0%);
-    opacity: 1;
+  opacity: 1;
 }
 
-[data-scroll].is-inview[data-reveal-cover] figure, 
+[data-scroll].is-inview[data-reveal-cover] figure,
 [data-scroll].is-inview [data-reveal-cover] figure {
-    --p: 1;
-    transition: --p var(--reveal-duration) cubic-bezier(0.4, 0, 0.2, 1);
+  --p: 1;
+  transition: --p var(--reveal-duration) cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 
@@ -132,37 +141,44 @@
 @mixin reveal-text-setup {
   visibility: hidden;
   transition: visibility 0s linear var(--reveal-duration);
+
   [data-word] {
     display: inline-block;
     vertical-align: bottom;
     clip-path: inset(-0.2em -0.1em -0.2em -0.1em);
-    & > span {
+
+    &>span {
       display: inline-block;
       opacity: var(--reveal-op);
       transform: translateY(var(--reveal-ty));
       @include animation((opacity, transform, color), var(--reveal-duration), (var(--delay), var(--delay), calc(var(--delay) + var(--color-delay))));
-      
+
     }
   }
 }
 
 @mixin reveal-text-line {
   @include reveal-text-setup;
-  [data-word] > span {
+
+  [data-word]>span {
     color: var(--color-acc);
     --delay: calc(var(--line-index) * var(--reveal-stack) + var(--in-delay, 0ms) + var(--reveal-delay, 0ms));
   }
 }
+
 @mixin reveal-text-word {
   @include reveal-text-setup;
-  [data-word] > span {
+
+  [data-word]>span {
     color: var(--color-acc);
-    --delay: calc(var(--word-index) * var(--reveal-stack) + var(--in-delay, 0ms) + var(--reveal-delay, 0ms)); 
+    --delay: calc(var(--word-index) * var(--reveal-stack) + var(--in-delay, 0ms) + var(--reveal-delay, 0ms));
   }
 }
+
 @mixin reveal-text-char {
   @include reveal-text-setup;
-  [data-word] > span {
+
+  [data-word]>span {
     color: var(--color-acc);
     --delay: calc(var(--char-index) * var(--reveal-stack)/((var(--word-total) + 1)/2) + var(--in-delay, 0ms) + var(--reveal-delay, 0ms));
   }
@@ -171,8 +187,9 @@
 @mixin reveal-text-in {
   visibility: visible;
   transition: visibility 0s linear 0s;
-  [data-word] > [data-char],
-  [data-word] > span {
+
+  [data-word]>[data-char],
+  [data-word]>span {
     transform: none;
     color: var(--col);
     opacity: 1;
@@ -182,31 +199,37 @@
 @mixin reveal-text-out {
   visibility: visible;
   transition: visibility 0s linear 0s;
-  [data-word] > [data-char],
-  [data-word] > span {
+
+  [data-word]>[data-char],
+  [data-word]>span {
     color: var(--color-acc);
     opacity: var(--reveal-op);
     transform: translateY(var(--reveal-ty));
   }
 }
+
 @keyframes reveal-in {
   0% {
     transform: translateY(1.5em);
-/*    transform: scaleX(0);*/
+    /*    transform: scaleX(0);*/
   }
+
   30% {
     color: var(--color-acc);
   }
+
   100% {
     transform: none;
     color: var(--col);
   }
 }
+
 @keyframes hover-in {
   to {
     color: var(--color-acc);
   }
 }
+
 @keyframes reveal-out {
   to {
     transform: translateY(150%);
@@ -216,9 +239,11 @@
 [data-reveal-text]:not([data-hover-reveal]) {
   @include reveal-text-char;
 }
+
 [data-reveal-text="words"]:not([data-hover-reveal]) {
   @include reveal-text-word;
 }
+
 [data-reveal-text="lines"]:not([data-hover-reveal]) {
   @include reveal-text-line;
 }
@@ -239,10 +264,10 @@
 */
 
 [data-scroll-trigger] {
-  --in:        calc(var(--progress) - var(--start));
-  --trigger-in:    clamp(0,calc(var(--in)*10000),1);
-  --out:       calc(var(--progress) - var(--end));
-  --trigger-out:   clamp(0,calc(var(--out)*10000),1);
+  --in: calc(var(--progress) - var(--start));
+  --trigger-in: clamp(0, calc(var(--in)*10000), 1);
+  --out: calc(var(--progress) - var(--end));
+  --trigger-out: clamp(0, calc(var(--out)*10000), 1);
 }
 
 /*
@@ -253,6 +278,7 @@
 
 /* 1. VÝCHOZÍ STAV (když se na element neklepe ani neNajíždí) */
 [data-hover-reveal] {
+
   &[data-reveal-text],
   [data-reveal-text] {
     @include reveal-text-setup;
@@ -261,6 +287,7 @@
 
 /* 2. HOVER IN STAV (když na něj najedeš) */
 [data-hoverable]:hover [data-hover-reveal] {
+
   &[data-reveal-text],
   [data-reveal-text] {
     @include reveal-text-in;

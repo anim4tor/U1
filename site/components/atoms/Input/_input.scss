@@ -8,6 +8,15 @@
 	--input-padding: calc(var(--input-height)*0.35);
 }
 
+@media (max-width: 768px) {
+	:root {
+		--input-height: 44px;
+	}
+	input, textarea, select {
+		font-size: max(16px, var(--font-size-default));
+	}
+}
+
 input, textarea, select {
 	font-family: var(--ff-body);
 	font-size: var(--font-size-default);

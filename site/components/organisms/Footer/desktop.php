@@ -25,12 +25,12 @@ $email1 = $site->footerEmail1()->or($site->contactEmail()->or('info@u1.cz'));
 $email2 = $site->footerEmail2()->or('sales@u1.cz');
 ?>
 <footer id="footer" class="footer border__top radius<?= $hasCta ? ' radius-t__0' : '' ?>" theme="dark" data-footer data-scroll>
-	<div class="inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3">
+	<div class="inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3">
 		
 		<div class="footer__grid">
 			
 			<!-- Značka -->
-			<div class="grid gap__1">
+			<div class="footer__brand grid gap__1">
 				<a class="footer__logo" href="<?= page('home')->url() ?>" aria-label="U1 Space Design, úvodní stránka">
 					<?= svg('public/assets/images/fig_logo_type.svg') ?>
 				</a>

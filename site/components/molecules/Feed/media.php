@@ -18,7 +18,7 @@ $logoUrl  = ($logoPath && file_exists($logoPath)) ? url($logoPath) : null;
 ?>
 <div class="item --feed --feed-media" data-scroll>
 	<a href="<?= esc($url) ?>" target="_blank" rel="noopener noreferrer" class="grid gap__1 relative">
-		<div class="item__figure grid img__radius no__overflow relative aspect__4/3" style="background: var(--color-light, #EDECE7);">
+		<div class="item__figure grid img__radius no__overflow relative aspect__4/3" style="background: var(--color-light, #EDECE7); aspect-ratio: 4 / 3;">
 			<?php if ($coverUrl): ?>
 				<?= snippet('atoms/Image', [
 					'url'    => $coverUrl,

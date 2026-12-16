@@ -39,9 +39,14 @@
 
 	height: var(--button-size);
 	min-width: var(--button-size);
+	max-width: 100%;
 	padding: var(--button-padding);
 	border-radius: var(--button-radius);
 	white-space: nowrap;
+
+	@media (pointer: coarse) {
+		--button-size: 44px;
+	}
 
 	/*	color: currentColor;*/
 	&.border {
@@ -186,7 +191,8 @@ button {
 
 .button:not([theme="transparent"]):not([hover="false"]):not([hover="none"]):hover,
 button:not([theme="transparent"]):not([hover="false"]):not([hover="none"]):hover,
-[href]:hover .button:not([theme="transparent"]):not([hover="false"]):not([hover="none"]) {
+[href]:hover .button:not([theme="transparent"]):not([hover="false"]):not([hover="none"]),
+summary:hover .button:not([theme="transparent"]):not([hover="false"]):not([hover="none"]) {
 	--background: var(--color-acc);
 	--col: var(--color-invert);
 	background-color: var(--color-acc) !important;
@@ -195,6 +201,7 @@ button:not([theme="transparent"]):not([hover="false"]):not([hover="none"]):hover
 
 	svg path {
 		fill: currentColor;
+		stroke: currentColor;
 	}
 
 	&[theme="acc"] {

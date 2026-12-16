@@ -20,15 +20,39 @@ collapsible {
 }
 collapsible summary[collapsible-trigger] {
   cursor: pointer;
+
+  h3 {
+    transition: color 250ms ease;
+
+    &[data-reveal-text] {
+      [data-word] > [data-char],
+      [data-word] > span {
+        transition: opacity var(--reveal-duration) var(--delay), transform var(--reveal-duration) var(--delay), color 250ms ease 0ms;
+      }
+    }
+  }
+
+  &:hover,
+  &:focus-visible {
+    h3 {
+      --col: var(--color-acc);
+      color: var(--color-acc);
+
+      &[data-reveal-text] {
+        [data-word] > [data-char],
+        [data-word] > span {
+          color: var(--color-acc);
+        }
+      }
+    }
+  }
 }
 collapsible detail[collapsible-detail] {
   display: grid;
   grid-template-rows: 0fr;
-  contain: paint;
+  overflow: hidden;
   @include animation(grid-template-rows);
-  transition-timing-function: cubic-bezier(0.190, 1.000, 0.220, 1.000);;
-  margin: 0 calc(-1*var(--pad));
-  padding: 0 calc(1*var(--pad));
+  transition-timing-function: cubic-bezier(0.190, 1.000, 0.220, 1.000);
 
   & > div {
   	min-height: 0;
@@ -69,6 +93,7 @@ collapsible[open] detail[collapsible-detail] {
 [collapsible-icon] {
   display: inline-grid;
   place-items: center;
+  flex-shrink: 0;
   width: 1.2rem;
   height: 1.2rem;
 

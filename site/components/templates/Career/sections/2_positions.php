@@ -51,10 +51,10 @@ if (empty($positions)) {
 ?>
 
 <section class="positions-section radius relative z__2" theme="invert" aria-labelledby="positions-heading">
-	<div class="inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3 grid gap__3">
+	<div class="inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3 grid gap__3 mobile:gap__2">
 		
-		<div class="grid__3 gap__2 mobile:grid__1" data-scroll>
-			<div class="span__2">
+		<div class="grid__3 gap__2 tablet:grid__1 mobile:grid__1" data-scroll>
+			<div class="span__2 tablet:span__1 mobile:span__1">
 				<h2 id="positions-heading" class="font__size__2" data-reveal-text><?= esc($heading) ?></h2>
 			</div>
 			<div class=" flex align__end">
@@ -67,14 +67,14 @@ if (empty($positions)) {
 		<ol class="grid gap__0 border__bottom" data-scroll>
 			<?php foreach ($positions as $item) : ?>
 				<li class="border__top">
-					<a href="<?= esc($item['url']) ?>" class="career-position grid__4 gap__2 align__center inner-y__1 mobile:grid__1 mobile:gap__02 relative">
-						<h3 class="career-position__title span__2 font__size__3 mobile:span__1" data-split-ignore>
+					<a href="<?= esc($item['url']) ?>" class="career-position grid__4 gap__2 align__center inner-y__1 tablet:grid__1 tablet:gap__02 mobile:grid__1 mobile:gap__02 relative">
+						<h3 class="career-position__title span__2 font__size__3 tablet:span__1 mobile:span__1" data-split-ignore>
 							<?= esc($item['title']) ?>
 						</h3>
-						<span class="span__1 font__size__small op__6 mobile:span__1">
+						<span class="span__1 font__size__small op__6 tablet:span__1 mobile:span__1">
 							<?= esc($item['location']) ?>
 						</span>
-						<div class="career-position__arrow span__1 flex justify__end align__center mobile:hidden">
+						<div class="career-position__arrow span__1 flex justify__end align__center tablet:none mobile:none">
 							<?= snippet('atoms/Icon', ['name' => 'arrow-right']) ?>
 						</div>
 					</a>

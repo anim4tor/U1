@@ -28,15 +28,15 @@ if ($benefits->isEmpty() || ($benefits->first() && $benefits->first()->title()->
 ?>
 
 <section class="benefits-section radius relative z__2" theme="dark" aria-labelledby="benefits-heading">
-	<div class="inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3 grid gap__3">
+	<div class="inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3 grid gap__3 mobile:gap__2">
 		
-		<div class="grid__4 gap__2 mobile:grid__1" data-scroll>
-			<div class="span__2">
+		<div class="grid__4 gap__2 tablet:grid__1 mobile:grid__1" data-scroll>
+			<div class="span__2 tablet:span__1 mobile:span__1">
 				<h2 id="benefits-heading" class="font__size__2" data-reveal-text><?= esc($heading) ?></h2>
 			</div>
 		</div>
 
-		<ol class="grid__3 gap__2 mobile:grid__1" data-scroll>
+		<ol class="grid__3 gap__2 tablet:grid__2 mobile:grid__1" data-scroll>
 			<?php $idx = 1; ?>
 			<?php foreach ($benefits as $item) : ?>
 				<?php 

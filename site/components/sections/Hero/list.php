@@ -46,10 +46,10 @@ if (isset($count) && $count !== null && $count !== false) {
 		</div>
 	<?php endif ?>
 	
-	<div data-scroll class="z__1 intro__header place__end-stretch grid__6 gap__2 mobile:grid__1 mobile:h__auto inner__4 mobile:inner-t__10 mobile:gap__2 relative <?= $cover ? 'color__invert' : '' ?>">
-		<div class="span__3 grid gap__1 place__end-start mobile:span__1">
+	<div data-scroll class="z__1 intro__header place__end-stretch grid__6 gap__2 tablet:grid__1 mobile:grid__1 tablet:h__auto mobile:h__auto inner__4 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-b__2 mobile:inner-t__6 mobile:gap__2 relative <?= $cover ? 'color__invert' : '' ?>">
+		<div class="span__3 tablet:span__1 mobile:span__1 grid gap__1 place__end-start">
 			<?php if (!empty($tabs)) : ?>
-				<div class="flex align__center gap__1 flex__wrap hero-tabs" data-scroll>
+				<div class="flex align__center gap__1 mobile:gap__05 flex__wrap hero-tabs" data-scroll>
 					<?php foreach ($tabs as $index => $tabItem) : ?>
 						<?php if ($index > 0) : ?>
 							<div class="w__03 h__03 bg__invert op__4"></div>
@@ -81,13 +81,13 @@ if (isset($count) && $count !== null && $count !== false) {
 			<?php endif ?>
 		</div>
 
-		<div></div>
+		<div class="tablet:none mobile:none"></div>
 
-		<div class="span__2 grid gap__1 place__end-start mobile:span__1" style="--in-delay: 500ms">
+		<div class="span__2 tablet:span__1 mobile:span__1 grid gap__1 place__end-start" style="--in-delay: 500ms">
 			<?php if (isset($controls)) : ?>
 				<?= $controls ?>
 			<?php elseif (!empty($nav)) : ?>
-				<div class="flex align__center gap__1">
+				<div class="flex align__center gap__1 flex__wrap">
 					<?php foreach ($nav as $navItem) : ?>
 						<a data-scroll-to href="<?= $navItem['url'] ?>" class="font__size__3 ff__heading op__4" data-reveal-text>
 							<?= $navItem['label'] ?>

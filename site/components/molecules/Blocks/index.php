@@ -26,9 +26,9 @@ foreach ($blocks as $block):
                 <?php 
             else: 
                 ?>
-                <div class="grid__2 gap__2" data-scroll>
-                	<div></div>
-                	<div class="grid inner-r__5">
+                <div class="grid__2 gap__2 tablet:grid__1 mobile:grid__1" data-scroll>
+                	<div class="tablet:none mobile:none"></div>
+                	<div class="grid inner-r__5 tablet:inner-r__0 mobile:inner-r__0">
                     	<?= snippet('atoms/Image', ['img' => $image, 'parallax' => 2, 'css' => 'aspect__3/4']) ?>
                 	</div>
                 </div>
@@ -39,7 +39,7 @@ foreach ($blocks as $block):
     elseif ($isGallery):
 		// 1. Safely retrieve the file object from the block
 		if ($images = $block->images()->toFiles()): ?>
-		  <div class="grid__<?= $images->count() ?> gap__1 inner-y__1">
+		  <div class="grid__<?= min($images->count(), 4) ?> tablet:grid__2 mobile:grid__1 gap__1 inner-y__1">
 		    <?php foreach ($images as $image): ?>
 		     	<?= snippet('atoms/Image', ['img' => $image, 'parallax' => 2, 'css' => 'aspect__3/4']) ?>
 		    <?php endforeach; ?>
@@ -51,20 +51,20 @@ foreach ($blocks as $block):
         // Start a fresh, clean grid section wrapper
         $inGroup = true;
         ?>
-        <div class="grid__4 gap__2" data-scroll>	
-            <div data-scroll class="flex align__start gap__01 span__2 inner-r__5 relative ">
+        <div class="grid__4 gap__2 tablet:grid__1 mobile:grid__1" data-scroll>	
+            <div data-scroll class="flex align__start gap__01 span__2 tablet:span__1 mobile:span__1 inner-r__5 tablet:inner-r__0 mobile:inner-r__0 relative ">
                 <?= $block ?> 
             </div>
-            <div class="grid gap__2 span__2">
+            <div class="grid gap__2 span__2 tablet:span__1 mobile:span__1">
             	<!-- <div></div> -->
 	            <!-- Content column wrapper for text, buttons, etc. -->
-	            <div class="grid gap__1 inner-r__5">
+	            <div class="grid gap__1 inner-r__5 tablet:inner-r__0 mobile:inner-r__0">
         <?php 
 
     else:
         // Fallback: If content appears before any heading, start a full 3-div group matching the closing tags
         if (!$inGroup):
-            echo '<div class="grid__4 gap__2" data-scroll><div class="span__2"></div><div class="grid gap__2 span__2"><div class="grid gap__1 inner-r__5">';
+            echo '<div class="grid__4 gap__2 tablet:grid__1 mobile:grid__1" data-scroll><div class="span__2 tablet:none mobile:none"></div><div class="grid gap__2 span__2 tablet:span__1 mobile:span__1"><div class="grid gap__1 inner-r__5 tablet:inner-r__0 mobile:inner-r__0">';
             $inGroup = true;
         endif;
         ?>

@@ -123,36 +123,36 @@ if ($requirementsStructure->isNotEmpty()) {
 
 <!-- Hlavní sekce: O pozici & Parametry (layout podle Solutions a U1 Design System) -->
 <section class="about job-intro" theme="invert" aria-label="O pozici">
-	<div data-scroll class="grid__8 gap__3 place__start-stretch mobile:grid__1 inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3">
+	<div data-scroll class="grid__8 gap__3 place__start-stretch tablet:grid__1 mobile:grid__1 inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3">
 
 		<!-- Pravý sloupec: Specifikace pozice & Další pozice (přesně podle Solutions) -->
-		<div class="span__3 sticky top__3 mobile:span__1 job-specs grid gap__2 align__start" data-scroll>
+		<div class="span__3 sticky top__3 tablet:static tablet:span__1 mobile:static mobile:span__1 job-specs grid gap__2 align__start" data-scroll>
 			
 			<div class="grid">
 				
-				<div class="grid__2 gap__2 place__start-start border__top inner-y__05 mobile:gap__1">
+				<div class="grid__2 gap__2 place__start-start border__top inner-y__05 mobile:grid__1 mobile:gap__05">
 					<?= snippet('atoms/Label', ['text' => 'Místo']) ?>
 					<p class="font__size__default"><?= esc($location) ?></p>
 				</div>
 
-				<div class="grid__2 gap__2 place__start-start border__top inner-y__05 mobile:gap__1">
+				<div class="grid__2 gap__2 place__start-start border__top inner-y__05 mobile:grid__1 mobile:gap__05">
 					<?= snippet('atoms/Label', ['text' => 'Úvazek']) ?>
 					<p class="font__size__default"><?= esc($duration) ?></p>
 				</div>
 
-				<div class="grid__2 gap__2 place__start-start border__top inner-y__05 mobile:gap__1">
+				<div class="grid__2 gap__2 place__start-start border__top inner-y__05 mobile:grid__1 mobile:gap__05">
 					<?= snippet('atoms/Label', ['text' => 'Nástup']) ?>
 					<p class="font__size__default"><?= esc($start) ?></p>
 				</div>
 
-				<div class="grid__2 gap__2 place__start-start border__top inner-y__05 mobile:gap__1">
+				<div class="grid__2 gap__2 place__start-start border__top inner-y__05 mobile:grid__1 mobile:gap__05">
 					<?= snippet('atoms/Label', ['text' => 'Tým']) ?>
 					<p class="font__size__default"><?= esc($team) ?></p>
 				</div>
 
-				<div class="grid__2 gap__2 place__start-start border__top inner-y__05 mobile:gap__1">
+				<div class="grid__2 gap__2 place__start-start border__top inner-y__05 mobile:grid__1 mobile:gap__05">
 					<?= snippet('atoms/Label', ['text' => 'Kontakt']) ?>
-					<div class="font__size__default grid gap__01">
+					<div class="font__size__default grid gap__05">
 						<a href="mailto:<?= esc($email) ?>" class="link font__weight__600"><?= esc($email) ?></a>
 						<a href="tel:<?= esc(str_replace(' ', '', $phone)) ?>" class="link"><?= esc($phone) ?></a>
 					</div>
@@ -175,7 +175,7 @@ if ($requirementsStructure->isNotEmpty()) {
 					<?= snippet('atoms/Label', ['text' => 'Další volné pozice']) ?>
 					<div class="grid gap__0">
 						<?php foreach ($otherJobs as $otherJob): ?>
-							<a href="<?= $otherJob->url() ?>" class="flex justify__space-between align__center inner-y__05 border__bottom link">
+							<a href="<?= $otherJob->url() ?>" class="flex justify__space-between align__center inner-y__075 border__bottom link">
 								<span class="font__size__default"><?= esc($otherJob->title()) ?></span>
 								<span class="color__acc font__size__small">→</span>
 							</a>
@@ -185,9 +185,9 @@ if ($requirementsStructure->isNotEmpty()) {
 			<?php endif ?>
 
 		</div>
-		<div></div>
+		<div class="tablet:none mobile:none"></div>
 		<!-- Levý sloupec: Popis a rozsah pozice -->
-		<div class="span__4 mobile:span__1 flex flex__dir__col justify__space-between gap__3">
+		<div class="span__4 tablet:span__1 mobile:span__1 flex flex__dir__col justify__space-between gap__3">
 			<div class="grid gap__3">
 				
 				<div class="grid gap__1">
@@ -246,20 +246,20 @@ if ($requirementsStructure->isNotEmpty()) {
 
 <!-- Sekce: Benefity a požadavky (Tabs layout podle v2) -->
 <section class="benefits-section radius relative z__2" theme="dark" aria-labelledby="ben-h" data-tabs="default">
-	<div class="inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3 grid gap__3">
+	<div class="inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3 grid gap__3 mobile:gap__2">
 		
 		<div class="benefits__header">
-			<div class="benefits__tabs flex gap__1 align__center " role="tablist" aria-label="Benefity a požadavky">
-				<h2 role="tab" class=" is-active" data-tab="benefits" aria-selected="true" data-active id="ben-h">Benefity</h2>
+			<div class="benefits__tabs flex flex__wrap gap__1 mobile:gap__05 align__center " role="tablist" aria-label="Benefity a požadavky">
+				<h2 role="tab" class=" is-active cursor__pointer" data-tab="benefits" aria-selected="true" data-active id="ben-h">Benefity</h2>
 				<div class="w__03 h__03 bg__invert op__4"></div>
-				<h2 role="tab" class="" data-tab="requirements" aria-selected="false">Požadavky</h2>
+				<h2 role="tab" class=" cursor__pointer" data-tab="requirements" aria-selected="false">Požadavky</h2>
 			</div>
 		</div>
 
 		<div data-pane-container>
 			<!-- Záložka: Benefity -->
 			<div data-pane="benefits" class="benefits__pane" data-active data-tab-reveal>
-				<ul class="grid__3 gap-x__2 gap-y__0" data-scroll>
+				<ul class="benefits__list grid__3 tablet:grid__2 mobile:grid__1 gap-x__2 gap-y__0" data-scroll>
 					<?php foreach ($benefitsItems as $bItem) : ?>
 						<li class="benefits__item">
 							<span class="benefits__item-icon">
@@ -273,7 +273,7 @@ if ($requirementsStructure->isNotEmpty()) {
 
 			<!-- Záložka: Požadavky -->
 			<div data-pane="requirements" class="benefits__pane" data-tab-reveal>
-				<ul class="grid__3 gap-x__2 gap-y__0" data-scroll>
+				<ul class="benefits__list grid__3 tablet:grid__2 mobile:grid__1 gap-x__2 gap-y__0" data-scroll>
 					<?php foreach ($requirementsItems as $rItem) : ?>
 						<li class="benefits__item benefits__item--requirement">
 							<span class="benefits__item-icon -wrap-t__02">
@@ -392,18 +392,20 @@ if (!$ctaImage) {
 				<span class="job-sticky-cta__sub"><?= $ctaSub ?></span>
 			</div>
 		</div>
-		<div class="flex gap__02 align__center">
+		<div class="job-sticky-cta__actions flex gap__02 align__center">
 			<?= snippet('atoms/Button', [
 				'url'   => $positionsUrl,
 				'label' => 'Volné pozice (' . $openJobsCount . ')',
 				'theme' => 'invert-ghost',
 				'hover' => 'invert',
+				'css'   => 'job-sticky-cta__btn-back',
 			]) ?>
 			<?= snippet('atoms/Button', [
 				'label' => $btnApplyText,
 				'icon'  => 'arrow-right',
 				'theme' => 'acc',
 				'hover' => 'dark',
+				'css'   => 'job-sticky-cta__btn-apply',
 				'node'  => 'data-contact-toggle="inquiry"'
 			]) ?>
 		</div>

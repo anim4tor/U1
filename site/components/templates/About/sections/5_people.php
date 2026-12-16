@@ -80,13 +80,13 @@ $isScrollable = count($peopleList) > 8;
 
 <section class="people-section relative z__2" aria-labelledby="people-heading" data-tabs="hoverable">
    	<div class="bg absolute inset__stretch radius " theme="dark"></div>
-	<div class="inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3 grid gap__4 mobile:gap__3 color__invert">
+	<div class="inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3 grid gap__4 mobile:gap__3 color__invert">
 		
-		<div class="grid__3 gap__2 mobile:grid__1" data-scroll>
-			<div class="span__2">
+		<div class="grid__3 gap__2 tablet:grid__1 mobile:grid__1" data-scroll>
+			<div class="span__2 tablet:span__1 mobile:span__1">
 				<h2 id="people-heading" class="font__size__2" data-reveal-text>Lidé</h2>
 			</div>
-			<div class="flex justify__end align__end">
+			<div class="flex justify__end tablet:justify__start mobile:justify__start align__end">
 				<p class="font__size__default op__7">Lidé, které znáte z našich realizací.</p>
 			</div>
 		</div>

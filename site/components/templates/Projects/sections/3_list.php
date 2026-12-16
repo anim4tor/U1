@@ -91,11 +91,11 @@ $quickFilters = $quickFilters ?? ['Kuchyně', 'Recepce', 'Meeting roomy', 'Lobby
 $normFilterSearch = mb_strtolower(\Kirby\Toolkit\Str::ascii($filterSearch));
 ?>
 
-<section <?= $id ? 'id="' . esc($id) . '"' : '' ?> class="list radius relative z__2" theme="<?= $theme ?>">
+<section <?= $id ? 'id="' . esc($id) . '"' : '' ?> class="list radius relative z__2" theme="<?= $theme ?>" style="overflow: visible;">
 	
 	<?php if (!empty($tabs)) : ?>
 		<!-- Optional Tab Navigation (Feed / Sub-tabs) -->
-		<div class="list__tabs intro inner__4 inner-y__1 inner-t__3 flex align__center gap__1" data-ajax-filter-hero>
+		<div class="list__tabs intro inner__4 tablet:inner-x__2 mobile:inner-x__1 inner-y__1 inner-t__3 flex flex__wrap align__center gap__1 mobile:gap__05" data-ajax-filter-hero>
 			<?php foreach ($tabs as $index => $tabItem) : ?>
 				<?php if ($index > 0) : ?>
 					<div class="w__03 h__03 bg__text op__4"></div>
@@ -112,7 +112,7 @@ $normFilterSearch = mb_strtolower(\Kirby\Toolkit\Str::ascii($filterSearch));
 
 	<!-- Unified Search & Filter Panel (Na pevno viditelný na stránce, bez lupy a bez horní dělící linky) -->
 	<div id="project-filter-section" class="project-filter-section relative z__2" theme="invert" data-ajax-filter-panel>
-		<div class="project-filter-inner inner__4 inner-y__2">
+		<div class="project-filter-inner inner__4 tablet:inner-x__2 mobile:inner-x__1 inner-y__2">
 			<form action="<?= $targetUrl ?>" method="GET" class="project-filter__form grid gap__1" data-project-filter-form role="search">
 				
 				<!-- Row 1: Search Bar with Autocomplete (Zachovat náš našeptávač) -->
@@ -263,17 +263,17 @@ $normFilterSearch = mb_strtolower(\Kirby\Toolkit\Str::ascii($filterSearch));
 	<div class="list__content" data-ajax-filter-list>
 		<?php if (!empty($isFiltered) && isset($images)) : ?>
 			<?php if ($images->isNotEmpty()) : ?>
-				<ol class="grid__3 gap__2 gap-y__3 inner__4 inner-y__5 inner-t__2" data-infinite-grid>
+				<ol class="grid__3 tablet:grid__2 mobile:grid__1 gap__2 gap-y__3 mobile:gap-y__2 inner__4 tablet:inner-x__2 mobile:inner-x__1 inner-y__5 tablet:inner-y__4 mobile:inner-y__3 inner-t__2" data-infinite-grid>
 					<?php foreach ($images as $image) : ?>
 						<?php $project = $image->parent(); ?>
-						<div data-slide class="">	
+						<li data-slide class="">	
 							<?= snippet('molecules/Project/list', ['project' => $project, 'img' => $image]) ?>
-						</div>
+						</li>
 					<?php endforeach ?>
 				</ol>
 				<?php if ($hasNextPage && $nextPageUrl) : ?>
 					<div
-						class="projects-infinite-sentinel flex flex__dir__col align__center justify__center gap__1 inner__4 inner-b__4"
+						class="projects-infinite-sentinel flex flex__dir__col align__center justify__center gap__1 inner__4 tablet:inner-x__2 mobile:inner-x__1 inner-b__4"
 						data-infinite-sentinel
 						data-next-url="<?= esc($nextPageUrl) ?>"
 						data-current-page="<?= $currentPage ?>"
@@ -287,7 +287,7 @@ $normFilterSearch = mb_strtolower(\Kirby\Toolkit\Str::ascii($filterSearch));
 					</div>
 				<?php endif ?>
 			<?php else : ?>
-				<div class="inner__4 inner-y__5 inner-t__2 text__center justify__center gap__1">
+				<div class="grid place__center-center inner__4 tablet:inner-x__2 mobile:inner-x__1 inner-y__5 inner-t__2 text__center gap__1">
 					<p class="font__size__3 op__6"><?= t('search-no-results', 'Žádné projekty nebyly nalezeny') ?></p>
 					<?= snippet('atoms/Button', [
 						'url'   => $targetUrl,
@@ -299,16 +299,16 @@ $normFilterSearch = mb_strtolower(\Kirby\Toolkit\Str::ascii($filterSearch));
 			<?php endif ?>
 		<?php else : ?>
 			<?php if ($projects && $projects->isNotEmpty()) : ?>
-				<ol class="grid__3 gap__2 gap-y__3 inner__4 inner-y__5 inner-t__2" data-infinite-grid>
+				<ol class="grid__3 tablet:grid__2 mobile:grid__1 gap__2 gap-y__3 mobile:gap-y__2 inner__4 tablet:inner-x__2 mobile:inner-x__1 inner-y__5 tablet:inner-y__4 mobile:inner-y__3 inner-t__2" data-infinite-grid>
 					<?php foreach ($projects as $project) : ?>
-						<div data-slide class="">	
+						<li data-slide class="">	
 							<?= snippet('molecules/Project/list', compact('project')) ?>
-						</div>
+						</li>
 					<?php endforeach ?>
 				</ol>
 				<?php if ($hasNextPage && $nextPageUrl) : ?>
 					<div
-						class="projects-infinite-sentinel flex flex__dir__col align__center justify__center gap__1 inner__4 inner-b__4"
+						class="projects-infinite-sentinel flex flex__dir__col align__center justify__center gap__1 inner__4 tablet:inner-x__2 mobile:inner-x__1 inner-b__4"
 						data-infinite-sentinel
 						data-next-url="<?= esc($nextPageUrl) ?>"
 						data-current-page="<?= $currentPage ?>"
@@ -322,7 +322,7 @@ $normFilterSearch = mb_strtolower(\Kirby\Toolkit\Str::ascii($filterSearch));
 					</div>
 				<?php endif ?>
 			<?php elseif (!empty($isFiltered)) : ?>
-				<div class="inner__4 inner-y__5 text__center justify__center gap__1">
+				<div class="grid place__center-center inner__4 tablet:inner-x__2 mobile:inner-x__1 inner-y__5 text__center gap__1">
 					<p class="font__size__3 op__6"><?= t('search-no-results', 'Žádné projekty nebyly nalezeny') ?></p>
 					<?= snippet('atoms/Button', [
 						'url'   => $targetUrl,

@@ -20,7 +20,7 @@
 						<div>
 							<h4 class="lower font__size__4">Jitka Burdová</h4>
 						</div>
-						<div class="flex gap__02">
+						<div class="flex wrap gap__02">
 							<?= snippet('atoms/Button', [ 'url' => 'mailto: hr@u1.cz', 'label' => 'hr@u1.cz', 'icon' => false, 'theme' => false, 'css' => 'bg__light/20 color__invert/60']) ?>
 							<?= snippet('atoms/Button', [ 'url' => 'tel:+420 601 088 517', 'label' => '+420 601 088 517', 'icon' => false, 'theme' => false, 'css' => 'bg__light/20 color__invert/60']) ?>
 						</div>

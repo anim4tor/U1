@@ -25,7 +25,7 @@ $hasReferenceBlocks = $projectsPage && $projectsPage->reference()->isNotEmpty();
 
 <?php if ($hasTestimonials) : ?>
 <section class="testimonials-section relative z__2 radius" theme="<?= $theme ?>">
-	<div class="grid gap__3 inner__4 inner-y__5">
+	<div class="grid gap__3 mobile:gap__2 inner__4 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3">
 		<div class="flex justify__space-between align__end gap__2" data-scroll>
 			<?php if ($hasReferenceBlocks) : ?>
 				<div class="grid gap__05">

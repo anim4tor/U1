@@ -36,11 +36,11 @@ if ($sourceSectors) {
 if (empty($items)) return;
 ?>
 <section class="sectors-section radius relative z__2" theme="invert" aria-labelledby="services-sectors-heading" data-scroll>
-	<div class="grid gap__3 inner-x__4 inner-y__5 mobile:inner-x__1 mobile:inner-y__3">
+	<div class="grid gap__3 mobile:gap__2 inner-x__4 inner-y__5 tablet:inner-x__2 tablet:inner-y__4 mobile:inner-x__1 mobile:inner-y__3">
 		<div class="flex justify__space-between align__end gap__1" data-scroll>
 			<h2 id="services-sectors-heading" data-reveal-text><?= esc($heading) ?></h2>
 		</div>
-		<ol class="grid__3 gap__2 gap-y__3 mobile:grid__1" data-scroll>
+		<ol class="grid__3 gap__2 gap-y__3 tablet:grid__2 mobile:grid__1 mobile:gap-y__2" data-scroll>
 			<?php foreach ($items as $item): ?>
 				<li class="item --sector">
 					<a href="<?= esc($item['url']) ?>" class="grid gap__1 relative">

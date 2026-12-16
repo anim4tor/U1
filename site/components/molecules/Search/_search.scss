@@ -132,6 +132,11 @@
 		line-height: var(--line-height-3, var(--line-height-3-fluid, 1.25)) !important;
 		text-transform: none !important;
 		padding: 0.25rem 0 !important;
+		min-height: 44px;
+
+		@media (max-width: 480px) {
+			font-size: 16px !important;
+		}
 
 		&:focus,
 		&:focus-visible,
@@ -231,6 +236,12 @@
 		font-weight: 500;
 		line-height: 1.2;
 		padding: 0.5em 0.85em;
+		min-height: 36px;
+
+		@media (pointer: coarse) {
+			min-height: 40px;
+			padding: 0.55em 0.9em;
+		}
 		border: 1px solid color-mix(in srgb, var(--col, #151314) 16%, transparent);
 		border-radius: 0.45rem;
 		background: transparent;
@@ -281,6 +292,11 @@
 		margin-left: auto;
 		color: var(--color-muted, rgba(21, 19, 20, 0.6));
 		white-space: nowrap;
+
+		@media (max-width: 480px) {
+			margin-left: 0;
+			width: 100%;
+		}
 	}
 
 	&__tokens-row {

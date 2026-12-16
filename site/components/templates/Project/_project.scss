@@ -14,6 +14,16 @@
   
   overflow: hidden;
   user-select: none;
+
+  @media (max-width: 768px) {
+    height: auto !important;
+    aspect-ratio: 4 / 3;
+
+    figure,
+    img {
+      height: 100% !important;
+    }
+  }
 }
 
 .image-container {
@@ -97,6 +107,7 @@
   height: 100%;
   opacity: 0;
   cursor: ew-resize;
+  touch-action: pan-y;
   z-index: 10;
 }
 

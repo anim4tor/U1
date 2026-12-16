@@ -355,6 +355,87 @@ section.process {
   }
 }
 
+.process-card__mobile-desc {
+  display: none;
+  margin: 0;
+  line-height: var(--base-body-line-height, 1.52);
+}
+
+@media (max-width: 900px) {
+  .process__fullscreen-sticky {
+    position: relative !important;
+    top: auto !important;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+    padding-top: calc(3 * var(--spacing)) !important;
+    padding-bottom: calc(3 * var(--spacing)) !important;
+  }
+
+  .process__scroll-triggers {
+    display: none !important;
+  }
+
+  .process__grid,
+  .process__grid:has([data-tab]:nth-child(1)[data-active]),
+  .process__grid:has([data-tab]:nth-child(2)[data-active]),
+  .process__grid:has([data-tab]:nth-child(3)[data-active]),
+  .process__grid:has([data-tab]:nth-child(4)[data-active]),
+  .process__grid:has([data-tab]:nth-child(5)[data-active]) {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: calc(2 * var(--spacing));
+  }
+
+  .process-card__figure {
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+  .process__grid [data-tab]:not([data-active]) .process-card__figure img {
+    filter: none !important;
+    opacity: 1 !important;
+  }
+
+  .process-card__progress {
+    display: none;
+  }
+
+  .process-card__title-row {
+    white-space: normal;
+    flex-wrap: wrap;
+  }
+
+  .process-card__mobile-desc {
+    display: block;
+  }
+
+  .process__cards-detail {
+    display: none !important;
+  }
+}
+
+.cooperation-design {
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  summary .button .icon {
+    transition: transform 300ms ease;
+  }
+
+  &[open] summary .button .icon {
+    transform: rotate(180deg);
+  }
+
+  .grid__3 > a {
+    align-items: flex-end;
+
+    > .grid {
+      align-self: flex-start;
+    }
+  }
+}
+
 section.solutions,
 section.team {
   > .grid__4 {
@@ -472,6 +553,15 @@ section.team {
     opacity: 1;
     visibility: visible;
     transform: translateX(0);
+  }
+
+  @media (hover: none), (pointer: coarse) {
+    .service__arrow,
+    .team__arrow {
+      opacity: 0.7;
+      visibility: visible;
+      transform: translateX(0);
+    }
   }
 }
 

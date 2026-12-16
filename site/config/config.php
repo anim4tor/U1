@@ -111,6 +111,159 @@ return [
     'routes' => function ($kirby) {
       return [
           [
+              'pattern' => '__review/comments',
+              'method'  => 'GET|POST',
+              'action'  => function () {
+                  $host = strtolower(explode(':', $_SERVER['HTTP_HOST'] ?? '')[0]);
+                  $isLocal = str_ends_with($host, '.test') || in_array($host, ['localhost', '127.0.0.1'], true);
+                  if (!$isLocal) {
+                      return new \Kirby\Http\Response('Forbidden', 'text/plain', 403);
+                  }
+
+                  $file = dirname(kirby()->root('site')) . '/logs/review-comments.json';
+                  $dir  = dirname($file);
+                  if (!is_dir($dir)) {
+                      @mkdir($dir, 0755, true);
+                  }
+
+                  $readStore = function () use ($file): array {
+                      if (!file_exists($file)) {
+                          return ['nextId' => 1, 'agentStatus' => 'idle', 'comments' => []];
+                      }
+                      $decoded = json_decode((string)@file_get_contents($file), true);
+                      if (!is_array($decoded) || !isset($decoded['comments']) || !is_array($decoded['comments'])) {
+                          return ['nextId' => 1, 'agentStatus' => 'idle', 'comments' => []];
+                      }
+                      return [
+                          'nextId'             => max(1, (int)($decoded['nextId'] ?? (count($decoded['comments']) + 1))),
+                          'agentStatus'        => (string)($decoded['agentStatus'] ?? 'idle'),
+                          'resolveRequestedAt' => (string)($decoded['resolveRequestedAt'] ?? ''),
+                          'resolvedAt'         => (string)($decoded['resolvedAt'] ?? ''),
+                          'comments'           => array_values($decoded['comments'])
+                      ];
+                  };
+
+                  $writeStore = function (array $store) use ($file): void {
+                      $store['updatedAt'] = date('c');
+                      @file_put_contents(
+                          $file,
+                          json_encode($store, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)
+                      );
+                  };
+
+                  if (kirby()->request()->is('GET')) {
+                      return \Kirby\Http\Response::json($readStore());
+                  }
+
+                  $raw  = file_get_contents('php://input');
+                  $body = json_decode((string)$raw, true);
+                  if (!is_array($body)) {
+                      return \Kirby\Http\Response::json(['status' => 'error', 'message' => 'Invalid JSON'], 400);
+                  }
+
+                  $store  = $readStore();
+                  $action = (string)($body['action'] ?? 'add');
+
+                  if ($action === 'add') {
+                      $commentText = trim((string)($body['comment'] ?? ''));
+                      if ($commentText === '') {
+                          return \Kirby\Http\Response::json(['status' => 'error', 'message' => 'Empty comment'], 400);
+                      }
+                      $id = $store['nextId']++;
+                      $entry = [
+                          'id'              => $id,
+                          'status'          => 'open',
+                          'selectionType'   => in_array(($body['selectionType'] ?? 'element'), ['element', 'rect'], true) ? $body['selectionType'] : 'element',
+                          'comment'         => $commentText,
+                          'pathname'        => (string)($body['pathname'] ?? '/'),
+                          'url'             => (string)($body['url'] ?? ''),
+                          'pageTemplate'    => (string)($body['pageTemplate'] ?? ''),
+                          'selector'        => (string)($body['selector'] ?? ''),
+                          'label'           => (string)($body['label'] ?? ''),
+                          'tagName'         => (string)($body['tagName'] ?? ''),
+                          'classes'         => (string)($body['classes'] ?? ''),
+                          'sectionSelector' => (string)($body['sectionSelector'] ?? ''),
+                          'sectionHeading'  => (string)($body['sectionHeading'] ?? ''),
+                          'breadcrumb'      => (string)($body['breadcrumb'] ?? ''),
+                          'textPreview'     => mb_substr(trim((string)($body['textPreview'] ?? '')), 0, 220),
+                          'htmlSnippet'     => mb_substr((string)($body['htmlSnippet'] ?? ''), 0, 700),
+                          'computedStyle'   => is_array($body['computedStyle'] ?? null) ? $body['computedStyle'] : [],
+                          'rect'            => is_array($body['rect'] ?? null) ? $body['rect'] : null,
+                          'elementsInRect'  => is_array($body['elementsInRect'] ?? null) ? array_slice($body['elementsInRect'], 0, 12) : [],
+                          'createdAt'       => date('c')
+                      ];
+                      $store['comments'][] = $entry;
+                      if (($store['agentStatus'] ?? 'idle') === 'done') {
+                          $store['agentStatus'] = 'idle';
+                      }
+                      $writeStore($store);
+                      return \Kirby\Http\Response::json(['status' => 'success', 'entry' => $entry, 'store' => $store]);
+                  }
+
+                  if ($action === 'trigger_resolve') {
+                      $openCount = count(array_filter($store['comments'], function ($c) {
+                          return ($c['status'] ?? 'open') !== 'resolved';
+                      }));
+                      if ($openCount === 0) {
+                          return \Kirby\Http\Response::json(['status' => 'error', 'message' => 'No open comments'], 400);
+                      }
+                      $store['agentStatus'] = 'queued';
+                      $store['resolveRequestedAt'] = date('c');
+                      $writeStore($store);
+                      return \Kirby\Http\Response::json(['status' => 'success', 'store' => $store]);
+                  }
+
+                  if ($action === 'ack_done') {
+                      if (($store['agentStatus'] ?? '') === 'done') {
+                          $store['agentStatus'] = 'idle';
+                          $writeStore($store);
+                      }
+                      return \Kirby\Http\Response::json(['status' => 'success', 'store' => $store]);
+                  }
+
+                  if ($action === 'update') {
+                      $targetId = (int)($body['id'] ?? 0);
+                      foreach ($store['comments'] as &$c) {
+                          if ((int)($c['id'] ?? 0) === $targetId) {
+                              if (isset($body['comment'])) {
+                                  $c['comment'] = trim((string)$body['comment']);
+                              }
+                              if (isset($body['status']) && in_array($body['status'], ['open', 'resolved'], true)) {
+                                  $c['status'] = $body['status'];
+                              }
+                              if (isset($body['resolution'])) {
+                                  $c['resolution'] = trim((string)$body['resolution']);
+                              }
+                              $c['updatedAt'] = date('c');
+                              break;
+                          }
+                      }
+                      unset($c);
+                      $writeStore($store);
+                      return \Kirby\Http\Response::json(['status' => 'success', 'store' => $store]);
+                  }
+
+                  if ($action === 'delete') {
+                      $targetId = (int)($body['id'] ?? 0);
+                      $store['comments'] = array_values(array_filter($store['comments'], function ($c) use ($targetId) {
+                          return (int)($c['id'] ?? 0) !== $targetId;
+                      }));
+                      $writeStore($store);
+                      return \Kirby\Http\Response::json(['status' => 'success', 'store' => $store]);
+                  }
+
+                  if ($action === 'clear_resolved') {
+                      $store['comments'] = array_values(array_filter($store['comments'], function ($c) {
+                          return ($c['status'] ?? 'open') !== 'resolved';
+                      }));
+                      $writeStore($store);
+                      return \Kirby\Http\Response::json(['status' => 'success', 'store' => $store]);
+                  }
+
+                  return \Kirby\Http\Response::json(['status' => 'error', 'message' => 'Unknown action'], 400);
+              }
+          ],
+          [
               'pattern' => ['zadani', 'zadani-z-hovoru'],
               'action'  => function () {
                   $file = kirby()->root('index') . '/public/zadani.html';

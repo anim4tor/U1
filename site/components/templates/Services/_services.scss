@@ -27,15 +27,19 @@
     text-decoration: none;
     transition: color 0.25s ease;
 
-    &:hover {
-      .services-item__title,
-      .people-item__name {
-        color: var(--color-acc, #ed1359);
-        transform: translateX(6px);
-      }
-      .services-item__arrow {
-        color: var(--color-acc, #ed1359);
-        transform: translateX(4px);
+    @media (hover: hover) {
+      &:hover {
+
+        .services-item__title,
+        .people-item__name {
+          color: var(--color-acc, #ed1359);
+          transform: translateX(6px);
+        }
+
+        .services-item__arrow {
+          color: var(--color-acc, #ed1359);
+          transform: translateX(4px);
+        }
       }
     }
 
@@ -101,7 +105,8 @@
       display: block;
     }
 
-    @media (hover: none), (max-width: 768px) {
+    @media (hover: none),
+    (max-width: 768px) {
       display: none !important;
     }
   }
@@ -244,6 +249,10 @@
     line-height: 1.55;
     opacity: 0.8;
 
+    @media (max-width: 480px) {
+      padding: 0 0 1rem 0;
+    }
+
     p {
       margin: 0;
     }
@@ -254,6 +263,8 @@
     align-items: center;
     gap: 0.45rem;
     justify-self: start;
+    min-height: 44px;
+    padding-block: 0.35rem;
     font-weight: 600;
     opacity: 1;
     text-decoration: underline;
@@ -275,4 +286,3 @@
     justify-self: start;
   }
 }
-
