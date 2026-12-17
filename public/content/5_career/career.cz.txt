@@ -6,23 +6,15 @@ Slug: career
 
 ----
 
-Positionsheading: Volné pozice
+Positionsheading: Pozice v U1
 
 ----
 
-Positionssubtitle: Vhodnou pozici nevidíte? Pošlete nám životopis na hr@u1.cz.
+Positionssubtitle: Prohlédněte si náplň jednotlivých rolí. O aktuálních možnostech spolupráce vám řekneme na hr@u1.cz.
 
 ----
 
-Ctaapplyheading: Máte o pozici zájem? Napište nám.
-
-----
-
-Ctaapplyemail: hr@u1.cz
-
-----
-
-Hero: [{"content":{"text":"Kariéra v U1","level":"h1","mod":"xs","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"b184f43d-31ab-419a-8c6c-0430dbdf4156","isHidden":false,"type":"heading"},{"content":{"text":"U nás se potkává návrh interiéru, stavba a projektové řízení.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"3ff9902c-8a26-481b-b274-80976cc59bcd","isHidden":false,"type":"text"},{"content":{"href":"page://VdrNcpDJpzhLQIxA","target":"false","label":"Volné pozice","counter":[],"theme":"invert-ghost","hover":"invert","size":"default","icon":"arrow-right","hasreveal":"true","bid":"","attr":"","css":"","node":""},"id":"e74109fd-5569-469b-bc56-18bf9bed5be2","isHidden":true,"type":"button"},{"content":{"image":["file://rKxIYd1om9PSKV7H"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"overlay__bottom","href":"","target":"false","node":""},"id":"5b02c2ca-0422-40b4-b898-9db7469f43ce","isHidden":false,"type":"cover"}]
+Hero: [{"content":{"text":"Kariéra v U1","level":"h1","mod":"xs","hasreveal":"true","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"b184f43d-31ab-419a-8c6c-0430dbdf4156","isHidden":false,"type":"heading"},{"content":{"text":"Navrhujeme, stavíme a vybavujeme kanceláře i další komerční interiéry. Poznejte role lidí, kteří je v U1 připravují a realizují.","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"3ff9902c-8a26-481b-b274-80976cc59bcd","isHidden":false,"type":"text"},{"content":{"href":"page://9a41hc2Jz9NaZ0SH","target":"false","label":"Pozice v U1","counter":[],"theme":"invert-ghost","hover":"invert","size":"default","icon":"arrow-right","hasreveal":"true","bid":"","attr":"","css":"","node":""},"id":"e74109fd-5569-469b-bc56-18bf9bed5be2","isHidden":true,"type":"button"},{"content":{"image":["file://w2bowhZu6Xylko7T"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"overlay__bottom","href":"","target":"false","node":""},"id":"5b02c2ca-0422-40b4-b898-9db7469f43ce","isHidden":false,"type":"cover"}]
 
 ----
 
@@ -182,15 +174,31 @@ Order:
 
 ----
 
-Cta: [{"content":{"image":["file://WEVIRVoPipvIkHdc"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"9c6529c3-f675-48f2-8783-c5f878ecb1de","isHidden":false,"type":"image"},{"content":{"text":"Máte o pozici zájem? Napište nám.","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"37fc1117-d6d1-4cf0-8047-cf0e424a867e","isHidden":false,"type":"heading"},{"content":{"text":"Zuzana Lucková, HR Partner","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"21dc1f41-f4a6-44ef-b07e-79cc9490ddba","isHidden":false,"type":"text"},{"content":{"href":"","target":"false","label":"Poslat životopis","counter":[],"theme":"acc","hover":"invert","size":"default","icon":"arrow-right","hasreveal":"false","bid":"","attr":"data-contact-toggle=\"inquiry\"","css":"","node":""},"id":"6ff6157f-8757-492c-b0fc-b79f7ef0b3d7","isHidden":false,"type":"button"}]
+Floatingctaavatar: - file://WEVIRVoPipvIkHdc
 
 ----
 
-Meta-description: 
+Floatingctatitle: Máte o pozici zájem? Napište nám.
 
 ----
 
-Meta-title: 
+Floatingctasubtitle: Zuzana Lucková, HR Partner
+
+----
+
+Floatingctabuttontext: Mám zájem o pozici
+
+----
+
+Cta: [{"content":{"image":["file://WEVIRVoPipvIkHdc"],"hasparallax":"false","parallax":0,"hasreveal":"false","reveal":"","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"9c6529c3-f675-48f2-8783-c5f878ecb1de","isHidden":false,"type":"image"},{"content":{"text":"Máte o pozici zájem? Napište nám.","level":"h2","mod":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"37fc1117-d6d1-4cf0-8047-cf0e424a867e","isHidden":false,"type":"heading"},{"content":{"text":"Zuzana Lucková, HR Partner","mod":"","face":"","case":"","hasreveal":"false","bid":"","attr":"","css":"","href":"","target":"false","node":""},"id":"21dc1f41-f4a6-44ef-b07e-79cc9490ddba","isHidden":false,"type":"text"},{"content":{"href":"page://VdrNcpDJpzhLQIxA","target":"false","label":"Volné pozice","counter":[],"theme":"invert-ghost","hover":"invert","size":"default","icon":"","hasreveal":"true","bid":"","attr":"data-contact-toggle","css":"","node":""},"id":"f388d59f-d80e-42f9-94b6-1e9ec2c0aefd","isHidden":true,"type":"button"},{"content":{"href":"","target":"false","label":"Poslat životopis","counter":[],"theme":"acc","hover":"invert","size":"default","icon":"arrow-right","hasreveal":"false","bid":"","attr":"data-contact-toggle=\"inquiry\"","css":"","node":""},"id":"6ff6157f-8757-492c-b0fc-b79f7ef0b3d7","isHidden":false,"type":"button"}]
+
+----
+
+Meta-description: Poznejte práci v U1 Space Design. Projektové řízení, rozpočty, obchod, kalkulace vybavení a design komerčních interiérů v Brně.
+
+----
+
+Meta-title: Kariéra v architektuře a realizaci
 
 ----
 
@@ -230,7 +238,7 @@ Robots-snippet:
 
 ----
 
-Cover: - grilovacka.webp
+Cover: - file://w2bowhZu6Xylko7T
 
 ----
 
@@ -302,26 +310,34 @@ Positionslist:
 - 
   title: Projektový manažer
   location: Brno · plný úvazek
-  url: /kariera/positions/project-manager
+  url: /career/project-manager
 - 
   title: >
     Rozpočtář stavební části
     interiéru
   location: Brno
   url: >
-    /kariera/positions/rozpoctar-stavebni-casti-interieru
+    /career/rozpoctar-stavebni-casti-interieru
 - 
   title: Obchodní manažer
   location: Brno
-  url: /kariera/positions/obchodni-manazer
+  url: /career/obchodni-manazer
 - 
   title: Kalkulant interiérů
   location: Brno
-  url: /kariera/positions/kalkulant-interieru
+  url: /career/kalkulant-interieru
 - 
   title: Designér
   location: Brno
-  url: /kariera/positions/designer
+  url: /career/designer
+
+----
+
+Ctaapplyheading: Máte o pozici zájem? Napište nám.
+
+----
+
+Ctaapplyemail: hr@u1.cz
 
 ----
 
